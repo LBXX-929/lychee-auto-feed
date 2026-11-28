@@ -1,0 +1,23 @@
+name: 荔枝工作台 · 每日自动采集
+on:
+  schedule:
+    - cron: '0 1 * * *'
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python collect.py
+      - run: |
+          git config user.name "lychee-bot"
+          git config user.email "lychee-bot@users.noreply.github.com"
+          git add data/auto-feed.json
+          if git diff --staged --quiet; then echo "no new data"; else git commit -m "自动采集 $(date -u +%F)"; git push; fi
