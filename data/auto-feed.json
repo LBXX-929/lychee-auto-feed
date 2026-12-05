@@ -1,6 +1,6 @@
 {
   "app": "拜托了荔枝-自动推送",
-  "updatedAt": "2026-12-05T16:51:14.488258+08:00",
+  "updatedAt": "2026-12-05T18:16:53.495938+08:00",
   "note": "本文件由 GitHub Actions 每日自动采集生成，仅供工作台读取，请勿手动编辑。",
   "data": {
     "news": [
@@ -137,6 +137,28 @@
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4ZEtHXzFhdnEwWVp5UUxvVFU5aU9aOWpwdlJmT2dKQnFZRFQ3dXN3OFRmWUQ0ZEw1T3BhT21fS3JUVUM3VkZsLWp2bGw5VFNlWTdkQlBCVWU4YXJ1TlNPZU0yWFJtY040eHpIdUZmZ3ZyMW5QQUphYnJ3?oc=5"
       },
       {
+        "id": "n20261205fca3b48f",
+        "cat": "AI资讯",
+        "date": "2026-12-05",
+        "title": "2026年9月最新科技新闻：AI人工智能领域合集 - 腾讯新闻",
+        "summary": "2026年9月最新科技新闻：AI人工智能领域合集 <font color=\"",
+        "pubtime": "09-19 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DYjg1Y2FrS21EM0k1VVBsSzZpMk5FWjNhV0pWMjktb2g5c1RnNXFnRk9pclJiT2R0b3BmNUFyY2FYaVlGbGdwVzU5cmg5TTRzV3NYcS1R?oc=5"
+      },
+      {
+        "id": "n202612053bfc44a0",
+        "cat": "AI资讯",
+        "date": "2026-12-05",
+        "title": "【大连日报·头版】大连理工大学人工智能学院（AI HUB）揭牌运行 - 大连理工大学新闻网",
+        "summary": "【大连日报·头版】大连理工大学人工智能学院（AI HUB）揭牌运行 <font color=\"",
+        "pubtime": "09-05 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfOTBJQ2Q5SUpnT0JMZDVoM3E4XzE0ZDBTUUZJcEczUVdsa1BzYlItNVZMYmdkVGRncDdiREZGMzhtb3FMemJJR01jM3RLV1o3N0t5Q3gzdWw?oc=5"
+      },
+      {
         "id": "n20261204ab49cf1c",
         "cat": "AI资讯",
         "date": "2026-12-04",
@@ -247,28 +269,6 @@
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WUTJ5U3F1Mzd4YThCWFIzdkpXTE8tTFpGOVN5ck9PbDVIbm1ibFpJVjFXYXRlb09SZDQ5MWlzcXM0M0F1anlRd2ZvUnZYUFI2MDlNSGFfeVkyVXNPQXc?oc=5"
       },
       {
-        "id": "n202612039b9b832c",
-        "cat": "AI资讯",
-        "date": "2026-12-03",
-        "title": "新闻业中的 AI - IBM",
-        "summary": "新闻业中的 AI <font color=\"",
-        "pubtime": "11-15 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55V2tSM1N2QjJSUTBMeU9rNHp3TUlBV3Z5ZG0zOUN4N25hVkJ1NWtvXzNmelN5ZkRnTVdrY3NGbHBRdmY4SXpXQVZqRjROenM5MUJqYkVacWtkWFBlUDhaT1dYeVl5b1dk?oc=5"
-      },
-      {
-        "id": "n202612039c47ff31",
-        "cat": "AI资讯",
-        "date": "2026-12-03",
-        "title": "WMO直面未来，出台人工智能行动计划| 世界气象组织 - World Meteorological Organization WMO",
-        "summary": "WMO直面未来，出台人工智能行动计划| 世界气象组织",
-        "pubtime": "06-20 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWWNYZXJVWEw2dU4wck5ZZE5kZk5MX2padkI2aFN2dEduSjdUUF81aGpDQjhHbHl4NkpNQmZqMW9POGFyZ1UxSEpBTjROM1A2bXdtRW5qT3dFMW9jTjExalF4SW5uR256QUhNSTYySklfaHJqS2FILUJqczIyQUdaVDhYOVBZc2dwYi1sWQ?oc=5"
-      },
-      {
         "id": "n20261205008ba842",
         "cat": "财税法规",
         "date": "2026-12-05",
@@ -355,6 +355,39 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96WWR4Z0M5SlAwWlBGay1JM2N2Z1NyVHdudW9sZV81ZzV1NDR0aTVSQ1pHeVN1RERZS2RpY3I2UUNjbnFiNy0xYmI5WHk3OG5tUlY2R1hJWXJRb1haU1I4WQ?oc=5"
+      },
+      {
+        "id": "n2026120572fa63df",
+        "cat": "财税法规",
+        "date": "2026-12-05",
+        "title": "离岸信托个税新规落地：税负透明化与合规必要化成趋势 - kpmg.com",
+        "summary": "离岸信托个税新规落地：税负透明化与合规必要化成趋势 <font color=\"",
+        "pubtime": "07-27 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tN2E0bG5NcVA4ZnhNVXBONm44azlwM3JXdjZIY3d5WXg3YmhMdzNEY3UxRmlma1M4Wi1Eb1dXdmtacTl5b3V6b2JhV0FkQk9PZFF4VWZ3VFJDckprTFBkMUhENnRuQmlsX0F5S0hCaVc?oc=5"
+      },
+      {
+        "id": "n2026120570672fec",
+        "cat": "财税法规",
+        "date": "2026-12-05",
+        "title": "11月起新规实施 这七类服务费用由付款企业代扣代缴增值税 - 中国日报网",
+        "summary": "11月起新规实施 这七类服务费用由付款企业代扣代缴增值税 <font color=\"",
+        "pubtime": "09-10 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82LTQ3Y1pON2N0Ul9hOGplcFFuMER1cHV0cWJmTGV5amFtU1RuR1pVRmVMdlpnNzRYWjZoV2t6TlBKeXByV3lKUktZdlJwOExEOUdhajlvWUd3ei1FWXdlOHJqc3drT1RUOGhCcGh6bVZhTGswTW1ZdTdMMDk?oc=5"
+      },
+      {
+        "id": "n20261205c2ea6855",
+        "cat": "财税法规",
+        "date": "2026-12-05",
+        "title": "劳务派遣征税新规推动“持证竞优” - 中国经济网",
+        "summary": "劳务派遣征税新规推动“持证竞优” <font color=\"",
+        "pubtime": "09-04 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuRzlXM3RWVlpkS3BZTU5ycTBFMDZ6UGxkV2JFYlRwMlZpNFlMek9yWUpZUXZUdmN3V2c0MU5pNkpSZU95d2lIRzJwSi1ybXZ6MXdrRTJYTmQtd1B4dVgyY1hXLWhrTFpNWWQwVw?oc=5"
       },
       {
         "id": "n20261204883ecca9",
@@ -500,39 +533,6 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4takZNQlVnemk5ek1fcmVMSnJ3cTV2eWNHTDAyRXBMWFdxX0RVT0t3VTVwTDlyS01zWUQ0X19tblBTZFY4YldHaTNqOXE5emtRelotemVRWE0wUGpJcFNtWnNjcHNVN2NCTm9MUlBuQVk?oc=5"
       },
       {
-        "id": "n2026120358e047d7",
-        "cat": "财税法规",
-        "date": "2026-12-03",
-        "title": "黄金交易税收新规三问 - 新浪财经",
-        "summary": "黄金交易税收新规三问 <font color=\"",
-        "pubtime": "11-04 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzV3NCdkczUzNBeFcyTjlUdElCMDdFTzAtMGVVVldKVVJjN0Zpd0FpVklZNkFYM1U0T0l0dVVFOTBvV0plTXJCd1I2ZnhDX0YyamxCc19uRU9tREhvdlp0bnFCX3paVlVSV3kybmFVN29SeUc0dzhWeg?oc=5"
-      },
-      {
-        "id": "n202612037587a58a",
-        "cat": "财税法规",
-        "date": "2026-12-03",
-        "title": "洞察新规，智驭变革——《中华人民共和国增值税法实施条例（征求意见稿）》要点解读 - kpmg.com",
-        "summary": "洞察新规，智驭变革——《中华人民共和国增值税法实施条例（征求意见稿）》要点解读 <font color=\"",
-        "pubtime": "08-13 15:00",
-        "expert": true,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZZWQxZDhkTUlmcEJ6OWVaOGloNXo3OW8zeVVrbldCYkNIMTFscUp6bXptZXBNb012bVpjNjNndmtEYTFLcTJLSXdCd1dwN0xfVFAtQm1SYUQ5WjlVT01ybm1VSXRtX051dlllekFlNA?oc=5"
-      },
-      {
-        "id": "n20261203fb76f9a8",
-        "cat": "财税法规",
-        "date": "2026-12-03",
-        "title": "智能化财税合规自查服务产品“财税专家”发布 - 中国科技网",
-        "summary": "智能化财税合规自查服务产品“财税专家”发布 <font color=\"",
-        "pubtime": "11-28 16:05",
-        "expert": true,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YWTQwaG9uMjYxQkJpQVZzc2FmQV85QjdVMTZ2eDJnSmhIQms4THBwN3MzVmhxNUxOdERPTlZjVkg5enpWVkZTN2dDUTE0alJVWVhoamVwRVhQZ0ZRYTVLOEIwNy14Q0g2eFdwYXpySng?oc=5"
-      },
-      {
         "id": "n202612051329e17b",
         "cat": "行业动态",
         "date": "2026-12-05",
@@ -542,6 +542,17 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3Rlo5TFByVGdBSlVUYlRTdEY4WlVHNkI1QzF1SUlTSFFJcGpxZEhXWW5TSmxZYjFmSTZSUUg1bXVZTl8tcURuTWpYSDh0VFBEcXhN?oc=5"
+      },
+      {
+        "id": "n202612055a82d965",
+        "cat": "行业动态",
+        "date": "2026-12-05",
+        "title": "2026年中国工业软件行业市场前景预测研究报告（简版） - 雪球",
+        "summary": "2026年中国工业软件行业市场前景预测研究报告（简版） <font color=\"",
+        "pubtime": "05-19 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91OVp1eWNLOWZsekFvZEZPQ0ZGanI4SGJBMjB4Ym9PR0VxTHAwSklwSERGVWVYQzAxVXlnUWpwT1U0WlIwSVZBdnlNZUhlXzR1?oc=5"
       },
       {
         "id": "n20261204ca2db259",
@@ -786,17 +797,6 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0OFV2SkoybVVXeVJGRU9OSE1oc1ktcVkyZU1jVkg2aGxjVjBHcGdDN0I5a1g1OW5sWGpxeTkwcnFRSGFvU2t0eWdjUzBQV0M3d3ln?oc=5"
       },
       {
-        "id": "n2026112999dccf6a",
-        "cat": "行业动态",
-        "date": "2026-11-29",
-        "title": "亚太地区游戏行业数据库市场报告发布，“三料第一”是它…… - 上观新闻",
-        "summary": "亚太地区游戏行业数据库市场报告发布，“三料第一”是它…… <font color=\"",
-        "pubtime": "05-30 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UU2FHMmJBNFdqTXBGU0Ntek9Rd1dxbXFILVMwdVNaaF9HejA0anBwTGdiTXAxalNGOEhCY3lCOGpabW4xREs0VDdfd3UwVVBlSWtkVTFsM0xBbjBO?oc=5"
-      },
-      {
         "id": "n20261205bceaebdc",
         "cat": "时事热点",
         "date": "2026-12-05",
@@ -883,6 +883,28 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KaDg0ZUhuQTN0by0xNUU1WHRjUENWZ1gwcERPcUFua3BLN0lrcldCSnYyYklLMEpVNVRRWnJpLU9DWE1sRF9kQ3dlbkZwRk96ajlYWVE3N3dva1FjelhuVVFHN1lLRVdKRTExYnVYWm1kRWV3WkpSYmZWT0w?oc=5"
+      },
+      {
+        "id": "n20261205efa30c2b",
+        "cat": "时事热点",
+        "date": "2026-12-05",
+        "title": "封面新闻杜卓滨：“天价耳环”反转，把传言摆回证据面前丨聚焦第27个中国记者节 - 四川新闻",
+        "summary": "封面新闻杜卓滨：“天价耳环”反转，把传言摆回证据面前丨聚焦第27个中国记者节 <font color=\"",
+        "pubtime": "11-08 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuM1F5WGJXbEk1aVZGTTI3NGp1V1E5TFFRYVgwSGxCYmZFb1FtdFRnVXZTd2lMOHVuendkcGExRjBWQzZJRlc1RmtnME42NURPcS01eTZQWUpDVVRLRDlndlNWOA?oc=5"
+      },
+      {
+        "id": "n2026120549cbd9b4",
+        "cat": "时事热点",
+        "date": "2026-12-05",
+        "title": "“东京玩具展2026”开幕 融入投资等社会热点元素 - 共同网",
+        "summary": "“东京玩具展2026”开幕 融入投资等社会热点元素 <font color=\"",
+        "pubtime": "08-28 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MUHF4cC1TZndLeW1aUDVXM21YVFNBNmFrRk16alJMR1J3RE80SDF6ZERNTUo5V2M3dVMyb25LSWpqNFdhWks4T0lYMFlURER4X2tVTnp4MA?oc=5"
       },
       {
         "id": "n20261204c79c152e",
@@ -1037,28 +1059,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CU0V6OEhfNEVXSkVvZTd3S3ZiSVJnVmFMQVZNdTBzZS1EM2JGemluMDRvNjhGbWFsRElKOW1VR2lSZDJuNkg4ZnRqSWY?oc=5"
-      },
-      {
-        "id": "n2026120265ada360",
-        "cat": "时事热点",
-        "date": "2026-12-02",
-        "title": "今日热点新闻总览（2026.10.10） - 中国煤炭资源网",
-        "summary": "今日热点新闻总览（2026.10.10） <font color=\"",
-        "pubtime": "10-10 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RYW4xMlZRWmFseS1LSmhPSDktVFF5aTVhSzZxNk1KZ0tyLU1qWnJESjFBcTU4aHhhVVVZbzZPMnVuM251NWNNMjFjN3VWSzc3azB1RHZRZmRycE1ZNEZ5aUpfc1o?oc=5"
-      },
-      {
-        "id": "n2026120256f1d23b",
-        "cat": "时事热点",
-        "date": "2026-12-02",
-        "title": "宋新潮：三星堆是中国考古发掘中最具社会意义的一项 - 腾讯新闻",
-        "summary": "宋新潮：三星堆是中国考古发掘中最具社会意义的一项 <font color=\"",
-        "pubtime": "07-25 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ONUF4eXBfODNtd2c5bzVNZmZoT1ZlVDJTaXhObWRRLW5XTUtOSC1JcEZrQVFlSmpFX0NRU3gxelBCajJGVFBmeHRfcjBRRXpLQ1kxVnVn?oc=5"
       },
       {
         "id": "n2026120530e582da",
@@ -1408,6 +1408,34 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBybjdpRjNmN2c0RV9BWWVlOUpQUG93MjVKbFhDQzFySmRHd3JYN0xMUGk5VU1oOHQzVHVqZVlaZ0xmeDFTNEJrU3JGLXpYSV9MeURVenR1YVVyVTk0c0N3?oc=5"
       },
       {
+        "id": "h202612057cbb8e87",
+        "platform": "抖音",
+        "tag": "抖音热榜,美食",
+        "date": "2026-12-05",
+        "title": "山西阳城特色火锅暖到心坎",
+        "summary": "【抖音热榜】当前热度值约 10,468,646，抖音站内正在被大量搜索和讨论。",
+        "link": "https://www.douyin.com/hot",
+        "hotvalue": "10468646"
+      },
+      {
+        "id": "h20261205ca9ddf6a",
+        "platform": "抖音",
+        "tag": "美食,趋势线索",
+        "date": "2026-12-05",
+        "title": "单月涨粉200万，乡村日常再次席卷抖音 - 品玩",
+        "summary": "【自动采集·趋势线索】单月涨粉200万，乡村日常再次席卷抖音 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KeDROcEZMZ0VsZHR0S2dJdnppUmF4RUREWVFvc1NYazBfVkZHUDFCYVYxT1VNeENJakE2N2Z4X2dyTk9KazJGTQ?oc=5"
+      },
+      {
+        "id": "h20261205c34ae002",
+        "platform": "抖音",
+        "tag": "美食,趋势线索",
+        "date": "2026-12-05",
+        "title": "肉末豆腐美食教程_视频_苏里南_新闻 - 华人头条",
+        "summary": "【自动采集·趋势线索】肉末豆腐美食教程_视频_苏里南_新闻 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Yc09DZVhGTUpIclo0eTBnZW4yelJLZ29RMnZPNTB1a3JnR0dCZmFGTFBnUGFzTGR3QkFKeGcyTVNCejg2Q0lvNmhGX2diRkUxRjV2YWpzbVJWVXotMXBVVm9yVUlMQQ?oc=5"
+      },
+      {
         "id": "h20261204fbf2d217",
         "platform": "抖音",
         "tag": "抖音热榜,美食",
@@ -1518,33 +1546,6 @@
         "title": "看短视频学做美食 专业大厨在好看视频教网友做菜 - 腾讯新闻",
         "summary": "【自动采集·趋势线索】看短视频学做美食 专业大厨在好看视频教网友做菜 <font color=\"",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pMjU0ZF9BZUM4WEFiTUpvajY3VWlLdlEyTEFKT2tmV2JZUG84QmFtOEI3Um9RY21icUVKYWQ4UGxpOWtoY0tIOU52eld1WkZ4Vk1YSXpn?oc=5"
-      },
-      {
-        "id": "h20261203b3037a87",
-        "platform": "抖音",
-        "tag": "节气节日,大雪",
-        "date": "2026-12-03",
-        "title": "第22届中国火锅产业大会在河北唐县举行 - 中国日报网",
-        "summary": "【节气节日:大雪·趋势线索】第22届中国火锅产业大会在河北唐县举行 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Ma1hhazFnZnh5MTdFNjRxUTZXekJXSkstcXBZWUtqZEVnSVJCcTN3SUNCdmRqQjN2ZU9TclRPbmtlcXB2OGxldHlnWDdnUEstcVV5d1V4NFZqc3RoWE5kbkkzaElTNmlHMl9tN3BRdDVVZEl5TGdJN1F6ZzQ?oc=5"
-      },
-      {
-        "id": "h20261203551f8c1c",
-        "platform": "抖音",
-        "tag": "节气节日,大雪",
-        "date": "2026-12-03",
-        "title": "齐风淄韵进清华，烟火匠心揽英才！淄博赴清华大学系列活动侧记 - 海报新闻",
-        "summary": "【节气节日:大雪·趋势线索】齐风淄韵进清华，烟火匠心揽英才！淄博赴清华大学系列活动侧记 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OeUhwMkhXWGhuMi1uTGw4dlBIRGJJUm8zcjEzM3VRcHpkR0VqVDBvZjVrNVdBOHA4T2xYRVVuOGVvcG0xaTVYQzJsaUJtc0k?oc=5"
-      },
-      {
-        "id": "h202612031a982db7",
-        "platform": "抖音",
-        "tag": "美食,趋势线索",
-        "date": "2026-12-03",
-        "title": "你知道“邪修做饭”吗？不按套路的厨房鬼才，做美食相当简单 - 新湖南",
-        "summary": "【自动采集·趋势线索】你知道“邪修做饭”吗？不按套路的厨房鬼才，做美食相当简单 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MSE9MNzV6eGJZenJDNFpwNUNEb0xEeU5tZF8zQTFjQjNsM3VEVTZLVC1leWltaW8yQTBRNjVmTEpvMFVsMTEwSHptVHlNS3pEdjdfbW1DMXlqWTluZmNZ?oc=5"
       },
       {
         "id": "h20261205472b7dda",
