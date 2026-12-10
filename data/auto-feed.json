@@ -1,9 +1,42 @@
 {
   "app": "拜托了荔枝-自动推送",
-  "updatedAt": "2026-12-10T23:07:10.967514+08:00",
+  "updatedAt": "2026-12-11T00:27:17.395944+08:00",
   "note": "本文件由 GitHub Actions 每日自动采集生成，仅供工作台读取，请勿手动编辑。",
   "data": {
     "news": [
+      {
+        "id": "n2026121149ee7933",
+        "cat": "AI资讯",
+        "date": "2026-12-11",
+        "title": "AI向实·产业向新，第四届“大模型·大未来”人工智能发展大会在成都举行 - 每日经济新闻",
+        "summary": "AI向实·产业向新，第四届“大模型·大未来”人工智能发展大会在成都举行 <font color=\"",
+        "pubtime": "12-10 23:26",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FZk9CcVJ1Mzd5ZFpuVE8waUJOWVFRWnhxQU52bXFldnhOV0lROTdlRXVDVE5nYnlLbjZaTS1sTDFNYjVCRGM3ek9LbnN2WW94alhPVlNDTDZtMVhwOVlJRFd6N0hFdw?oc=5"
+      },
+      {
+        "id": "n202612113d228b35",
+        "cat": "AI资讯",
+        "date": "2026-12-11",
+        "title": "美国官员警告前沿人工智能实验室存在办公场所安全漏洞 - Unite.AI",
+        "summary": "美国官员警告前沿人工智能实验室存在办公场所安全漏洞 <font color=\"",
+        "pubtime": "12-10 22:47",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmdkSVpkb2cyWkwzc3Z1X3dJT21tdjd3bkNfOTYyYW9xN3Z3ck02TVdUV29OZnVKMkJHODd6T3N1dmpnT1NHVkd5RlNHSGpPMlFyMmU5cGpMVVFwZmNzNDJIdmlmMDhoODhqZnZLdl9GeFZfM3BpRjIzcmdTdDJhbGRrNEgyQ24yRzNzcHZWV05WQQ?oc=5"
+      },
+      {
+        "id": "n20261211b7c9f09d",
+        "cat": "AI资讯",
+        "date": "2026-12-11",
+        "title": "大国外交｜外交部：各国应就人工智能治理加强合作 非以意识形态划线 - TVB",
+        "summary": "大国外交｜外交部：各国应就人工智能治理加强合作 非以意识形态划线 <font color=\"",
+        "pubtime": "12-10 23:32",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxOODJ1djZvU1BTVFMtSVh1RDJiVGxsZkcwSk5KSUNUT3l0VHZnc2JhcDVSc2s4Q1lkekhXODZJNXlOMjAwa0RQRWxZRGMxV01GUEVRYVZqM2xjYmJkbEx3YTRiVmMyYlFlbmdyTDFHdkg2Z1I3UkwtUm95a2puZlJPLUNDNS10bklhZ3NmQzIxelNIdC10MzVLNU9wUWw1WklfLVBnLWktaTlSOURUVDVQbDRjRWt5SXhYQWxuTzRpdVFoYThva254cWoydnA4OTJSb3V0Y0tNOERfUGV4SllKYkZnN2xlRHFKaVAyaGVnTkRkeGxxMTVadnc3dGxqMnM0bnNON0s4azhtLUFaMkkySmlRM0tsMXRMZE1JMDZWLXhVcVNnSUxrdWhmd1JxWjZvTmdRdkZLM0ppeFM1YVNRcnFKbThpZHlhcy1TVGp5bWwtUUptU1RfLWl3YXEzTE13QU5TbkJjcGlMY0dmYklSZlJHV3ZLbVhBdFVaTG1SQ1BiaW9DQjZzOGo4aEFqM21pRUNRLUhyY2VMVUNwVWVCX3Z6TQ?oc=5"
+      },
       {
         "id": "n2026121060d28358",
         "cat": "AI资讯",
@@ -236,37 +269,411 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Xb3VPeHZZcDBFTml0V0toVmZxR19ydURzMzlHbG9nWGg0OVV1YzlXVFBhaWlPS2d3UmlORld4eXhLRGhxNVFKSy1fS3RxdDhNdV9pWVdFbkNqNEZLY19jYg?oc=5"
       },
       {
-        "id": "n202612075f364645",
-        "cat": "AI资讯",
-        "date": "2026-12-07",
-        "title": "【城建学院】人工智能应用学习与作品创作交流会 - 武汉科技大学",
-        "summary": "【城建学院】人工智能应用学习与作品创作交流会 <font color=\"",
-        "pubtime": "12-07 00:34",
-        "expert": false,
+        "id": "n20261211a30915ff",
+        "cat": "财税法规",
+        "date": "2026-12-11",
+        "title": "现行电动汽车税收优惠应继续保留——建议在下一届立法期出台新规 - VISION mobility",
+        "summary": "现行电动汽车税收优惠应继续保留——建议在下一届立法期出台新规",
+        "pubtime": "12-04 23:31",
+        "expert": true,
         "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yT0MzSWg0MHZrRHFuUHdlSTdtbTBwMzFPakh5N29kZXdOMmo4VUNBczFXUlJ4MExYbFk4T1diMFUwdVgwZng0UlNjdWNNUXpKQ0FMUW5CdHI?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV25la2VKVDk2OXAxM0h3S3hOV254YjV5dXBWWWgwcEZGVHk3YnctM0pfdUxPd0Fpa1BhTnhfMFpmOTZsTXczQzZ6R3NuZG9MOF9IdXlXVWFlajhMM1hjQktxbVpna3NFZnpZOWFxQlRFLUZkQTJEMGJGQUtDcFlHT2JieWpTbmF5RnBHd2plX3pkVTZTbVJlSkZ0eThlV0NfTFhvaU1uTzFIVzU5QlpCRTJRTlZqdFRDa2ZlS1lWMVczZEZvR010enZxQ3Y?oc=5"
       },
       {
-        "id": "n202612079e88bf25",
-        "cat": "AI资讯",
-        "date": "2026-12-07",
-        "title": "圆桌对话共议深度报道价值重构：直面人工智能冲击，守住新闻核心能力 - 正观新闻",
-        "summary": "圆桌对话共议深度报道价值重构：直面人工智能冲击，守住新闻核心能力 <font color=\"",
-        "pubtime": "12-07 11:42",
+        "id": "n2026120986cef2b8",
+        "cat": "财税法规",
+        "date": "2026-12-09",
+        "title": "城镇土地使用税新规，2027年9月恢复全额征收，减半政策仅一年！ - QQ News",
+        "summary": "城镇土地使用税新规，2027年9月恢复全额征收，减半政策仅一年！",
+        "pubtime": "12-03 10:47",
         "expert": false,
         "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0V0RHNkxWY011QnhHak14YzljdXVzbjZfMWVKTFlfMHp0RnNWTkR1UEl5TFBaMms0WUJ5aWxkenI1bEpkRFgtQWlLQ2p4YUVvTnVzdndvc18?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EdjhJN2RRNU8tdHVXUXZfWVJEbEJtMGZYRTc1Z1M4U0JWdk5JclJ5UTlLb0pocnd5clh0TG4zU3N2T1pKM0hpeTB3T3Q3Sl9rblNLd2Jn?oc=5"
       },
       {
-        "id": "n202612074290477e",
-        "cat": "AI资讯",
-        "date": "2026-12-07",
-        "title": "全球AI治理新闻No.48丨2026.09.28-2026.10.04 - 复旦发展研究院",
-        "summary": "全球AI治理新闻No.48丨2026.09.28-2026.10.04 <font color=\"",
+        "id": "n202612091a8f9212",
+        "cat": "财税法规",
+        "date": "2026-12-09",
+        "title": "新规启幕，策领未来——《中华人民共和国增值税法实施条例》发布 - kpmg.com",
+        "summary": "新规启幕，策领未来——《中华人民共和国增值税法实施条例》发布 <font color=\"",
+        "pubtime": "01-04 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4takZNQlVnemk5ek1fcmVMSnJ3cTV2eWNHTDAyRXBMWFdxX0RVT0t3VTVwTDlyS01zWUQ0X19tblBTZFY4YldHaTNqOXE5emtRelotemVRWE0wUGpJcFNtWnNjcHNVN2NCTm9MUlBuQVk?oc=5"
+      },
+      {
+        "id": "n20261206197f6b78",
+        "cat": "财税法规",
+        "date": "2026-12-06",
+        "title": "互联网平台涉税新规实施后缴税商户增32%！税务部门发布多项举措成果 - Jiemian.com",
+        "summary": "互联网平台涉税新规实施后缴税商户增32%！税务部门发布多项举措成果 <font color=\"",
+        "pubtime": "03-01 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fNDU5Tk41VTBOQmhyWjJJc0pqZWRNRzFYTTdNNXhISmJNemFPYTA0R2J1ckNaeHRrZ3ZnVEhFX3BkVzRQZ3U4NVU3OGJDSmwtazlRTkR3WWE?oc=5"
+      },
+      {
+        "id": "n20261206b345bbca",
+        "cat": "财税法规",
+        "date": "2026-12-06",
+        "title": "2026 阿联酋公司税务新规，全球化布局首选 - 潮新闻客户端",
+        "summary": "2026 阿联酋公司税务新规，全球化布局首选 <font color=\"",
+        "pubtime": "06-16 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVVHNhbGp4TTgxdm10MDN1OGMwc1E3RFpXaU16RE1CWWxmTlV6eHB5YktrUjdxb2IxZUVQVENSUmpHMG5CWDZucV9LZGlZVTd4V25wX3NTZk5sMG9oTEdSemE5dlBSLU5ycXZMdkozWExHTVU?oc=5"
+      },
+      {
+        "id": "n20261205008ba842",
+        "cat": "财税法规",
+        "date": "2026-12-05",
+        "title": "离岸信托新规发酵，奈雪 22 亿补税传闻错在哪？ - Sohu",
+        "summary": "离岸信托新规发酵，奈雪 22 亿补税传闻错在哪？ <font color=\"",
+        "pubtime": "12-01 22:23",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsWkVHanVmNDNOTVE0ZWVid0ZJWUprUjAyZUpBV24yanFxdWJ3My1GTmxfOTRTN2M5U3p2UHV5dWtRdlFuaVZFVTNSVm04MGg1WlVr?oc=5"
+      },
+      {
+        "id": "n20261205dd23c93f",
+        "cat": "财税法规",
+        "date": "2026-12-05",
+        "title": "德国拟将节能改造税收抵扣从20%降至15%，热泵纳入新规 - 产业在线",
+        "summary": "德国拟将节能改造税收抵扣从20%降至15%，热泵纳入新规 <font color=\"",
+        "pubtime": "11-25 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EOW1xRWlxVHZRTmx4bTZKa1ZsTDZPX0tESW0wMnRvS3ZKQzRjbzFDc1hEN29YS1luWWNVVnRKQ0E4d0g0WmpZWmVMVEM1bDl5aXlzSldKZHUtcW9hX0dFcjNFd1p6bElw?oc=5"
+      },
+      {
+        "id": "n20261205e7d28f5c",
+        "cat": "财税法规",
+        "date": "2026-12-05",
+        "title": "告别简易计税 劳务派遣步入6%差额抵扣新阶段 - 新浪财经_金融信息服务商",
+        "summary": "告别简易计税 劳务派遣步入6%差额抵扣新阶段 <font color=\"",
+        "pubtime": "08-28 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GaXhOcnhuQmtqSlMxNUd3c1lhamRrSWtLNTc1MFR2UmpyLWxabjUtOFl5cHBiTE9uNUItT3p1elIxeHVjNmtOeVJDRVZmS1pwV1NnTTZHVWNSUjdJQ1FEMTRlVm13SkU4dDlaTndOMzRpdUJVNnVLMg?oc=5"
+      },
+      {
+        "id": "n20261205ae0408c6",
+        "cat": "财税法规",
+        "date": "2026-12-05",
+        "title": "香港基金优惠税务制度新规解析：政策要点与展望 - Lexology",
+        "summary": "香港基金优惠税务制度新规解析：政策要点与展望 <font color=\"",
+        "pubtime": "08-05 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONmhHdmtuTUJTakhwclR6YWlsdFZUVFBGM08yb1pnM2duZDV1azRYVU9LS1EwVl9TMkJvUDk3OG9RdTBCLXgxWUJTZEFSWUVoQ010MTVhM3VGUTNqSktPdHItS1NodE5kVWFEeWItYldCdjczNTFFUjlDdnZQakR5Mzk0M0ZKZ2NoQ0ZF?oc=5"
+      },
+      {
+        "id": "n202612050c026a6d",
+        "cat": "财税法规",
+        "date": "2026-12-05",
+        "title": "中国启动高净值人群全球追溯征税 - NAI500",
+        "summary": "中国启动高净值人群全球追溯征税 <font color=\"",
         "pubtime": "10-07 15:00",
         "expert": false,
         "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKNHlWa2tFaDFrbEhvdVN5UUlHMDRybUZMZExnWnNlRFJWWHo4T0hya2tXWWFCNXBQamF5UmJWbDlUdjBnR3N2X0FJS05rUllKTHYtaERFSGxBeVpfZnBEc3hraTU?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORlloWGFrNkpzWWNfbG9QZU9kYUJjd3JBVmdtNllSU3poY0xUMGRCdEZxYVk4aW9FVVBYczFMY2JYNDJVZ1Z0aXpNYU9tbXlMWlZTY2ExN2gtQW5DMHdiUHVMZXNsVGRzSUpFQkJzekp1b2N4OHNvSVZETGt3NVI2RlZXZkx6MXVIRmJnLVRHRXJIREpKcDVrMldiTFAxaEx3Yng4SkR0RWdueWNkdng3SThtem5CTFBPemg1akpONHk0dFR5SGE2bmdyeHh4aDZrb1BrbXBULXMtanh3c3MxMjBheDFHakZJOXFYRlB2NWxSV1h6dno5Qmlobw?oc=5"
+      },
+      {
+        "id": "n202612052574307a",
+        "cat": "财税法规",
+        "date": "2026-12-05",
+        "title": "巴西跨境新规：小包税降了，但这4种操作风险更高了 - 雨果跨境",
+        "summary": "巴西跨境新规：小包税降了，但这4种操作风险更高了 <font color=\"",
+        "pubtime": "09-23 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xVUx0T1BpX1JwUFVDdGszRjB2UUw1YW9CUUFIRGVmQ1NyMmowYkkwQ1dfcDYyLVJuSWpBTzRvX3pJYXpZRzA2TWI5dWg?oc=5"
+      },
+      {
+        "id": "n202612052215757d",
+        "cat": "财税法规",
+        "date": "2026-12-05",
+        "title": "卖房个税差额20%并非新规 算清账本理性规划更从容 - 腾讯新闻",
+        "summary": "卖房个税差额20%并非新规 算清账本理性规划更从容 <font color=\"",
+        "pubtime": "11-05 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nWkFnU0N1bVdKU2VqRTRFeWRNb2FENmxRMmNIUXVrVmx4QlNXdEpTTnY4ajhwYlpWaHNLLXI1WEx2UzJKbXlacTRubTB6ZTBxcGFBa2F3?oc=5"
+      },
+      {
+        "id": "n202612056a27a48d",
+        "cat": "财税法规",
+        "date": "2026-12-05",
+        "title": "三部门：调整节能汽车、新能源汽车车船税优惠政策 - ThePaper.cn",
+        "summary": "三部门：调整节能汽车、新能源汽车车船税优惠政策 <font color=\"",
+        "pubtime": "07-03 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96WWR4Z0M5SlAwWlBGay1JM2N2Z1NyVHdudW9sZV81ZzV1NDR0aTVSQ1pHeVN1RERZS2RpY3I2UUNjbnFiNy0xYmI5WHk3OG5tUlY2R1hJWXJRb1haU1I4WQ?oc=5"
+      },
+      {
+        "id": "n2026120572fa63df",
+        "cat": "财税法规",
+        "date": "2026-12-05",
+        "title": "离岸信托个税新规落地：税负透明化与合规必要化成趋势 - kpmg.com",
+        "summary": "离岸信托个税新规落地：税负透明化与合规必要化成趋势 <font color=\"",
+        "pubtime": "07-27 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tN2E0bG5NcVA4ZnhNVXBONm44azlwM3JXdjZIY3d5WXg3YmhMdzNEY3UxRmlma1M4Wi1Eb1dXdmtacTl5b3V6b2JhV0FkQk9PZFF4VWZ3VFJDckprTFBkMUhENnRuQmlsX0F5S0hCaVc?oc=5"
+      },
+      {
+        "id": "n2026120570672fec",
+        "cat": "财税法规",
+        "date": "2026-12-05",
+        "title": "11月起新规实施 这七类服务费用由付款企业代扣代缴增值税 - 中国日报网",
+        "summary": "11月起新规实施 这七类服务费用由付款企业代扣代缴增值税 <font color=\"",
+        "pubtime": "09-10 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82LTQ3Y1pON2N0Ul9hOGplcFFuMER1cHV0cWJmTGV5amFtU1RuR1pVRmVMdlpnNzRYWjZoV2t6TlBKeXByV3lKUktZdlJwOExEOUdhajlvWUd3ei1FWXdlOHJqc3drT1RUOGhCcGh6bVZhTGswTW1ZdTdMMDk?oc=5"
+      },
+      {
+        "id": "n20261205c2ea6855",
+        "cat": "财税法规",
+        "date": "2026-12-05",
+        "title": "劳务派遣征税新规推动“持证竞优” - 中国经济网",
+        "summary": "劳务派遣征税新规推动“持证竞优” <font color=\"",
+        "pubtime": "09-04 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuRzlXM3RWVlpkS3BZTU5ycTBFMDZ6UGxkV2JFYlRwMlZpNFlMek9yWUpZUXZUdmN3V2c0MU5pNkpSZU95d2lIRzJwSi1ybXZ6MXdrRTJYTmQtd1B4dVgyY1hXLWhrTFpNWWQwVw?oc=5"
+      },
+      {
+        "id": "n20261204883ecca9",
+        "cat": "财税法规",
+        "date": "2026-12-04",
+        "title": "中国新税法引发超级富豪恐慌 - IDNFinancials",
+        "summary": "中国新税法引发超级富豪恐慌 <font color=\"",
+        "pubtime": "08-05 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOEVPQmRsZzhlYXVCUDExOGVFTDdZR3k5U0VtZDVqcTc3VEFlVXlERi00RVppb1hwbjFXVWw3TW44THhFbnJ2T2RYYzVDV0kyZDMtcVBxaFJKbnNyR09maHh4ZGJLZDRtbjVfbzJKaERUeUdUa0UyMk51TW83OXZodUdWeUhwUEZVb1RQNFFLZFIxX3dwNjExN290VGRVc2p0V3h5Q2lhSzBfTkF4SUZWWmU5MFljU2s1Z0lIM0t0Q2NUZFBrRmlnc1ZUcmE4dXhDMWdEcnpCaDBoQmRVaTlNbjJkMHJvdlZmekpKZWJWb0w0bGM?oc=5"
+      },
+      {
+        "id": "n202612046585b020",
+        "cat": "财税法规",
+        "date": "2026-12-04",
+        "title": "葡萄牙住房新规：6%增值税买房，住满一年就能卖！ - 华人头条",
+        "summary": "葡萄牙住房新规：6%增值税买房，住满一年就能卖！ <font color=\"",
+        "pubtime": "07-26 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBUTJSWjBCU2sxVHlHdUJZQkdBNVh3NG5nSTJuNkRpaHZOd2FCSmY0M0lpOUloa19FUjZGY1NpTFlfLXZSemc3NnBCUHpUWXBXSm9NT245cjF3NVB2UFE?oc=5"
+      },
+      {
+        "id": "n2026120421b94dec",
+        "cat": "财税法规",
+        "date": "2026-12-04",
+        "title": "税收新规落地 国内金价大幅上调！对个人有何影响？ - 经济频道",
+        "summary": "税收新规落地 国内金价大幅上调！对个人有何影响？ <font color=\"",
+        "pubtime": "11-04 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KdzlqN1lQYUI2bmw4UGhkMjRSZjg1NHQ3TjZuNjJzWmU3VmN5NFNoSllORy1nU3dlSGY5TXlOdGVtWnp6VkNfSmFTeG5qM1drek9Tb0JVNDdGQ19NZEQweVFwM0NVZW8zMXNCb3RVS01wYm9jaHozQmlXWQ?oc=5"
+      },
+      {
+        "id": "n20261204672f6669",
+        "cat": "财税法规",
+        "date": "2026-12-04",
+        "title": "黄金交易税收新规三问 - 上海证券报电子版",
+        "summary": "黄金交易税收新规三问 <font color=\"",
+        "pubtime": "11-04 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xOENmT2Z1ZUo5c0lNZ2g5U1JuRFNlaHhkUnV1dzg3SDNGQ0V0VXJKMTN5bWVkOTAwVldEZzhjQjFSRVlmNFEzeS14Nkg0ZnRhak1OUXZHb3U0VnFKRnpNa29Dc19ZRnlOLVFTU2Z3?oc=5"
+      },
+      {
+        "id": "n20261204a211d657",
+        "cat": "财税法规",
+        "date": "2026-12-04",
+        "title": "啤酒消费税计征新规4月1日起施行，买啤酒会涨价吗？ - 四川新闻",
+        "summary": "啤酒消费税计征新规4月1日起施行，买啤酒会涨价吗？ <font color=\"",
+        "pubtime": "04-02 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TTGx5Z1RQV1FjNlphNWVGeldXSjNPc1VlQWUxaldBN3hxWHJoaFd5ckFNZjI1WFdJcVQ3TjIyS1VvcXlVOEJPTTYzTHJEWF9EZENrWVN2VVg1LXd5SEhOYzQybw?oc=5"
+      },
+      {
+        "id": "n20261204c032bd45",
+        "cat": "财税法规",
+        "date": "2026-12-04",
+        "title": "你问我答: 中国黄金市场增值税新政影响几何？ - World Gold Council",
+        "summary": "你问我答: 中国黄金市场增值税新政影响几何？",
+        "pubtime": "11-07 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmUTUxcGlIQkZsOUlFeW5KQnJ0MV9sMkxwdV8yNVlTdUVIZGNCcEVRQUxJYkEtTW4xaWVxQWZxSWxGd21DMmppMUR3U0dkV1pnZllWb3JCVzVxaFIzaUkzWVctcU50Z09jQ0E?oc=5"
+      },
+      {
+        "id": "n202612049daf9e53",
+        "cat": "财税法规",
+        "date": "2026-12-04",
+        "title": "上海市法学会财税法学研究会年会在校举行 - 上海立信会计金融学院",
+        "summary": "上海市法学会财税法学研究会年会在校举行 <font color=\"",
+        "pubtime": "11-11 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yMzZEWEVYS205YWJGNFBoaTlPTkVzQmVfUHJJMldyckl6cHk4U29uOERQandkRGtFS1RuTFZpVzdOcGZrNEZ0NEw2aFBiR2JMTGhN?oc=5"
+      },
+      {
+        "id": "n2026120366856ed2",
+        "cat": "财税法规",
+        "date": "2026-12-03",
+        "title": "中国新规削弱税务优势 分析：新加坡信托仍有财富传承吸引力 - 联合早报",
+        "summary": "中国新规削弱税务优势 分析：新加坡信托仍有财富传承吸引力 <font color=\"",
+        "pubtime": "09-07 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oemhhVHJmWXJEbG9idnkyNjFQOUdkQmlvZ0xNTk1PcHU2a1R2WDZZZ3FMQlp5Nks3REJ0WUh5cElQd0d2Q01FTW9GY1NBMG5nOUQ0NE1XckNfbUNINDUtR0stRDhITWtQdkdpaW04TE5pUnM?oc=5"
+      },
+      {
+        "id": "n2026121155d1ad98",
+        "cat": "时事热点",
+        "date": "2026-12-11",
+        "title": "西藏极端天气预警实现乡镇级落区 - 中国科技网",
+        "summary": "西藏极端天气预警实现乡镇级落区 <font color=\"",
+        "pubtime": "12-09 11:41",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iS3l0ODl0TE94WDdqR2pqSVl2SjBMWUd3TnJ1VERxQkdjblNsRWhoTUVUaE1oQmVCSXo4M1hEMmxCSl90d2dsWWk5LWJuUnBzOTB6Vnk0VUJkT1ZnWURpeUFuWEJIT2NWNUtKeFM0OVo?oc=5"
+      },
+      {
+        "id": "n20261211ac9280bf",
+        "cat": "时事热点",
+        "date": "2026-12-11",
+        "title": "打通预警信息发布“最后一公里”青岛召开全市气象高质量发展暨人工影响天气工作推进会议 - 青岛新闻网",
+        "summary": "打通预警信息发布“最后一公里”青岛召开全市气象高质量发展暨人工影响天气工作推进会议 <font color=\"",
+        "pubtime": "12-10 14:15",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rZVg3d1FidUVJb09heWkxeVROU2QybjZjaGtMcWZlTUNWd0VfWkNTWVpzN3RVeFM5T0ZDSEE1VzdsdE1zV2hvTG1UMnVKSm5IYnIxWlBZeTdMSllGTWROTzVYY3RqbDRySzlNVXM2VS1Pa1MyWDlB?oc=5"
+      },
+      {
+        "id": "n20261211aad36449",
+        "cat": "时事热点",
+        "date": "2026-12-11",
+        "title": "马尔代夫受气旋风暴影响进入国家灾害状态，我使馆发布安全提醒 - 上观新闻",
+        "summary": "马尔代夫受气旋风暴影响进入国家灾害状态，我使馆发布安全提醒 <font color=\"",
+        "pubtime": "12-10 21:23",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51VW9oOHRnZktKX3Vtd1RGb0RTQ1NjREhRLVFHRnI0QW52eGM2aUdqMUVxbkNxQWpMSlp4VVhWa2ZkNkdQbG5DWF9KOG03NVl1Z3Jiclh0MU5Qdw?oc=5"
+      },
+      {
+        "id": "n20261211c4eabbfb",
+        "cat": "时事热点",
+        "date": "2026-12-11",
+        "title": "面对有记录以来最强厄尔尼诺，全球气候预警与协作如何展开？ - 南京信息工程大学",
+        "summary": "面对有记录以来最强厄尔尼诺，全球气候预警与协作如何展开？ <font color=\"",
+        "pubtime": "12-09 10:02",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FQ05hR2x6SnFjSkFPYkpqbTg3SHBRV1ZQdHNYT0hYcnliX20xa2pCTnFXMWVXckgzUEtMZVFFX1NtRWhRNHJ4alNiSlFOR1NlSEVOeUF3UVBnQQ?oc=5"
+      },
+      {
+        "id": "n202612119d01c4eb",
+        "cat": "时事热点",
+        "date": "2026-12-11",
+        "title": "寒潮、暴雪、强对流天气预警齐发 - 中国新闻网",
+        "summary": "寒潮、暴雪、强对流天气预警齐发 <font color=\"",
+        "pubtime": "12-07 18:47",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SNkJ0cXJLMHdLTDd4NUlhX1lLc0xKOVBSdUNmTmpqYTUyckN2UXozY1NqUm5qZGlORTM4aU4xQnlPQXp6cDN5YlBFV3BybFBSdHdLTzloUmZKQjgwdE5ieFhPcWhORkxa?oc=5"
+      },
+      {
+        "id": "n2026121178ff4cd8",
+        "cat": "时事热点",
+        "date": "2026-12-11",
+        "title": "强对流天气蓝色预警：江西浙江福建广东等局地有8至9级雷暴大风 - 天气网",
+        "summary": "强对流天气蓝色预警：江西浙江福建广东等局地有8至9级雷暴大风 <font color=\"",
+        "pubtime": "12-07 18:05",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XLXZHVU1JTXRVdW5XdlloSGpTNWlHVURiN1ZnSmE2WmNGaHZ0NzE2Y3FKcGVlSGNxemU1anRjZ3BVZXlIOG5fMWJYU1dWLTZyTnRKRkdFRXEyb3FK?oc=5"
+      },
+      {
+        "id": "n2026121196e5b59c",
+        "cat": "时事热点",
+        "date": "2026-12-11",
+        "title": "长江航运实现分钟级精准气象预警打造全国样板- 湖北日报新闻客户端 - 湖北日报传媒集团",
+        "summary": "长江航运实现分钟级精准气象预警打造全国样板- 湖北日报新闻客户端 <font color=\"",
+        "pubtime": "12-08 17:24",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tMXhsaWc1SVozQlpzUDZvUzBfVDJMdXdSV0YyR3V2STN5NUZ3X1FNS3hxMDZ2ck16V2RvYUlfVzhNcExXLV8wRS03Qk01VU5ySm0ydG5JSWc?oc=5"
+      },
+      {
+        "id": "n202612113047f4f1",
+        "cat": "时事热点",
+        "date": "2026-12-11",
+        "title": "济南市人民政府关于解除重污染天气橙色预警并终止Ⅱ级应急响应的通告 - 济南市人民政府",
+        "summary": "济南市人民政府关于解除重污染天气橙色预警并终止Ⅱ级应急响应的通告 <font color=\"",
+        "pubtime": "12-05 11:50",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYXVuZ3RuREZONjh6U0IybTltcUItSnBGUzVRT0NfNDdEOVZPQklaaGpHRGwtVWlBSDdFbGZlbGVtRkJIamFtZXZHRzFfbkJQc1VYb2xGM2JFalRfS0RDVklUTldDT3F0NjZ1SlR2OXhpVWI0OEMyNW1FWEtnRThXUlp0RmNGa3hTVW82OThXVWtXZw?oc=5"
+      },
+      {
+        "id": "n20261211be1b0a26",
+        "cat": "时事热点",
+        "date": "2026-12-11",
+        "title": "多种天气预警叠加 交通部门多措并举保障路网通行“安全 顺畅” - 上海热线",
+        "summary": "多种天气预警叠加 交通部门多措并举保障路网通行“安全 顺畅” <font color=\"",
+        "pubtime": "12-08 07:20",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZVU1TMTN6ZW9sNU1aQ3RZNEJXdndEQmdkcnFCWmd1RGFpNnZTTG1NRlgxNVdTaWQ1Y0ZSS0F0YzNTQTl3ZkJpWTMydl8zcnhjN0I1bGp2QnRxMlJmRFJQMTVTTm9vaWxfb0t0MnRRUkdKVjRrSzE3SkhuaVhKUQ?oc=5"
+      },
+      {
+        "id": "n20261211308b11b7",
+        "cat": "时事热点",
+        "date": "2026-12-11",
+        "title": "世界气象组织教育研讨会在南信大举办，“妈祖”助力全球早期预警 - Sohu",
+        "summary": "世界气象组织教育研讨会在南信大举办，“妈祖”助力全球早期预警 <font color=\"",
+        "pubtime": "12-10 14:16",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaXZfM081bVlmUUVWcnlORlJ5NXZhY1NpaEZJdWJKNXc5b0wwaHVWVDV3RHE1bW1aVjJuV3FVZG4xYm1BdVVRdUVINjg2Mmx0YmRkbENDSE92RkhFeUNfcWhZUjVrbElnTmViQUtFOWVHcFNsdF9wdFhCSHNYX0l1NU9tcDFESHFlU3ptZw?oc=5"
+      },
+      {
+        "id": "n20261211b1914632",
+        "cat": "时事热点",
+        "date": "2026-12-11",
+        "title": "大雾、暴雪、寒潮、强对流天气预警齐发 - 京报网",
+        "summary": "大雾、暴雪、寒潮、强对流天气预警齐发 <font color=\"",
+        "pubtime": "12-05 19:37",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Nbmpkbk16eGZBQ205Yk5aUGxzMUlucHFVWUdUQlZnb0NGYXk1ODh6QmhENjdnbmJHb3NSNnlNV3JBZ0hZSWZSV3BmQ0xDWmNycmpJbVBTUm42RFFDSXNyZ3BCWXNqUDBPRlV4alJlMzVjQQ?oc=5"
+      },
+      {
+        "id": "n20261211d3e89c49",
+        "cat": "时事热点",
+        "date": "2026-12-11",
+        "title": "明日零时起，成都市重污染天气预警解除 - 川观新闻",
+        "summary": "明日零时起，成都市重污染天气预警解除 <font color=\"",
+        "pubtime": "12-06 14:18",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2US1waTZMZW0xMmNRTjBHdk1tUVhEOXgtZjd3azBSSURNVzRXQzJRX05PNGdHMDBxcFhFMDJuTUFtTjRiMGN2RW9DV1BPUQ?oc=5"
+      },
+      {
+        "id": "n202612114b4d3247",
+        "cat": "时事热点",
+        "date": "2026-12-11",
+        "title": "中央气象台寒潮蓝色预警 - 天气网",
+        "summary": "中央气象台寒潮蓝色预警 <font color=\"",
+        "pubtime": "12-08 08:37",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UeUk2cXRSWnJVeVN4OWxGX3RyZWtZWUlQNjhJYmYzSGhTMkw1Q0tpcncwX3JGTXFBZjJSRDRjRFRNeHZpLUhTdDh2d09uWXl0cU05dEtoeTl5bF96WldEcGNqdU0?oc=5"
       },
       {
         "id": "n202612108ff6ab0f",
@@ -388,149 +795,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pTDBPT2ZiZFpFV2E4N0o3blJISjVGVnUwNElDUGNEbGFCUXJhU2h0dERUODZDLW5HdFZNSi1rMUhSNXJ0a1hPSkQ4UW04dUVlRDl4TlFVN0FYU25ncXFVcm9wbFREbEgtM3ZaWjA4RktwNUk?oc=5"
-      },
-      {
-        "id": "n202612084eb6456a",
-        "cat": "时事热点",
-        "date": "2026-12-08",
-        "title": "军事专家杜文龙将做客珠海大讲堂，解析我国安全环境与战略选择 - 珠海网",
-        "summary": "军事专家杜文龙将做客珠海大讲堂，解析我国安全环境与战略选择 <font color=\"",
-        "pubtime": "12-07 11:44",
-        "expert": true,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yRDV2TFRSaGJQbnFpVU82R1RfZXZQQUg5c3dqcWNlZnFpbm9hZUpEZTlYVzhxY245TWM2OEhzZ0xtQUFnOWtoVTJOalBHd20tZTNOUFA2cDdXSUpuX1MzeXZramd5bWpzUkhJc2RXek5leDJJTkww?oc=5"
-      },
-      {
-        "id": "n2026120802d13655",
-        "cat": "时事热点",
-        "date": "2026-12-08",
-        "title": "今日热榜，社会新闻热搜榜，社会百态热点事件 - 手机网易网",
-        "summary": "今日热榜，社会新闻热搜榜，社会百态热点事件 <font color=\"",
-        "pubtime": "10-06 08:12",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1faTd6WGVjdnJlUHNjQkFObDFCdWtHcC1WX2k3cG5Gek92UDJFUkhIQjlJX0lNWjZUVHl0M25WaGpsbWJrOXJaVThyUUU2b0N3M0VoQQ?oc=5"
-      },
-      {
-        "id": "n20261208b51a63b8",
-        "cat": "时事热点",
-        "date": "2026-12-08",
-        "title": "重磅！国家发展改革委负责同志回应经济社会热点问题 - 中华人民共和国国家发展和改革委员会",
-        "summary": "重磅！国家发展改革委负责同志回应经济社会热点问题 <font color=\"",
-        "pubtime": "03-07 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaVc4LWhrZ2lfenBZaG14Zmc0YnhGdk9ITWloVUtjLXhVLUJlM0NIVzFwTTE1Zk1OWmlSN0o0WHlZTDJrM1dzNmlHdjRJT1ZoRlZvME9mM0c1QkhraWlDT1RBS0FULUVpSkpzRHE1QkxZRjdPZ0NTZlRoeXhGVF9qV185NV9zQQ?oc=5"
-      },
-      {
-        "id": "n20261208bdad6154",
-        "cat": "时事热点",
-        "date": "2026-12-08",
-        "title": "12月8日新闻早知道｜昨夜今晨·热点不容错过 - 京报网",
-        "summary": "12月8日新闻早知道｜昨夜今晨·热点不容错过 <font color=\"",
-        "pubtime": "12-07 09:03",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GN0dmQTlHVFRYRHVweFRqSkZXNm5FMmJ5U1ZWMnF4QjFxYlJrRG8tbHFIbWh5NWpqUEVScWNhUEJlSWhwY3A5am1zdUIwVUs1VFVnSTZBSWJJQXJ5Tl9QV3ExOWNlVTJTYUctbWpUV1FmUQ?oc=5"
-      },
-      {
-        "id": "n2026120849cbd9b4",
-        "cat": "时事热点",
-        "date": "2026-12-08",
-        "title": "“东京玩具展2026”开幕 融入投资等社会热点元素 - 共同网",
-        "summary": "“东京玩具展2026”开幕 融入投资等社会热点元素 <font color=\"",
-        "pubtime": "08-28 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MUHF4cC1TZndLeW1aUDVXM21YVFNBNmFrRk16alJMR1J3RE80SDF6ZERNTUo5V2M3dVMyb25LSWpqNFdhWks4T0lYMFlURER4X2tVTnp4MA?oc=5"
-      },
-      {
-        "id": "n20261207d2220e1b",
-        "cat": "时事热点",
-        "date": "2026-12-07",
-        "title": "中国全球信任度持续攀升（环球热点） --国际 - 人民网",
-        "summary": "中国全球信任度持续攀升（环球热点） --国际 <font color=\"",
-        "pubtime": "06-11 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zUlpWQ0hHWEg0aVJEWmFZN2NMRzFHZmhCWUNIRXdYTUdrelBUdm9nQWxQZ3F0eXR6Z1ByQ0kzUXRDSVlWSVA5cTlUb0NfOGoxZ1dyajZrblZwYUpGX2J5Y3huaENoVGZhMlVMeg?oc=5"
-      },
-      {
-        "id": "n2026120790f03eb6",
-        "cat": "时事热点",
-        "date": "2026-12-07",
-        "title": "华尔街日报中文网_突发新闻，商业，经济，金融，财经，国际新闻，多媒体，视频_华尔街日报中文版_WSJ_The Wall Street Journal - 华尔街日报中文网",
-        "summary": "华尔街日报中文网_突发新闻，商业，经济，金融，财经，国际新闻，多媒体，视频_华尔街日报中文版_WSJ_The Wall Street Journal <font color=\"",
-        "pubtime": "06-26 00:10",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE92T0d4VmVSREp3NFJJR3B3SEdpVmpPd0ctOHNmWmp1V3pHYXplY3ZVdGMwNXZ6QQ?oc=5"
-      },
-      {
-        "id": "n202612077db48064",
-        "cat": "时事热点",
-        "date": "2026-12-07",
-        "title": "国新办举行“开局起步‘十五五’”系列主题新闻发布会介绍“十五五”时期推动经济社会高质量发展有关情况 - 中华人民共和国国务院新闻办公室",
-        "summary": "国新办举行“开局起步‘十五五’”系列主题新闻发布会介绍“十五五”时期推动经济社会高质量发展有关情况 <font color=\"",
-        "pubtime": "04-17 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tWDFueWNldlMtRGd2d1hZajFrNVhBcEZwdFlzQXJ0UzN3SmJDQW5UenNBZG92MlBxSWFRSzhCaXZpeFJCajhJY2FsRG9GWmh5TTY1cmsxbGxGZGhVX3c?oc=5"
-      },
-      {
-        "id": "n20261207c508f4bf",
-        "cat": "时事热点",
-        "date": "2026-12-07",
-        "title": "打好“三个落点” 做强社会热点新闻 - 人民日报",
-        "summary": "打好“三个落点” 做强社会热点新闻 <font color=\"",
-        "pubtime": "12-10 00:42",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IdjZsUHVWeG9HOVlsc3kzUXpIVFdGby1HbjdyX2FVNWxOUjV1R1BfZ2tPb3ZOcTd4Y0kzcldIeHk0X2N1UTZpbGxLdFBJWHhwM0UwajJTOWZGQnF4eWFxRVItWEp0V2l0RjNWOVEtT1BJNExQWWhJ?oc=5"
-      },
-      {
-        "id": "n20261207e665b000",
-        "cat": "时事热点",
-        "date": "2026-12-07",
-        "title": "2023“媒体大工”热点新闻 - 大连理工大学新闻网",
-        "summary": "2023“媒体大工”热点新闻 <font color=\"",
-        "pubtime": "12-27 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fdjc1Tm5vTzN2R3VDaUpVdk8tc09VQTNXN19rRUVCTUEzLWFDQnZ0RHlCZFhiVU94eVVuTHozaUl1UGcyTDM3UmFjMWhKcTBUdjNyQmhSTQ?oc=5"
-      },
-      {
-        "id": "n2026120691c3a5b7",
-        "cat": "时事热点",
-        "date": "2026-12-06",
-        "title": "前央视副台长孙玉胜忆敬一丹：她温和，但说出的话分量不低 - 京报网",
-        "summary": "前央视副台长孙玉胜忆敬一丹：她温和，但说出的话分量不低 <font color=\"",
-        "pubtime": "09-17 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KS2hveUVQZ19HR1g4MVNJYTNETDE3Sm1heUl6VW9XckNNMTcyYnNHVW9GVDZzdUFPZ2tRUUNGZkltNS1HQmFUbTlBM0oyRVl0NkMteS1GaDhvSnFJc3I5RmVJZmxqOUgxdC1GMGNrLTVnUQ?oc=5"
-      },
-      {
-        "id": "n202612065f424466",
-        "cat": "时事热点",
-        "date": "2026-12-06",
-        "title": "AI“假新闻”泛滥 提醒网友需注意从官方渠道核实信息 - 凤凰网",
-        "summary": "AI“假新闻”泛滥 提醒网友需注意从官方渠道核实信息 <font color=\"",
-        "pubtime": "10-11 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vek1nNi1pRjJXTGNScEptQVQydnY2bFhITlg3ZlB2T2U3ZmhFdlpWbUl3dDlKaFotMHAySjZUbThjR0JzQkg2SFp4UmM?oc=5"
-      },
-      {
-        "id": "n2026120656f1d23b",
-        "cat": "时事热点",
-        "date": "2026-12-06",
-        "title": "宋新潮：三星堆是中国考古发掘中最具社会意义的一项 - 腾讯新闻",
-        "summary": "宋新潮：三星堆是中国考古发掘中最具社会意义的一项 <font color=\"",
-        "pubtime": "07-25 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ONUF4eXBfODNtd2c5bzVNZmZoT1ZlVDJTaXhObWRRLW5XTUtOSC1JcEZrQVFlSmpFX0NRU3gxelBCajJGVFBmeHRfcjBRRXpLQ1kxVnVn?oc=5"
       },
       {
         "id": "n20261210ff6cc502",
@@ -795,270 +1059,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvVm4tTnZqdE1VT3BobEtYYjFxRTJYS0dCYU1iMGNpUWJLVDhGQmtCWTI1cTVsRmRreEd1RHRKcVQ4cTB6aXUzLXNfT2kybzRvb3V4RjN4QWgwVHBqNXF4XzN2Q0padVpERWpaMzBwWS1vNTM3?oc=5"
-      },
-      {
-        "id": "n2026120986cef2b8",
-        "cat": "财税法规",
-        "date": "2026-12-09",
-        "title": "城镇土地使用税新规，2027年9月恢复全额征收，减半政策仅一年！ - QQ News",
-        "summary": "城镇土地使用税新规，2027年9月恢复全额征收，减半政策仅一年！",
-        "pubtime": "12-03 10:47",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EdjhJN2RRNU8tdHVXUXZfWVJEbEJtMGZYRTc1Z1M4U0JWdk5JclJ5UTlLb0pocnd5clh0TG4zU3N2T1pKM0hpeTB3T3Q3Sl9rblNLd2Jn?oc=5"
-      },
-      {
-        "id": "n202612091a8f9212",
-        "cat": "财税法规",
-        "date": "2026-12-09",
-        "title": "新规启幕，策领未来——《中华人民共和国增值税法实施条例》发布 - kpmg.com",
-        "summary": "新规启幕，策领未来——《中华人民共和国增值税法实施条例》发布 <font color=\"",
-        "pubtime": "01-04 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4takZNQlVnemk5ek1fcmVMSnJ3cTV2eWNHTDAyRXBMWFdxX0RVT0t3VTVwTDlyS01zWUQ0X19tblBTZFY4YldHaTNqOXE5emtRelotemVRWE0wUGpJcFNtWnNjcHNVN2NCTm9MUlBuQVk?oc=5"
-      },
-      {
-        "id": "n20261206197f6b78",
-        "cat": "财税法规",
-        "date": "2026-12-06",
-        "title": "互联网平台涉税新规实施后缴税商户增32%！税务部门发布多项举措成果 - Jiemian.com",
-        "summary": "互联网平台涉税新规实施后缴税商户增32%！税务部门发布多项举措成果 <font color=\"",
-        "pubtime": "03-01 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fNDU5Tk41VTBOQmhyWjJJc0pqZWRNRzFYTTdNNXhISmJNemFPYTA0R2J1ckNaeHRrZ3ZnVEhFX3BkVzRQZ3U4NVU3OGJDSmwtazlRTkR3WWE?oc=5"
-      },
-      {
-        "id": "n20261206b345bbca",
-        "cat": "财税法规",
-        "date": "2026-12-06",
-        "title": "2026 阿联酋公司税务新规，全球化布局首选 - 潮新闻客户端",
-        "summary": "2026 阿联酋公司税务新规，全球化布局首选 <font color=\"",
-        "pubtime": "06-16 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVVHNhbGp4TTgxdm10MDN1OGMwc1E3RFpXaU16RE1CWWxmTlV6eHB5YktrUjdxb2IxZUVQVENSUmpHMG5CWDZucV9LZGlZVTd4V25wX3NTZk5sMG9oTEdSemE5dlBSLU5ycXZMdkozWExHTVU?oc=5"
-      },
-      {
-        "id": "n20261205008ba842",
-        "cat": "财税法规",
-        "date": "2026-12-05",
-        "title": "离岸信托新规发酵，奈雪 22 亿补税传闻错在哪？ - Sohu",
-        "summary": "离岸信托新规发酵，奈雪 22 亿补税传闻错在哪？ <font color=\"",
-        "pubtime": "12-01 22:23",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsWkVHanVmNDNOTVE0ZWVid0ZJWUprUjAyZUpBV24yanFxdWJ3My1GTmxfOTRTN2M5U3p2UHV5dWtRdlFuaVZFVTNSVm04MGg1WlVr?oc=5"
-      },
-      {
-        "id": "n20261205dd23c93f",
-        "cat": "财税法规",
-        "date": "2026-12-05",
-        "title": "德国拟将节能改造税收抵扣从20%降至15%，热泵纳入新规 - 产业在线",
-        "summary": "德国拟将节能改造税收抵扣从20%降至15%，热泵纳入新规 <font color=\"",
-        "pubtime": "11-25 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EOW1xRWlxVHZRTmx4bTZKa1ZsTDZPX0tESW0wMnRvS3ZKQzRjbzFDc1hEN29YS1luWWNVVnRKQ0E4d0g0WmpZWmVMVEM1bDl5aXlzSldKZHUtcW9hX0dFcjNFd1p6bElw?oc=5"
-      },
-      {
-        "id": "n20261205e7d28f5c",
-        "cat": "财税法规",
-        "date": "2026-12-05",
-        "title": "告别简易计税 劳务派遣步入6%差额抵扣新阶段 - 新浪财经_金融信息服务商",
-        "summary": "告别简易计税 劳务派遣步入6%差额抵扣新阶段 <font color=\"",
-        "pubtime": "08-28 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GaXhOcnhuQmtqSlMxNUd3c1lhamRrSWtLNTc1MFR2UmpyLWxabjUtOFl5cHBiTE9uNUItT3p1elIxeHVjNmtOeVJDRVZmS1pwV1NnTTZHVWNSUjdJQ1FEMTRlVm13SkU4dDlaTndOMzRpdUJVNnVLMg?oc=5"
-      },
-      {
-        "id": "n20261205ae0408c6",
-        "cat": "财税法规",
-        "date": "2026-12-05",
-        "title": "香港基金优惠税务制度新规解析：政策要点与展望 - Lexology",
-        "summary": "香港基金优惠税务制度新规解析：政策要点与展望 <font color=\"",
-        "pubtime": "08-05 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONmhHdmtuTUJTakhwclR6YWlsdFZUVFBGM08yb1pnM2duZDV1azRYVU9LS1EwVl9TMkJvUDk3OG9RdTBCLXgxWUJTZEFSWUVoQ010MTVhM3VGUTNqSktPdHItS1NodE5kVWFEeWItYldCdjczNTFFUjlDdnZQakR5Mzk0M0ZKZ2NoQ0ZF?oc=5"
-      },
-      {
-        "id": "n202612050c026a6d",
-        "cat": "财税法规",
-        "date": "2026-12-05",
-        "title": "中国启动高净值人群全球追溯征税 - NAI500",
-        "summary": "中国启动高净值人群全球追溯征税 <font color=\"",
-        "pubtime": "10-07 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORlloWGFrNkpzWWNfbG9QZU9kYUJjd3JBVmdtNllSU3poY0xUMGRCdEZxYVk4aW9FVVBYczFMY2JYNDJVZ1Z0aXpNYU9tbXlMWlZTY2ExN2gtQW5DMHdiUHVMZXNsVGRzSUpFQkJzekp1b2N4OHNvSVZETGt3NVI2RlZXZkx6MXVIRmJnLVRHRXJIREpKcDVrMldiTFAxaEx3Yng4SkR0RWdueWNkdng3SThtem5CTFBPemg1akpONHk0dFR5SGE2bmdyeHh4aDZrb1BrbXBULXMtanh3c3MxMjBheDFHakZJOXFYRlB2NWxSV1h6dno5Qmlobw?oc=5"
-      },
-      {
-        "id": "n202612052574307a",
-        "cat": "财税法规",
-        "date": "2026-12-05",
-        "title": "巴西跨境新规：小包税降了，但这4种操作风险更高了 - 雨果跨境",
-        "summary": "巴西跨境新规：小包税降了，但这4种操作风险更高了 <font color=\"",
-        "pubtime": "09-23 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xVUx0T1BpX1JwUFVDdGszRjB2UUw1YW9CUUFIRGVmQ1NyMmowYkkwQ1dfcDYyLVJuSWpBTzRvX3pJYXpZRzA2TWI5dWg?oc=5"
-      },
-      {
-        "id": "n202612052215757d",
-        "cat": "财税法规",
-        "date": "2026-12-05",
-        "title": "卖房个税差额20%并非新规 算清账本理性规划更从容 - 腾讯新闻",
-        "summary": "卖房个税差额20%并非新规 算清账本理性规划更从容 <font color=\"",
-        "pubtime": "11-05 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nWkFnU0N1bVdKU2VqRTRFeWRNb2FENmxRMmNIUXVrVmx4QlNXdEpTTnY4ajhwYlpWaHNLLXI1WEx2UzJKbXlacTRubTB6ZTBxcGFBa2F3?oc=5"
-      },
-      {
-        "id": "n202612056a27a48d",
-        "cat": "财税法规",
-        "date": "2026-12-05",
-        "title": "三部门：调整节能汽车、新能源汽车车船税优惠政策 - ThePaper.cn",
-        "summary": "三部门：调整节能汽车、新能源汽车车船税优惠政策 <font color=\"",
-        "pubtime": "07-03 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96WWR4Z0M5SlAwWlBGay1JM2N2Z1NyVHdudW9sZV81ZzV1NDR0aTVSQ1pHeVN1RERZS2RpY3I2UUNjbnFiNy0xYmI5WHk3OG5tUlY2R1hJWXJRb1haU1I4WQ?oc=5"
-      },
-      {
-        "id": "n2026120572fa63df",
-        "cat": "财税法规",
-        "date": "2026-12-05",
-        "title": "离岸信托个税新规落地：税负透明化与合规必要化成趋势 - kpmg.com",
-        "summary": "离岸信托个税新规落地：税负透明化与合规必要化成趋势 <font color=\"",
-        "pubtime": "07-27 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tN2E0bG5NcVA4ZnhNVXBONm44azlwM3JXdjZIY3d5WXg3YmhMdzNEY3UxRmlma1M4Wi1Eb1dXdmtacTl5b3V6b2JhV0FkQk9PZFF4VWZ3VFJDckprTFBkMUhENnRuQmlsX0F5S0hCaVc?oc=5"
-      },
-      {
-        "id": "n2026120570672fec",
-        "cat": "财税法规",
-        "date": "2026-12-05",
-        "title": "11月起新规实施 这七类服务费用由付款企业代扣代缴增值税 - 中国日报网",
-        "summary": "11月起新规实施 这七类服务费用由付款企业代扣代缴增值税 <font color=\"",
-        "pubtime": "09-10 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82LTQ3Y1pON2N0Ul9hOGplcFFuMER1cHV0cWJmTGV5amFtU1RuR1pVRmVMdlpnNzRYWjZoV2t6TlBKeXByV3lKUktZdlJwOExEOUdhajlvWUd3ei1FWXdlOHJqc3drT1RUOGhCcGh6bVZhTGswTW1ZdTdMMDk?oc=5"
-      },
-      {
-        "id": "n20261205c2ea6855",
-        "cat": "财税法规",
-        "date": "2026-12-05",
-        "title": "劳务派遣征税新规推动“持证竞优” - 中国经济网",
-        "summary": "劳务派遣征税新规推动“持证竞优” <font color=\"",
-        "pubtime": "09-04 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuRzlXM3RWVlpkS3BZTU5ycTBFMDZ6UGxkV2JFYlRwMlZpNFlMek9yWUpZUXZUdmN3V2c0MU5pNkpSZU95d2lIRzJwSi1ybXZ6MXdrRTJYTmQtd1B4dVgyY1hXLWhrTFpNWWQwVw?oc=5"
-      },
-      {
-        "id": "n20261204883ecca9",
-        "cat": "财税法规",
-        "date": "2026-12-04",
-        "title": "中国新税法引发超级富豪恐慌 - IDNFinancials",
-        "summary": "中国新税法引发超级富豪恐慌 <font color=\"",
-        "pubtime": "08-05 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOEVPQmRsZzhlYXVCUDExOGVFTDdZR3k5U0VtZDVqcTc3VEFlVXlERi00RVppb1hwbjFXVWw3TW44THhFbnJ2T2RYYzVDV0kyZDMtcVBxaFJKbnNyR09maHh4ZGJLZDRtbjVfbzJKaERUeUdUa0UyMk51TW83OXZodUdWeUhwUEZVb1RQNFFLZFIxX3dwNjExN290VGRVc2p0V3h5Q2lhSzBfTkF4SUZWWmU5MFljU2s1Z0lIM0t0Q2NUZFBrRmlnc1ZUcmE4dXhDMWdEcnpCaDBoQmRVaTlNbjJkMHJvdlZmekpKZWJWb0w0bGM?oc=5"
-      },
-      {
-        "id": "n202612046585b020",
-        "cat": "财税法规",
-        "date": "2026-12-04",
-        "title": "葡萄牙住房新规：6%增值税买房，住满一年就能卖！ - 华人头条",
-        "summary": "葡萄牙住房新规：6%增值税买房，住满一年就能卖！ <font color=\"",
-        "pubtime": "07-26 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBUTJSWjBCU2sxVHlHdUJZQkdBNVh3NG5nSTJuNkRpaHZOd2FCSmY0M0lpOUloa19FUjZGY1NpTFlfLXZSemc3NnBCUHpUWXBXSm9NT245cjF3NVB2UFE?oc=5"
-      },
-      {
-        "id": "n2026120421b94dec",
-        "cat": "财税法规",
-        "date": "2026-12-04",
-        "title": "税收新规落地 国内金价大幅上调！对个人有何影响？ - 经济频道",
-        "summary": "税收新规落地 国内金价大幅上调！对个人有何影响？ <font color=\"",
-        "pubtime": "11-04 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KdzlqN1lQYUI2bmw4UGhkMjRSZjg1NHQ3TjZuNjJzWmU3VmN5NFNoSllORy1nU3dlSGY5TXlOdGVtWnp6VkNfSmFTeG5qM1drek9Tb0JVNDdGQ19NZEQweVFwM0NVZW8zMXNCb3RVS01wYm9jaHozQmlXWQ?oc=5"
-      },
-      {
-        "id": "n20261204672f6669",
-        "cat": "财税法规",
-        "date": "2026-12-04",
-        "title": "黄金交易税收新规三问 - 上海证券报电子版",
-        "summary": "黄金交易税收新规三问 <font color=\"",
-        "pubtime": "11-04 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xOENmT2Z1ZUo5c0lNZ2g5U1JuRFNlaHhkUnV1dzg3SDNGQ0V0VXJKMTN5bWVkOTAwVldEZzhjQjFSRVlmNFEzeS14Nkg0ZnRhak1OUXZHb3U0VnFKRnpNa29Dc19ZRnlOLVFTU2Z3?oc=5"
-      },
-      {
-        "id": "n20261204a211d657",
-        "cat": "财税法规",
-        "date": "2026-12-04",
-        "title": "啤酒消费税计征新规4月1日起施行，买啤酒会涨价吗？ - 四川新闻",
-        "summary": "啤酒消费税计征新规4月1日起施行，买啤酒会涨价吗？ <font color=\"",
-        "pubtime": "04-02 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TTGx5Z1RQV1FjNlphNWVGeldXSjNPc1VlQWUxaldBN3hxWHJoaFd5ckFNZjI1WFdJcVQ3TjIyS1VvcXlVOEJPTTYzTHJEWF9EZENrWVN2VVg1LXd5SEhOYzQybw?oc=5"
-      },
-      {
-        "id": "n20261204c032bd45",
-        "cat": "财税法规",
-        "date": "2026-12-04",
-        "title": "你问我答: 中国黄金市场增值税新政影响几何？ - World Gold Council",
-        "summary": "你问我答: 中国黄金市场增值税新政影响几何？",
-        "pubtime": "11-07 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmUTUxcGlIQkZsOUlFeW5KQnJ0MV9sMkxwdV8yNVlTdUVIZGNCcEVRQUxJYkEtTW4xaWVxQWZxSWxGd21DMmppMUR3U0dkV1pnZllWb3JCVzVxaFIzaUkzWVctcU50Z09jQ0E?oc=5"
-      },
-      {
-        "id": "n202612049daf9e53",
-        "cat": "财税法规",
-        "date": "2026-12-04",
-        "title": "上海市法学会财税法学研究会年会在校举行 - 上海立信会计金融学院",
-        "summary": "上海市法学会财税法学研究会年会在校举行 <font color=\"",
-        "pubtime": "11-11 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yMzZEWEVYS205YWJGNFBoaTlPTkVzQmVfUHJJMldyckl6cHk4U29uOERQandkRGtFS1RuTFZpVzdOcGZrNEZ0NEw2aFBiR2JMTGhN?oc=5"
-      },
-      {
-        "id": "n2026120366856ed2",
-        "cat": "财税法规",
-        "date": "2026-12-03",
-        "title": "中国新规削弱税务优势 分析：新加坡信托仍有财富传承吸引力 - 联合早报",
-        "summary": "中国新规削弱税务优势 分析：新加坡信托仍有财富传承吸引力 <font color=\"",
-        "pubtime": "09-07 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oemhhVHJmWXJEbG9idnkyNjFQOUdkQmlvZ0xNTk1PcHU2a1R2WDZZZ3FMQlp5Nks3REJ0WUh5cElQd0d2Q01FTW9GY1NBMG5nOUQ0NE1XckNfbUNINDUtR0stRDhITWtQdkdpaW04TE5pUnM?oc=5"
-      },
-      {
-        "id": "n20261203ba355806",
-        "cat": "财税法规",
-        "date": "2026-12-03",
-        "title": "德勤｜转让上市公司限售股个税新规！ - Sohu",
-        "summary": "德勤｜转让上市公司限售股个税新规！ <font color=\"",
-        "pubtime": "09-06 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11MFFSdnp3azJMOGJTcHJlM2hfMmliQjRPOFBDT1R2SVdJSFFMcGlrMnNSSy0tVkhnTHdLUjM4ZFlyZ3pSR0twS2lTZWRUU20zY2pN?oc=5"
       },
       {
         "id": "n20261209d511c3a7",
@@ -1327,6 +1327,33 @@
     ],
     "hots": [
       {
+        "id": "h2026121133fc80bf",
+        "platform": "抖音",
+        "tag": "美食,趋势线索",
+        "date": "2026-12-11",
+        "title": "新闽菜“出圈” - 福州新闻网",
+        "summary": "【自动采集·趋势线索】新闽菜“出圈” <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TYUVraElqMk82TldsN2hueEpLVnFmQ2tlaUZ0UjRlbWd3WU9RbHJxZ3Zvem1DbFZ4aUZoWi02SVZFRmlBMkV6ZnBVWUN4MXVPWDhLTXpya2FLQjZmVE0wMVRRVzg?oc=5"
+      },
+      {
+        "id": "h20261211277e7cb0",
+        "platform": "抖音",
+        "tag": "美食,趋势线索",
+        "date": "2026-12-11",
+        "title": "“90后”藏族姑娘钻研藏餐成美食博主吸引粉丝近40万_涉藏动态 - 中国西藏网",
+        "summary": "【自动采集·趋势线索】“90后”藏族姑娘钻研藏餐成美食博主吸引粉丝近40万_涉藏动态 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mZENqeENzSnNiblpiZUhNRnk2UWJuQm5SYTMtUEtPSENzQUhBT21FUHhGaDBLQlU4QUhLVUtGdzBiZWh5SzVhNEtuMzVBbFJMdndEazRHQWt5NnZfM3BNeUVVQTFZTnRWV3R5WUk5QQ?oc=5"
+      },
+      {
+        "id": "h202612116d8b81f1",
+        "platform": "抖音",
+        "tag": "美食,趋势线索",
+        "date": "2026-12-11",
+        "title": "豆腐丸子美食教程_视频_苏里南_新闻 - 华人头条",
+        "summary": "【自动采集·趋势线索】豆腐丸子美食教程_视频_苏里南_新闻 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBybjdpRjNmN2c0RV9BWWVlOUpQUG93MjVKbFhDQzFySmRHd3JYN0xMUGk5VU1oOHQzVHVqZVlaZ0xmeDFTNEJrU3JGLXpYSV9MeURVenR1YVVyVTk0c0N3?oc=5"
+      },
+      {
         "id": "h20261210b9f5cad3",
         "platform": "抖音",
         "tag": "抖音热榜,美食",
@@ -1529,31 +1556,13 @@
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRWZ2aFFwMWl1SUdUSHIwVC1hdGVQX0JDYzhtOGFKdF8tWF9tU0dGMzJta2NTUGZQSDZiTU1DSWRSUXZkbEJiYmRJOUhGcTdVYXcxMUtlaWJWY2psRzc3NlpCSGpLdnpMM3hST0lUOEQwM2FscDRrUXV1cjRaQVBwYXlBT0MxUElVMUJtaXJGNlNqSm0zSkE2NG40OVp6QWxLVUtQVmRoeUtPYjctMmZjbXJmRlM?oc=5"
       },
       {
-        "id": "h20261205a9aab39e",
-        "platform": "抖音",
+        "id": "h202612119008b8f5",
+        "platform": "小红书",
         "tag": "美食,趋势线索",
-        "date": "2026-12-05",
-        "title": "寻味贵州美食教程|糍粑辣椒渎豆腐 - 腾讯新闻",
-        "summary": "【自动采集·趋势线索】寻味贵州美食教程|糍粑辣椒渎豆腐 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4cjk4RVVFWGpXcnU2aTE3cXFxUjQ3UUhacWgyb3RQSHN5VTN4MFFWSDRSSUNXQnRjZF9xem1EbGZjWlVlTlFCZGIwUkZRejBNdU5uYzdR?oc=5"
-      },
-      {
-        "id": "h202612059175fac7",
-        "platform": "抖音",
-        "tag": "美食,趋势线索",
-        "date": "2026-12-05",
-        "title": "芝士土豆鸡肉塔美食教程来！_视频_苏里南_新闻 - 华人头条",
-        "summary": "【自动采集·趋势线索】芝士土豆鸡肉塔美食教程来！_视频_苏里南_新闻 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IOFQyYkZLT0dJYl9ncG5JRUhEdVBubEgyMEdvZ1NfNXpuTGhpZENsby1NXzhPTzZVY1hyMHV4eERHQ0RJQzVfX1l1UGtlM2N5TThFTmNBUVZoT0NLRkE?oc=5"
-      },
-      {
-        "id": "h2026120505e03ee6",
-        "platform": "抖音",
-        "tag": "美食,趋势线索",
-        "date": "2026-12-05",
-        "title": "你知道“邪修做饭”吗？不按套路的厨房鬼才，做美食相当简单 - 华声在线",
-        "summary": "【自动采集·趋势线索】你知道“邪修做饭”吗？不按套路的厨房鬼才，做美食相当简单 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0weW54cl9kWnVNWVJrNmVRcmttOXN6YVg4R0U3M3pwbVFCSDY5YUVnQUw4Q1BNMVBYY3BPcms1ZUNLeE5ZX0tMMjJibHpvaWU1Y2pyQ25qbG9sdGFqQ1A4?oc=5"
+        "date": "2026-12-11",
+        "title": "吃饭！吃不烧心的家常菜饭[干饭人] ​ - 新浪网",
+        "summary": "【自动采集·趋势线索】吃饭！吃不烧心的家常菜饭[干饭人] ​ <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mRmVnNzIzcDZ1ZGllNGgtQi1Rcy0yWXdRMjNMNFFBZ0RBYXU3WnptU1hnc045cXFCLXZoYV9qdGM5M2lCb3dFQU0yS0RZV09tOU01NHh2X1M3ZFpSQlVibnBMZw?oc=5"
       },
       {
         "id": "h202612102daf0107",
@@ -1761,18 +1770,31 @@
         "title": "今天分享一道孩子们都爱吃的家常菜，做法简单， 好吃又下饭 - news.qq.com",
         "summary": "【自动采集·趋势线索】今天分享一道孩子们都爱吃的家常菜，做法简单， 好吃又下饭 <font color=\"",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qaW5qR05MZ1pPaDJPcWNQUlVRNmpqbmxBUkloS25Db09xVWFCUDZ3UzFENzFkUVJob1NZOGhXSGxyX3YzY291NW1QdG9UbkJyQU5pbW1B?oc=5"
-      },
-      {
-        "id": "h202612027a9a1510",
-        "platform": "小红书",
-        "tag": "节气节日,大雪",
-        "date": "2026-12-02",
-        "title": "贵州酸汤火遍全国，7元钱一瓶月销超10万单，美食界新黑马诞生 - 新浪财经_金融信息服务商",
-        "summary": "【节气节日:大雪·趋势线索】贵州酸汤火遍全国，7元钱一瓶月销超10万单，美食界新黑马诞生 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4ycnpPSWVHMVRiSG9oZnY2dE5KcnkwaDNGOUItWnpyaFI5MDhpRW9TczZkVlQ4RVR6bjFyZVpMOGMzMjV6S2R0NERBekJJbmNseTByazA4cDVINzc3cnlCdlR6elBVS25QNGV5ZDlXTHhTbkNobl9IZHF0SEo?oc=5"
       }
     ],
     "skills": [
+      {
+        "id": "k20261211f778d34c",
+        "cat": "拍摄技巧",
+        "date": "2026-12-11",
+        "title": "后入视频拍摄全流程,画面构图收音技巧,新手布光设备 - 肿瘤瞭望",
+        "summary": "【自动采集·线索】后入视频拍摄全流程,画面构图收音技巧,新手布光设备 <font color=\"",
+        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "11-10 11:01",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BZDZ3QjFnZ19GUUFZZ1pZa2FrLXNFS0RieHB0MlNZX3p5YlNxUWJxUXVMTTc4MUE0SkdpUGd4MFNaOFlYNEdRZy1CT2RvdE1ycW1ESw?oc=5"
+      },
+      {
+        "id": "k202612112e100087",
+        "cat": "拍摄技巧",
+        "date": "2026-12-11",
+        "title": "动物医学院零一新媒体工作室开展团学组织新媒体技能培训 - 中国农业大学新闻网",
+        "summary": "【自动采集·线索】动物医学院零一新媒体工作室开展团学组织新媒体技能培训 <font color=\"",
+        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "11-27 17:10",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hb21QbzlHVTM0bER4NlV3SFBuTGRuQVk3ZVRiLWVacFN2TmYzYjN3ZTdPTnNMMmdyYkNocmVwSU5XR0xFb0YzcWN2UXJlNzdNeFA0bHBzcFN3Q2dWNkUxdkEySmZMZ09FUFFTU0doZE1UTDg?oc=5"
+      },
       {
         "id": "k20261210df948305",
         "cat": "拍摄技巧",
@@ -2016,26 +2038,26 @@
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdE82T2hhdk0xVTdNRXFnM3h6MVJabXNDREtpLWd6RXdOUVlwVmZ3QVV0eThBaXVMMElFN1hSR19LMENsMWFISzhDWmtGYy1GVzViUV8yaUFqU2g2TnBtc1otQVRPeDhXYkhNUlpBWEoxLVNoWXJMUlBKdHNXWERLRVRPU21qSktMS0gzNA?oc=5"
       },
       {
-        "id": "k20261204f0fd4688",
-        "cat": "拍摄技巧",
-        "date": "2026-12-04",
-        "title": "桂花拍照小技巧，普通视角也能拍出满屏秋意，好看又好拍 - 腾讯新闻",
-        "summary": "【自动采集·线索】桂花拍照小技巧，普通视角也能拍出满屏秋意，好看又好拍 <font color=\"",
-        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "11-29 14:30",
+        "id": "k20261211021deb9a",
+        "cat": "打光技巧",
+        "date": "2026-12-11",
+        "title": "IC-Light：一键AI照片打光整合包 - 腾讯云",
+        "summary": "【自动采集·线索】IC-Light：一键AI照片打光整合包 <font color=\"",
+        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "05-10 15:00",
         "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzVGlNN3BiZl9wQ1RzajJCd2tTTTcxV01SRUVNQWkwX3ZIMlphY2dVODl5eVFJUUlTdm1FaF9Na0l6V2oxUkx1enRYVW9lWl93TEhDdGV3?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiWTNDZU1Mc2JfYVAxd0NLbmxSVHRweDFWY1l5ZjBIZkRxc21tYTZuTTdRajhlUGRJbFBDSW5OSkJNLUdRRXExMV9XZEVHSG55ZHR2QzAtZXVCOGpk?oc=5"
       },
       {
-        "id": "k20261204078806ae",
-        "cat": "拍摄技巧",
-        "date": "2026-12-04",
-        "title": "如何制作吸睛的产品视频：10大实操要点（2025） - Shopify",
-        "summary": "【自动采集·线索】如何制作吸睛的产品视频：10大实操要点（2025） <font color=\"",
-        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "11-26 16:00",
+        "id": "k202612111ab58fcc",
+        "cat": "打光技巧",
+        "date": "2026-12-11",
+        "title": "暮松大哥的截图教程合集更新[熊猫]——“烟雨江南”“光影氛围感”截图点：西湖家园/七秀画质：旗舰版极致画质七秀名片教程无需打光无需滤镜，要的就是这个光影效果[举手]江南烟雨图片壁纸：http://t.cn/A6m50Zlq 江南烟雨视频壁纸：http://t.cn/A6nlRKxk 早就做好了教程 - 新浪网",
+        "summary": "【自动采集·线索】暮松大哥的截图教程合集更新[熊猫]——“烟雨江南”“光影氛围感”截图点：西湖家园/七秀画质：旗舰版极致画质七秀名片教程无需打光无需滤镜，要的就是这个光影效果[举手]江南烟雨图片壁纸：http://t.cn/A6m50Zlq 江南烟雨视频壁纸：http://t.cn/A6nlRKxk 早就做好了教程 <font colo…",
+        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "11-29 16:00",
         "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05ZUhUYzNjc1JZX2Jxb0l1azV1QmQxTkI5VzVjZnJjTXBCckdvODJrV3NTYTdpMzBHYmo1T0xuN1ktN3U2UjQzanV2bWY2MC05R1RvMGFFejY?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DVU9uX09BeTZubjZLQ3ZGWFBRZmxETV9CakRWbWRWVlIwM01VMEFwT0psWTJjOWlVZzU3ZXlFcS1zekl4VTZCTG1QaVRsV3UwN0xGLWhONjYwamtHenp3UFROMA?oc=5"
       },
       {
         "id": "k20261210e5bc5259",
@@ -2280,26 +2302,15 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83T2hLSXlPZVZIY3ZiZHRhMHhkd2NGZzVlMXpLTnc1dEhObTlxX3BzT1hzc3VSRjlLUjRVNXhJbnBVVzRJNm1zTFBkbm50cXFTYW5BV0w3Q2xCaFJWbHNncg?oc=5"
       },
       {
-        "id": "k20261207ca7f5e70",
-        "cat": "打光技巧",
-        "date": "2026-12-07",
-        "title": "《红色沙漠》女主战场之光套装获取教程 - 17173",
-        "summary": "【自动采集·线索】《红色沙漠》女主战场之光套装获取教程 <font color=\"",
-        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "03-25 15:00",
+        "id": "k202612110eaa52e9",
+        "cat": "剪辑技巧",
+        "date": "2026-12-11",
+        "title": "Remotion服务端渲染教程：Node.js自动化生成视频获取与部署全指南 - 腾讯云",
+        "summary": "【自动采集·线索】Remotion服务端渲染教程：Node.js自动化生成视频获取与部署全指南 <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "06-16 15:00",
         "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uako3a0tUNThGM0NlUU8tNDZ0aWtuQVhuOGRBZU8yLTM5X21BVHY5bVQ3clpOWXBGdjdhWlo0Nl80bnJ3UmFJT2kyUFlmMS1qOUt4Q29qQzVxa2tsem10SFlZNU4?oc=5"
-      },
-      {
-        "id": "k202612053ec2229c",
-        "cat": "打光技巧",
-        "date": "2026-12-05",
-        "title": "#最终幻想14[超话]##ff14##ff14装修##光之装潢师# 去年8月装的沙M封层，黑灰调现代风，做了那种一看就很适合韩国人住的房子学习了一下小熊老师的打光教程，感觉自己的打光技术得到了突飞猛进的发展，老板说灯管可以随便用我用得好爽.jpg 现代风我永远的舒 - 新浪网",
-        "summary": "【自动采集·线索】去年8月装的沙M封层，黑灰调现代风，做了那种一看就很适合韩国人住的房子学习了一下小熊老师的打光教程，感觉自己的打光技术得到了突飞猛进的发展，老板说灯管可以随便用我用得好爽.jpg 现代风我永远的舒 <font color=\"",
-        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "01-30 16:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NMUlXbnM1RF85aDFDZzI2NDFobVpsampCM2syNkVaOG84RDJWTU9YWjBQN3h2NUNWQldCRzRfOVNXU0ZKUDdlTThLSGxtdjA5ZDR4Mmh0azZ5OTdudFRaanctZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YOXBnY3JWeUpmaWFlTVBJWlB1TVZqc1hnWGJkdEhPUVRib1BUUXlRa3ZtNmY2S2Yya0ljWnp3aTdEWmluQmxLOXVGcHgzcTVQS25iaGlYUDZQT2hSYm9WMQ?oc=5"
       },
       {
         "id": "k20261210f517b620",
@@ -2553,17 +2564,6 @@
         "pubtime": "11-02 16:00",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmNEFrVVhzdU9laHZXQ2puUnBiUzNoY0FKbnAxVmdydVkwLXJ6bXljVDBWSEFPbURYb09meFFQZ0kwSG1QNXVsOXQwM2RmZw?oc=5"
-      },
-      {
-        "id": "k2026120416ea83e4",
-        "cat": "剪辑技巧",
-        "date": "2026-12-04",
-        "title": "Remotion Skill 实测：用 React 代码生成视频，AI视频制作完整教程 - 302.AI",
-        "summary": "【自动采集·线索】Remotion Skill 实测：用 React 代码生成视频，AI视频制作完整教程 <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "01-28 16:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEJ2ak11ajZxUEFnWXdnWjhNSkdIamZyQUZieVNMY2d6RmwxbExDbEpaYjN6Wk5YNkgyUTNyYTNfQUQzZjZjQmFFbUlEUk9MUngtQXlSeHFPWV9ZVi1jQklSVFA2eGFOOE90eHRuTU1kSFdjWGg3Wm5sbktWcWtFQWxtQlotWEtM?oc=5"
       }
     ],
     "reviews": []
