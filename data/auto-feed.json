@@ -1,6 +1,6 @@
 {
   "app": "拜托了荔枝-自动推送",
-  "updatedAt": "2026-12-13T22:12:59.832829+08:00",
+  "updatedAt": "2026-12-13T23:38:13.499345+08:00",
   "note": "本文件由 GitHub Actions 每日自动采集生成，仅供工作台读取，请勿手动编辑。",
   "data": {
     "news": [
@@ -69,6 +69,17 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHOTAtLW9ZcUV6T1VHeGhlUUJRa2xnYWh2UTM5bjVGLWpiZkU4SHJYdzBMOFEzNU5PRHpqNmpZMUg5YldMLXcybHNaT24tTTkxUkFJam93QWJySTUwOFlpTjBmYjdfTFlrNjB1N1piRmgyTFZqcFgw?oc=5"
+      },
+      {
+        "id": "n20261213e29742fe",
+        "cat": "AI资讯",
+        "date": "2026-12-13",
+        "title": "焦宝教授学术成果《生成式主体：AI原住民儿童的人工智能主体观》发表 - 吉林大学",
+        "summary": "焦宝教授学术成果《生成式主体：AI原住民儿童的人工智能主体观》发表 <font color=\"",
+        "pubtime": "10-28 15:00",
+        "expert": true,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KNzJLMXZ3QU1yQkRHMWtiU3UyUUJnT0tmNFprQ1FfR09yZVJPWWJTa005SDJmZDdjZzl3cTFOZi01MjdKbW5TU3IyTkRPbkVCeVdCWVBn?oc=5"
       },
       {
         "id": "n20261212475e6463",
@@ -256,17 +267,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FZk9CcVJ1Mzd5ZFpuVE8waUJOWVFRWnhxQU52bXFldnhOV0lROTdlRXVDVE5nYnlLbjZaTS1sTDFNYjVCRGM3ek9LbnN2WW94alhPVlNDTDZtMVhwOVlJRFd6N0hFdw?oc=5"
-      },
-      {
-        "id": "n202612113d228b35",
-        "cat": "AI资讯",
-        "date": "2026-12-11",
-        "title": "美国官员警告前沿人工智能实验室存在办公场所安全漏洞 - Unite.AI",
-        "summary": "美国官员警告前沿人工智能实验室存在办公场所安全漏洞 <font color=\"",
-        "pubtime": "12-10 22:47",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmdkSVpkb2cyWkwzc3Z1X3dJT21tdjd3bkNfOTYyYW9xN3Z3ck02TVdUV29OZnVKMkJHODd6T3N1dmpnT1NHVkd5RlNHSGpPMlFyMmU5cGpMVVFwZmNzNDJIdmlmMDhoODhqZnZLdl9GeFZfM3BpRjIzcmdTdDJhbGRrNEgyQ24yRzNzcHZWV05WQQ?oc=5"
       },
       {
         "id": "n20261213f9e66bde",
@@ -588,6 +588,17 @@
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuM1F5WGJXbEk1aVZGTTI3NGp1V1E5TFFRYVgwSGxCYmZFb1FtdFRnVXZTd2lMOHVuendkcGExRjBWQzZJRlc1RmtnME42NURPcS01eTZQWUpDVVRLRDlndlNWOA?oc=5"
       },
       {
+        "id": "n20261213ab0607f9",
+        "cat": "时事热点",
+        "date": "2026-12-13",
+        "title": "酱油、漫森、花笙爆款亮眼！AI剧漫剧一批“新”题材破圈爆量！ - ThePaper.cn",
+        "summary": "酱油、漫森、花笙爆款亮眼！AI剧漫剧一批“新”题材破圈爆量！ <font color=\"",
+        "pubtime": "06-25 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIdWd3Vmh0NkZFcG5sclJ2Tzd6cjlDN3hFVHNFV24zdVY1aTIwRXlPdHRqZ3ZzX3AtX0t6aHJGVXYyUjVvbFotek9NQ2FsMUtXTlJGcTBmaU9Ob3N0Zmo5WA?oc=5"
+      },
+      {
         "id": "n2026121265c88a49",
         "cat": "时事热点",
         "date": "2026-12-12",
@@ -784,17 +795,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9maWRGSDV0bWREVXBIT2l2NmxXQllzR29nN0lWQURxYVZ2YlgyY1BrelNiRjF0TWctQTVwWnJFUE1FX0dIYzNTd0J2ajQ3OHc5bGg0dE92aWE?oc=5"
-      },
-      {
-        "id": "n202612126ced4b30",
-        "cat": "时事热点",
-        "date": "2026-12-12",
-        "title": "科技日报社社会责任报告（2024年度） - 中国科技网",
-        "summary": "科技日报社社会责任报告（2024年度） <font color=\"",
-        "pubtime": "06-15 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51Z3BsMjVSVzJUR1d2cU1ORks2UVlHdlU3cFdVcWtMNGZrS1F0NXM3SFMya0dHdjlHaFFrUVBYY3VvbFZGREp4ejF0aFIyWWpHMHVDRFhzWTg0YmRlbGZTSzBGTklhTVlsdDFqZkJYczg?oc=5"
       },
       {
         "id": "n2026121372b6d318",
@@ -1435,6 +1435,15 @@
         "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOM3pKNHVPLXJBcUIxYW1rSVRMcmZtSnNJWlREc1B2NlRHaUtQZFRWaXdGLTRwVWlQNGVCLXVobUswMXpkUzJBa1FXVVNHWmFaVTJVUzdLTl8xQ3dSTi1nUFBmNG8zNXFVaGhhYlp6amhfS2M4dWhLdTFWTExDQVNlSGhMNFIwb0pyMExSaU80dG1wT3doU3JqZXc2Sm41b0VNeXlDaHY2V0xtU0pHTllacFFyYkItWEFpS2txM013UFdOVHBPcnJrNjEtR2VwVXF1SVBvcnJONE02Q1FOcmI4TWJ4RFlTc29FbFpITml6T2dPTEhHb0lZbGd0TWtGVlZieTdSNjJzNDhoaWRFeGw5eDF0YlJXRENtZkk1Q3NhblpGM3kzbjJGbkFlcGRCNXVKQ3NQTmNBY25uVjdadkYwaXljd0hYUnFPNW5JY0kyanhyN0dqNkk0bG5wbHFHVnRWTXBsNVZLYzVidXBSd0xYN2FnNHR0RVE?oc=5"
       },
       {
+        "id": "h202612134c861761",
+        "platform": "小红书",
+        "tag": "美食,趋势线索",
+        "date": "2026-12-13",
+        "title": "8 道用鹿茸菇做的家常菜，食材简单，做法也不复杂，厨房小白也能轻松上手。给大家几个照着做不容易翻车的小细节：▫️鹿茸菇提前泡发洗净，挤干水分，这样炒出来更脆嫩入味▫️肉类焯水一定要冷水下锅，加姜片去腥，汤会更清亮不腥▫️炒青菜时大火快炒，口感才会脆 - 新浪网",
+        "summary": "【自动采集·趋势线索】8 道用鹿茸菇做的家常菜，食材简单，做法也不复杂，厨房小白也能轻松上手。给大家几个照着做不容易翻车的小细节：▫️鹿茸菇提前泡发洗净，挤干水分，这样炒出来更脆嫩入味▫️肉类焯水一定要冷水下锅，加姜片去腥，汤会更清亮不腥▫️炒青菜时大火快炒，口感才会脆 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjR2Fack4zdkR5TFpwakFjNXI0Q0Ztek1OazdjbEZNY0VEczczd1JidzlQVUV4eHBFYXRrMHNIRUd1Y1NLeEFBOFdtY0ctbzhCbFNjZDVEZFhUYVptSkhuNm9USQ?oc=5"
+      },
+      {
         "id": "h2026121201eeb617",
         "platform": "小红书",
         "tag": "美食,趋势线索",
@@ -1532,15 +1541,6 @@
         "title": "家常菜|啤酒鸭做法： 1、油热下鸭肉炒干水分，放入干辣椒、姜片、八角、香叶、桂皮、花椒炒香2、加入生抽、老抽炒出酱香3、倒入啤酒，加入盐、胡椒粉、糖调味4、所有食材倒入高压锅，上汽后压8分钟，放入蒜、蚝油，大火收汁#21天冬日打卡计划# #三餐四季# #我家的一 - 潮新闻客户端",
         "summary": "【自动采集·趋势线索】家常菜|啤酒鸭做法： 1、油热下鸭肉炒干水分，放入干辣椒、姜片、八角、香叶、桂皮、花椒炒香2、加入生抽、老抽炒出酱香3、倒入啤酒，加入盐、胡椒粉、糖调味4、所有食材倒入高压锅，上汽后压8分钟，放入蒜、蚝油，大火收汁 color=\"",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51YWIzcWxKa1hyTjlaTVM0cVpLZncxZElFQzhTd3BOZlJOUGJOUmdITDFnMnV5ZHpHUnZsN0hqd0NmRVo5YkVhREdldHpfOEVyNTBfWkRyRHdILVA5cXUySlFuQlZhN1pJeTVlNWZXb05uWnVmTnc?oc=5"
-      },
-      {
-        "id": "h20261208890ca367",
-        "platform": "小红书",
-        "tag": "美食,趋势线索",
-        "date": "2026-12-08",
-        "title": "紫菜汤，喝出新花样～#简单美味家常菜做法##我的美食日记# ​ - 新浪网",
-        "summary": "【自动采集·趋势线索】紫菜汤，喝出新花样～ ​ <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IZ2plZ2FrSHNJR2tpWTZreDR4OE55Y2R2akJBdDAwNm1rd04wS2hxNUd3MFRGb3laQllBcGUtTGhiMjBJYk5zSWM1RkQwMkNiYW54VGtHSWRBaERMYTlzQlBNYw?oc=5"
       },
       {
         "id": "h20261213069265ee",
@@ -1992,6 +1992,39 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCWk5xVVM3RVRvbGRVQXpiUFdmZlRyTExvNktNT2lSdVgtTEhqT05Zd0J6cHlqSXhGR195VmY1V2Rjdld4UzIwSWtBdTBmUkl1UUpjZUF4ZHl1Zw?oc=5"
       },
       {
+        "id": "k20261213f517b620",
+        "cat": "剪辑技巧",
+        "date": "2026-12-13",
+        "title": "OpenCut 开源视频剪辑工具详解：Classic版与重写版对比及部署实践 - CSDN",
+        "summary": "【自动采集·线索】OpenCut 开源视频剪辑工具详解：Classic版与重写版对比及部署实践 <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "11-21 16:54",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zOEVFU0JvU2k0Y1VFbFJJNkdzazBOaDZDWmdTYS1ZY0h1T2NQS1U0SlJoRXhHSGZFSW1ESzctX3R2Wmgwc2lSQ3FpX05VUFFETlRJeE83UWJuRVA2ZG44?oc=5"
+      },
+      {
+        "id": "k2026121369b9de88",
+        "cat": "剪辑技巧",
+        "date": "2026-12-13",
+        "title": "新手制作采访类视频，几招学会引导被采访者，让你的拍摄更高效 - 凤凰网",
+        "summary": "【自动采集·线索】新手制作采访类视频，几招学会引导被采访者，让你的拍摄更高效 <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "08-08 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nLTNxeWp1ckNLSjdrckZSemN4UzZhbnJELVpEaGNUYktVcERTS0ZZb2VzbzVNU0NUMWdldjBZRUlMNWszZXNCMA?oc=5"
+      },
+      {
+        "id": "k202612130eaa52e9",
+        "cat": "剪辑技巧",
+        "date": "2026-12-13",
+        "title": "Remotion服务端渲染教程：Node.js自动化生成视频获取与部署全指南 - 腾讯云",
+        "summary": "【自动采集·线索】Remotion服务端渲染教程：Node.js自动化生成视频获取与部署全指南 <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "06-16 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YOXBnY3JWeUpmaWFlTVBJWlB1TVZqc1hnWGJkdEhPUVRib1BUUXlRa3ZtNmY2S2Yya0ljWnp3aTdEWmluQmxLOXVGcHgzcTVQS25iaGlYUDZQT2hSYm9WMQ?oc=5"
+      },
+      {
         "id": "k20261212f60db222",
         "cat": "剪辑技巧",
         "date": "2026-12-12",
@@ -2001,39 +2034,6 @@
         "pubtime": "12-10 20:06",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40SVY0NHY4MW9DczFJM2JGYm5OMElZWlppYzBGUVhPUjBPUF8xaEVKSEE3UmRmamlnRXNwX0xCdmpOTTVQN0ZjeWl6SGJBczh3bjgyM3QwT2t1ZlpsUHJ1b183bw?oc=5"
-      },
-      {
-        "id": "k2026121216ea83e4",
-        "cat": "剪辑技巧",
-        "date": "2026-12-12",
-        "title": "Remotion Skill 实测：用 React 代码生成视频，AI视频制作完整教程 - 302.AI",
-        "summary": "【自动采集·线索】Remotion Skill 实测：用 React 代码生成视频，AI视频制作完整教程 <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "01-28 16:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEJ2ak11ajZxUEFnWXdnWjhNSkdIamZyQUZieVNMY2d6RmwxbExDbEpaYjN6Wk5YNkgyUTNyYTNfQUQzZjZjQmFFbUlEUk9MUngtQXlSeHFPWV9ZVi1jQklSVFA2eGFOOE90eHRuTU1kSFdjWGg3Wm5sbktWcWtFQWxtQlotWEtM?oc=5"
-      },
-      {
-        "id": "k20261212b0fcb496",
-        "cat": "剪辑技巧",
-        "date": "2026-12-12",
-        "title": "OpenShot 4.0跨平台免费开源视频剪辑工具安装与实操指南 - CSDN",
-        "summary": "【自动采集·线索】OpenShot 4.0跨平台免费开源视频剪辑工具安装与实操指南 <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "11-18 23:26",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6bC1hdmU0NUMtc25ZNFBzRnFCbHk0ZDFrRUlNUzZ6NzNFMEhfSjdzSnJENGRobkNNYkg4bU9jRzlVLUJRN0dtMHdOQ0h4ZDVKQUVIaWhjcndUc2tzUGdj?oc=5"
-      },
-      {
-        "id": "k2026121201f4ac99",
-        "cat": "剪辑技巧",
-        "date": "2026-12-12",
-        "title": "趁热，上课！小青新青年夜课堂上新报名啦！ - ThePaper.cn",
-        "summary": "【自动采集·线索】趁热，上课！小青新青年夜课堂上新报名啦！ <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "07-21 15:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RdnRoQkprVzlNOFFjU3lCcTEzRXFRWV96ZENmWDJENjBVZmRKRDRTN1RjOUsxMnlzY3BJb0tDdnFVWk1DWGJYYnpLb0NKVWlvYUF3MWZlZ1RQTzlUdTVpaw?oc=5"
       },
       {
         "id": "k202612131bd7fef9",
