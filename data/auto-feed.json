@@ -1,6 +1,6 @@
 {
   "app": "拜托了荔枝-自动推送",
-  "updatedAt": "2026-12-16T04:03:03.838593+08:00",
+  "updatedAt": "2026-12-16T05:16:56.607865+08:00",
   "note": "本文件由 GitHub Actions 每日自动采集生成，仅供工作台读取，请勿手动编辑。",
   "data": {
     "news": [
@@ -91,6 +91,39 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HR1NCR1A2eWdpUUFsRDNPLXNleXdVQXdPb0pWLXpwMUNmbHNUOHBDX2hhdk56VEZBa0R6YmhPNEY4WUhZMEgtWDZueHFzdEdBc000bWtWWHI?oc=5"
+      },
+      {
+        "id": "n202612165daef1ab",
+        "cat": "AI资讯",
+        "date": "2026-12-16",
+        "title": "【长虹入选2026年度四川省人工智能应用服务商】PjTime.COM 行业新闻长虹 - 投影时代",
+        "summary": "【长虹入选2026年度四川省人工智能应用服务商】PjTime.COM 行业新闻长虹 <font color=\"",
+        "pubtime": "12-15 20:30",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xNTVOZjhIb0s0d0tFdGlrWWtJejlCeWlubVZOVEM3UjBfbUthYW5LQjA4UDN0Q2MzQi00MG9xaENpWEg5bkxyOHhBQzJQbllScG1hNnJKSFdtZzFE?oc=5"
+      },
+      {
+        "id": "n20261216f373663c",
+        "cat": "AI资讯",
+        "date": "2026-12-16",
+        "title": "亚马逊拟推出多款移动AI设备，AI人工智能ETF平安(512930)标的指数回调蓄势，板块配置机遇凸显 - 东方财富网",
+        "summary": "亚马逊拟推出多款移动AI设备，AI人工智能ETF平安(512930)标的指数回调蓄势，板块配置机遇凸显 <font color=\"",
+        "pubtime": "12-12 06:36",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhVlNGc2JBN0s2QmVmbXh5WWNvcmVOd0o4cC1XRlZvc3B5RUcxTlo1aEpKRndHWXd1RTB1WmQwNGhFTHZuVkxUUDdIcGk5c052Uk92OEFILVo1X0tpcmROaA?oc=5"
+      },
+      {
+        "id": "n20261216fb65a83a",
+        "cat": "AI资讯",
+        "date": "2026-12-16",
+        "title": "智媒向新 聚力同行——世界媒体峰会释放AI赋能传媒新信号 - 经济参考报",
+        "summary": "智媒向新 聚力同行——世界媒体峰会释放AI赋能传媒新信号 <font color=\"",
+        "pubtime": "11-06 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWFzZF9jYWdEOWFsbU9PeEdyRDAxREc3TW43Y2ljTWNJUm9xNGZqYjVGVXZBU2h0VFdqcnpxZVFsbjhnTGZLS0Jkbm9PR0lhbmR1RERIZ01XUFhYVFQ5V1A1YzBjRldZMWYtQ0t1dTNOUG1XS2Rqc2ZLQThtNkFZWA?oc=5"
       },
       {
         "id": "n20261215438b621f",
@@ -236,39 +269,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HRi1RRG9oVV94TWUyZ0pYd0trSUwxdEVZVHJ2TkdqbDgyMFF0dy1oczdtM2ZDTGZoenVHQkJXUTdrMWRPRGRvak1BXzBzeXpsczJMbFlHOFdiRzgwd3JjUg?oc=5"
       },
       {
-        "id": "n2026121276938249",
-        "cat": "AI资讯",
-        "date": "2026-12-12",
-        "title": "湖北成立人工智能FDE生态联盟 助AI规模化应用 - 中国新闻网",
-        "summary": "湖北成立人工智能FDE生态联盟 助AI规模化应用 <font color=\"",
-        "pubtime": "12-11 18:39",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PYkM4SG92UnhWQWVDM3Q0UmtqNWZRQWhmem1GZzJvNEN6R1VnRURJb3FYZWNzOGNwcmw4dGpHenpmN2tiQlA3VlhXMUhmRk5lVmh2SlItSnJKd2ROT2hFZ3RuVnlYMnZ0?oc=5"
-      },
-      {
-        "id": "n202612129c5ee676",
-        "cat": "AI资讯",
-        "date": "2026-12-12",
-        "title": "AI如何成为公共产品？国际人工智能开放创新会议开幕 - 紫牛新闻",
-        "summary": "AI如何成为公共产品？国际人工智能开放创新会议开幕 <font color=\"",
-        "pubtime": "12-11 18:43",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hXy13SW9Bd1AtdGY5MFhlUFZlRjdCSG50d2kyQXBwZ01YZXFTOEpXWldfSlpMYndDTWg4d212VUdqMzFDWS1uS3BmVHdNRF9CdWV4MmRMU0VmUzdiNExlR2RuWmVlYThT?oc=5"
-      },
-      {
-        "id": "n202612127969966d",
-        "cat": "AI资讯",
-        "date": "2026-12-12",
-        "title": "中国—印尼人工智能应用合作中心正式启动 - 广西新闻网",
-        "summary": "中国—印尼人工智能应用合作中心正式启动 <font color=\"",
-        "pubtime": "12-11 12:19",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KTzJzUkdqN1d2T2RNRHVQRVNXYjZfem1QYk56WWVEZjdMX2dOSFFQVlplQ29ua1NvMDdyMFVFME1ycDZ5VnJVT2QtYzlBeXlGbnNKZE1aZ0VsekRJdG1LUVZpWUd5M1l6TFc2MU9sWjhISzEyVGExOWJ6TXdEX1U?oc=5"
-      },
-      {
         "id": "n20261216883ecca9",
         "cat": "财税法规",
         "date": "2026-12-16",
@@ -289,6 +289,17 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GcWJrNENvLWpGQTVyZVNadExJdnFVSndKYUNYTlBHYVNpdVBOdG0yendieFNBNmt6LUFlU2lQbXNyZ0ZxMWMydEI0c2ZtR2VjYVJaVGRvYkpKTEIyNmNiZ0NWTm0?oc=5"
+      },
+      {
+        "id": "n20261216c2ea6855",
+        "cat": "财税法规",
+        "date": "2026-12-16",
+        "title": "劳务派遣征税新规推动“持证竞优” - 中国经济网",
+        "summary": "劳务派遣征税新规推动“持证竞优” <font color=\"",
+        "pubtime": "09-04 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuRzlXM3RWVlpkS3BZTU5ycTBFMDZ6UGxkV2JFYlRwMlZpNFlMek9yWUpZUXZUdmN3V2c0MU5pNkpSZU95d2lIRzJwSi1ybXZ6MXdrRTJYTmQtd1B4dVgyY1hXLWhrTFpNWWQwVw?oc=5"
       },
       {
         "id": "n2026121521b94dec",
@@ -522,17 +533,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96WWR4Z0M5SlAwWlBGay1JM2N2Z1NyVHdudW9sZV81ZzV1NDR0aTVSQ1pHeVN1RERZS2RpY3I2UUNjbnFiNy0xYmI5WHk3OG5tUlY2R1hJWXJRb1haU1I4WQ?oc=5"
       },
       {
-        "id": "n2026120572fa63df",
-        "cat": "财税法规",
-        "date": "2026-12-05",
-        "title": "离岸信托个税新规落地：税负透明化与合规必要化成趋势 - kpmg.com",
-        "summary": "离岸信托个税新规落地：税负透明化与合规必要化成趋势 <font color=\"",
-        "pubtime": "07-27 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tN2E0bG5NcVA4ZnhNVXBONm44azlwM3JXdjZIY3d5WXg3YmhMdzNEY3UxRmlma1M4Wi1Eb1dXdmtacTl5b3V6b2JhV0FkQk9PZFF4VWZ3VFJDckprTFBkMUhENnRuQmlsX0F5S0hCaVc?oc=5"
-      },
-      {
         "id": "n20261216d8dd3f40",
         "cat": "行业动态",
         "date": "2026-12-16",
@@ -564,6 +564,17 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGOUZzeVl4T1pFelJNeG1NZTgwMXBEUk9QYUkzLXNWbVo0T3lOM2RhTy0wTllVUkEwcjlSS2xaa1kwNm8zMXowcDM4b3lDVU1Y?oc=5"
+      },
+      {
+        "id": "n202612161e0b7fd1",
+        "cat": "行业动态",
+        "date": "2026-12-16",
+        "title": "2026年中国电竞行业市场规模、发展趋势及前景研究报告 - eu.36kr.com",
+        "summary": "2026年中国电竞行业市场规模、发展趋势及前景研究报告 <font color=\"",
+        "pubtime": "10-25 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fWlBFbWZLczMxdFlCYnhGeU5zYzFVejhiN3V4Y2NxQmIycFpKcDRqOG9mT1hwbTRFZ2NHVnB6THJiRzZxc1h5ckFiTWtKdGp0T01B?oc=5"
       },
       {
         "id": "n20261213f9e66bde",
@@ -786,17 +797,6 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3Rlo5TFByVGdBSlVUYlRTdEY4WlVHNkI1QzF1SUlTSFFJcGpxZEhXWW5TSmxZYjFmSTZSUUg1bXVZTl8tcURuTWpYSDh0VFBEcXhN?oc=5"
       },
       {
-        "id": "n202612055a82d965",
-        "cat": "行业动态",
-        "date": "2026-12-05",
-        "title": "2026年中国工业软件行业市场前景预测研究报告（简版） - 雪球",
-        "summary": "2026年中国工业软件行业市场前景预测研究报告（简版） <font color=\"",
-        "pubtime": "05-19 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91OVp1eWNLOWZsekFvZEZPQ0ZGanI4SGJBMjB4Ym9PR0VxTHAwSklwSERGVWVYQzAxVXlnUWpwT1U0WlIwSVZBdnlNZUhlXzR1?oc=5"
-      },
-      {
         "id": "n20261216371aa638",
         "cat": "时事热点",
         "date": "2026-12-16",
@@ -817,6 +817,17 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOWFsdWU3NlhCUGh5bGdvM2h3T0RUY0plYWFXYW9TVTVxUGNKVGcwVlp3RUNnTjJ1R3BncThkYWh6OGNVekJROFBLU0Rtd2QzaGE0aFE3TFR1RTdBcXZENkQ0RkpVZThUNlRZTXpxSXhfSDlVT2JKWjZkd0Jka3BuMmZB?oc=5"
+      },
+      {
+        "id": "n20261216123d9725",
+        "cat": "时事热点",
+        "date": "2026-12-16",
+        "title": "经纬度｜“纯过日子”绝不等于“低欲望” - ThePaper.cn",
+        "summary": "经纬度｜“纯过日子”绝不等于“低欲望” <font color=\"",
+        "pubtime": "11-24 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45bWdiLWJpV01IN0VzbzRxSWJrcXRxZXVKeGcyMm9VSWJsVWs3eDFjSkZVZVJ5ZEc3eGxEWndnNFluUzFRRVJNNUVKbmVjRFhTUmF3QVV0TDV2VTI1MG1YXw?oc=5"
       },
       {
         "id": "n202612156ced4b30",
@@ -1050,17 +1061,6 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqQlZvOVpRZjdUODdObWc4TDhFdkpKcTBjZ2JrNFFYQjI3MC01YUZBNW9UMUNSVHJLTWFTTkJkTzFXQXpGdWJoTEJYY3VLQTRHRzU0?oc=5"
       },
       {
-        "id": "n2026121252ac7de7",
-        "cat": "时事热点",
-        "date": "2026-12-12",
-        "title": "教育部组织北京大学编写的“新时代系列”教材《教育社会学》出版 - 北京大学新闻网",
-        "summary": "教育部组织北京大学编写的“新时代系列”教材《教育社会学》出版 <font color=\"",
-        "pubtime": "11-18 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FcExoRy1rYklHR3M1MDF1LXo4T3pDTXlic1hLQklSTk1PTTlhbGxfOXhWaXkyS2thU29SUHFFcW5STG9VVEpuRHZwWnlFTC1GcUp3Q1ktTWk?oc=5"
-      },
-      {
         "id": "n2026121673c51ece",
         "cat": "时政要闻",
         "date": "2026-12-16",
@@ -1081,6 +1081,28 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41MWdjdjhEdEU5SWtSb1JEZDgxdExkdUozVkZ1QlVpS0taTlJoVU1MX3J5cTJ4RXFBSkN5dVV6bDZteVRxZGxsVTI0UWdUcWd5?oc=5"
+      },
+      {
+        "id": "n20261216326b4943",
+        "cat": "时政要闻",
+        "date": "2026-12-16",
+        "title": "受权发布丨中共中央办公厅国务院办公厅关于做好第二轮土地承包到期后再延长30年试点工作的意见 - 新华网",
+        "summary": "受权发布丨中共中央办公厅国务院办公厅关于做好第二轮土地承包到期后再延长30年试点工作的意见 <font color=\"",
+        "pubtime": "03-18 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYmVSYlhIVEpnSnBfQk1Fck4wQjNjcVZON2pSUlczU1lDSl9wM0RhV251cWJnTFJBcWhoVTJMQ3ZHUXNwYjdhV2laTG9iR2hrUlFrVmV0Z3J4eFRTTkoyZnNZZzBSemJhMUplZWw2TDBJQXF2eDdFZy1hTTJlQVZVYlgxVQ?oc=5"
+      },
+      {
+        "id": "n20261216c242aef0",
+        "cat": "时政要闻",
+        "date": "2026-12-16",
+        "title": "受权发布丨中共中央 国务院关于锚定农业农村现代化 扎实推进乡村全面振兴的意见 - 新华网",
+        "summary": "受权发布丨中共中央 国务院关于锚定农业农村现代化 扎实推进乡村全面振兴的意见 <font color=\"",
+        "pubtime": "02-03 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYkxqVWp0NmY5azFGTFBJT0lJRXNQeklsOU1NNkRxZU1Wc21SNjVfUzlXMmFLaU1mSUM2S3M2akVmQTE4UVRyQVJyTENhTm94dGtpcjZVMzh1cEpObWJHX2IxS0t3R2ZvMnBqeU5lQTZUNlp4dVp4UHEzVlpSVWRlQXdQRDgzYjUzWkE?oc=5"
       },
       {
         "id": "n2026121577113a2d",
@@ -1301,28 +1323,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfY0RfZ2JabGJJUjM3cjJ4WS1kSWtpdFF2MHVrZzhSVzU1eGR6RDFZb0x3YzZCYm54Y3JoTGZyZjZQVEN4THFJUUVHNk9tY2ZBLUgyZnhaVE9kZ3c1bVNiVXh3VTJIS1RJNTBCTTYxWVNEeDRSYk1B?oc=5"
-      },
-      {
-        "id": "n202612041fd2a849",
-        "cat": "时政要闻",
-        "date": "2026-12-04",
-        "title": "AI应用，国家级专项政策来了！ - 新浪财经_金融信息服务商",
-        "summary": "AI应用，国家级专项政策来了！ <font color=\"",
-        "pubtime": "08-31 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeUhYcWJ1OGx5THlNYUVvN0ExdWp0anF1MjlYbjJiWDIyV2xBZFY2QmQ0ZTRfRnVkWV8wci13SExNRm5yUUdkNllmZjVXcEhxVHNmU2hUaDZyemREajcyZjR6eWRqdTBMbVhuQ0pqUmZaZEt5ZjQ4bVRsa29xdDNHZ21LN1hBbjQ?oc=5"
-      },
-      {
-        "id": "n20261204859938d3",
-        "cat": "时政要闻",
-        "date": "2026-12-04",
-        "title": "国务院有关部门重大政策信息库 ——2026年1月份 2026-03-02 13:22:31 - 经济形势报告网",
-        "summary": "国务院有关部门重大政策信息库 ——2026年1月份 2026-03-02 13:22:31 <font color=\"",
-        "pubtime": "03-02 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40UjNRQTdzc0tkUnNXdERSeFZJSUFvNHhKQjI2WjQ4RFZTZjhDTndUamxTTmNGVWFtT25NMnI4Tng3MUhVa0ZjTTUzcTJXTVZvaVdIbHdPS0pKNFM2UjNuYTNfZmUycFk?oc=5"
       }
     ],
     "hots": [
@@ -1835,6 +1835,39 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wb0p5N0d4UDJJbDIydTZSYkZtbW5adTRYclpZVjh5QTY5NjFOVkc4ZGN4ejd2ckhETERZLVRVcUM5ZnFMbndmcGZ2RGdPcG1wZ2dIa1BKNEtJMjc1aGs3MA?oc=5"
       },
       {
+        "id": "k20261216f5f68291",
+        "cat": "剪辑技巧",
+        "date": "2026-12-16",
+        "title": "苹果推出Creator Studio系列教程 视频通话形式讲解剪辑与编曲 - www.itsdw.cn",
+        "summary": "【自动采集·线索】苹果推出Creator Studio系列教程 视频通话形式讲解剪辑与编曲 <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "12-16 03:22",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55eGFkd2p6RDVGWnY5T184UGNEV0hJOU5Qb1BPMWpwZUdxNXpZQ2pKRmQzLVBMMjZXcjRMRmVOWG15VUlxT2NRSGZPU18?oc=5"
+      },
+      {
+        "id": "k20261216b834a5ff",
+        "cat": "剪辑技巧",
+        "date": "2026-12-16",
+        "title": "WorkBuddy 视频剪辑指南：一套可编排的多 Agent 视频剪辑流水线 - 腾讯云",
+        "summary": "【自动采集·线索】WorkBuddy 视频剪辑指南：一套可编排的多 Agent 视频剪辑流水线 <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "10-17 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsZmV0djlOZ1JIU1dYT05wVFF6TG1zQnlKUlN6ZEdEWnZwV3lDU25UNmlRZnJYLVE0LXBPSHZiZGdzclF2Uy1lX3hIRzFWWjZWaFFEWnFNeDlKamcyeDhocg?oc=5"
+      },
+      {
+        "id": "k20261216f625533a",
+        "cat": "剪辑技巧",
+        "date": "2026-12-16",
+        "title": "录完教程不用再写一遍：我把 38 秒视频交给 WorkBuddy，文章和 SOP 都出来了 - 腾讯云",
+        "summary": "【自动采集·线索】录完教程不用再写一遍：我把 38 秒视频交给 WorkBuddy，文章和 SOP 都出来了 <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "08-20 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1haWl4UUk5VFpzN19nYzJtVUJlbmMxTmI5S24zdTRDTlhiYkpLa1NVMlVMVFh0YTByUjVWV2NuQ0QtUjZWRlFCWGF6ZGI0LVpXcW1fcWMybWlud25LR0k2Wg?oc=5"
+      },
+      {
         "id": "k20261215f60db222",
         "cat": "剪辑技巧",
         "date": "2026-12-15",
@@ -1998,39 +2031,6 @@
         "pubtime": "12-29 16:00",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBRSU1oZVRadk81cXRJekZqekNZWkRpajd3MEdKRS1JN0ttX3cxbkVXSGh1ME1xOEFwWTBoQ3h6bXIzMTN1aVAtRQ?oc=5"
-      },
-      {
-        "id": "k20261213623b1898",
-        "cat": "剪辑技巧",
-        "date": "2026-12-13",
-        "title": "Google联动剪映CapCut！Gemini化身剪片大师 对话即可完成剪片 - 香港01",
-        "summary": "【自动采集·线索】Google联动剪映CapCut！Gemini化身剪片大师 对话即可完成剪片 <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "05-27 15:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOYmQtOFVDaDBnU3FGY0ZOT0x1QzJiWG1acTRsa3NkekpseWdiRUJEUTRPeVRtSVQ3R1FoLUw1dVZGTVhtdWxsTTVsRGg2VU02NDBiRzdXaWxjejAxWldxTktGV1VDd2RtcmFfbWFOUzk5YlJxalR3VWFCWjZ3YWNSaXAxR3ZqdWVmS3F2WENVWm1vLTUwQ0VGb3JmMDhkTUFaUENHVWNLOVpsZE5zZWxxTW85SnduNkpnV2tJQzNhV25oTXAwRjRLZGJmQV9QS3VJdm9ScXQ2UFZWMEwwNFlBaGVlbUJ6bmlFejVKb21PbjctZGRVbGFwZ25jdEdEa0lYelNjbW9wYXU0aHo3aDZtMkRqb1F2UjNZX0g2NjFrcFdDeDVoeUtMMDM3NEs1d1FqZ2tjSlBPS3lZLUkzU1pXZ1RTemxGdHM1NWxFeWpVRGpacUt2amItcjEtSjZGMTRoUUo2NU1MS1dxQkZh?oc=5"
-      },
-      {
-        "id": "k202612130321af5f",
-        "cat": "剪辑技巧",
-        "date": "2026-12-13",
-        "title": "Seedance 2.0详细使用教程：人人都是AI导演 - Binance",
-        "summary": "【自动采集·线索】Seedance 2.0详细使用教程：人人都是AI导演 <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "02-10 16:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DekJJWGdLVjNwR1dJWDJuVF83NG9qUERsSzVwRU9Ma2pRLUJOSy02dmFyMTBESTN2Z2VfYkJweHRDdGlhMi1LVXRRWVQxVndySkY2bTF5ZWhzMTNYVW9FcDdYQ2N0Sk9G?oc=5"
-      },
-      {
-        "id": "k20261213a92911de",
-        "cat": "剪辑技巧",
-        "date": "2026-12-13",
-        "title": "不露脸，单月涨粉10万的技巧：5步拆解爆款 - 36Kr",
-        "summary": "【自动采集·线索】不露脸，单月涨粉10万的技巧：5步拆解爆款 <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "10-11 15:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53S0s4SEVCdk5EeHRoejRzVnVsTnRoSFBVYkZqUVZrR05qUURVVnpJWlJuRFdOS3IyeGFVM3J5anUxSU8zbFRtRFhLYUU4UQ?oc=5"
       },
       {
         "id": "k20261214972e5cdc",
