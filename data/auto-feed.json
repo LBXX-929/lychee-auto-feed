@@ -1,9 +1,64 @@
 {
   "app": "拜托了荔枝-自动推送",
-  "updatedAt": "2026-12-19T15:30:43.226021+08:00",
+  "updatedAt": "2026-12-20T13:56:29.995601+08:00",
   "note": "本文件由 GitHub Actions 每日自动采集生成，仅供工作台读取，请勿手动编辑。",
   "data": {
     "news": [
+      {
+        "id": "n20261220a8f5fa22",
+        "cat": "AI资讯",
+        "date": "2026-12-20",
+        "title": "圣座在联合国强调：人工智能应服务于所有人- 梵蒂冈新闻网 - Vatican News",
+        "summary": "圣座在联合国强调：人工智能应服务于所有人- 梵蒂冈新闻网",
+        "pubtime": "12-19 23:50",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXFQSmJSdFRpOTVfQVN5MlVHUk9LZjI5S2U3OVc1U2t1OEhLX3kySnlDdUhkRTRVbnMtMWxIeDZTdDVMT0c3dlROdS0wVnVibkF2SExLQ3I4Rnp4TVlKOVZNZEdXYWphZmRrM3pqbVYxbFlhU2pIV0o3VkgwY2tvc2NrSG1rWG5tVzlxdzVMN1JwU2drNlJjUVI5ZG55UFNRbDQwZ1pvUTF4MnJWbDlkYk9NdDVmWDk1ZTU0?oc=5"
+      },
+      {
+        "id": "n202612200cb77f3d",
+        "cat": "AI资讯",
+        "date": "2026-12-20",
+        "title": "AI就业影响：不是踩刹车是系安全带 - 新浪网",
+        "summary": "AI就业影响：不是踩刹车是系安全带 <font color=\"",
+        "pubtime": "12-20 04:53",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvWndpOVVWMml0Qjhna0pTenZSRFZxVlhFMmpXcXhWSllxc2hHQmRMd3ZHbmEtaEloekFIU0trWjZqLTltcFZiOENMZWJTVUJJbk9KYnMzSkFid2hLQTBrRDNZcS1HU2E4Zk5aZFlCSE15THR6ODNETnJ0TVVydjQ?oc=5"
+      },
+      {
+        "id": "n20261220359c1883",
+        "cat": "AI资讯",
+        "date": "2026-12-20",
+        "title": "荣耀AI首席科学家黄非：从云端走向千家万户，AI下一站在哪？ - 新浪网",
+        "summary": "荣耀AI首席科学家黄非：从云端走向千家万户，AI下一站在哪？ <font color=\"",
+        "pubtime": "12-19 21:07",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02enlKRm5Ndm1tM1NNeGlpWWIzc09CZFdUd3A2bTVDY1NjM3VrLUlWREZ3c0NCRXBKS3V6LXNSQ0xYc1RZeE9aX3A3RER6LWlLV1hEa3FKU2VSMmQ4czVERWpPS1FTYzI1VUcwN3RDSEhseG1fOTYwSXFtSU5lVk0?oc=5"
+      },
+      {
+        "id": "n202612209a929de0",
+        "cat": "AI资讯",
+        "date": "2026-12-20",
+        "title": "焦点新闻/推全民AI培训 特区政府促积极转型 人工智能冲击 文书人员过剩约3万 - 国务院港澳事务办公室",
+        "summary": "焦点新闻/推全民AI培训 特区政府促积极转型 人工智能冲击 文书人员过剩约3万 <font color=\"",
+        "pubtime": "09-23 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4ZEtHXzFhdnEwWVp5UUxvVFU5aU9aOWpwdlJmT2dKQnFZRFQ3dXN3OFRmWUQ0ZEw1T3BhT21fS3JUVUM3VkZsLWp2bGw5VFNlWTdkQlBCVWU4YXJ1TlNPZU0yWFJtY040eHpIdUZmZ3ZyMW5QQUphYnJ3?oc=5"
+      },
+      {
+        "id": "n202612209d3844c1",
+        "cat": "AI资讯",
+        "date": "2026-12-20",
+        "title": "如何提升大学生人工智能素养 - 中国教育新闻网",
+        "summary": "如何提升大学生人工智能素养 <font color=\"",
+        "pubtime": "12-01 09:26",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80OWI3X0Vnb3hOeDFyeHhreC1kaC00c3dBRGxMekIzamVqcGh2aXNBU3NmWGdLSjg2WWgxRUdjR2xjbWRxbjBINkc3OFFKR0Fpc3lEVnBFRERVUHA2dU40RnpsRFg2QlRXNXlV?oc=5"
+      },
       {
         "id": "n2026121916747969",
         "cat": "AI资讯",
@@ -214,59 +269,15 @@
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRXcyOVpyeFpJeEV1Y1BjMnpSR0tFSjlCSl9aWlRMYTI0aVZSRDVScmtVSUNLOEtLSE9wZ2ttVmJOZHpHRWpJUXRfSlBzczNNRzVtOVl0a09oTUN2WGdSQjcxQ3NsXzNaRWJWaVJVQ3hjRE9oZWtlUkRTTFRXRFB0OW5Ra29tOER6Z0VHVDNMazZsbmFidnN3dkI4Q2dIVUNOUVg2TzBIWXNvenA2RmdkM0VYbGE1Z24yREdlT2swN1NKeWFaeUE?oc=5"
       },
       {
-        "id": "n20261218fb65a83a",
-        "cat": "AI资讯",
-        "date": "2026-12-18",
-        "title": "智媒向新 聚力同行——世界媒体峰会释放AI赋能传媒新信号 - 经济参考报",
-        "summary": "智媒向新 聚力同行——世界媒体峰会释放AI赋能传媒新信号 <font color=\"",
-        "pubtime": "11-06 16:00",
+        "id": "n20261220371c2728",
+        "cat": "财税法规",
+        "date": "2026-12-20",
+        "title": "中国取消实行多年的外籍个人取得股息免税政策：对西班牙投资者的主要影响 - Garrigues",
+        "summary": "中国取消实行多年的外籍个人取得股息免税政策：对西班牙投资者的主要影响 <font color=\"",
+        "pubtime": "09-29 15:00",
         "expert": false,
         "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWFzZF9jYWdEOWFsbU9PeEdyRDAxREc3TW43Y2ljTWNJUm9xNGZqYjVGVXZBU2h0VFdqcnpxZVFsbjhnTGZLS0Jkbm9PR0lhbmR1RERIZ01XUFhYVFQ5V1A1YzBjRldZMWYtQ0t1dTNOUG1XS2Rqc2ZLQThtNkFZWA?oc=5"
-      },
-      {
-        "id": "n20261218e29742fe",
-        "cat": "AI资讯",
-        "date": "2026-12-18",
-        "title": "焦宝教授学术成果《生成式主体：AI原住民儿童的人工智能主体观》发表 - 吉林大学",
-        "summary": "焦宝教授学术成果《生成式主体：AI原住民儿童的人工智能主体观》发表 <font color=\"",
-        "pubtime": "10-28 15:00",
-        "expert": true,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KNzJLMXZ3QU1yQkRHMWtiU3UyUUJnT0tmNFprQ1FfR09yZVJPWWJTa005SDJmZDdjZzl3cTFOZi01MjdKbW5TU3IyTkRPbkVCeVdCWVBn?oc=5"
-      },
-      {
-        "id": "n20261218c17c8d97",
-        "cat": "AI资讯",
-        "date": "2026-12-18",
-        "title": "联合国独立科学小组：AI失控风险加剧| | 1联合国新闻 - UN News",
-        "summary": "联合国独立科学小组：AI失控风险加剧| | 1联合国新闻",
-        "pubtime": "09-21 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95ejJ2Rm1ueVVUUjFIZm1EQWlWdlliYzMyMzlTdnB1SU5JS2syVWRlNjdGTlJreGpJNWxxdmpGQTFvREdfOWJEN3VTX0kzQlV5dFlRX0tYSQ?oc=5"
-      },
-      {
-        "id": "n2026121854945d76",
-        "cat": "AI资讯",
-        "date": "2026-12-18",
-        "title": "清华大学人工智能研究院学术年会暨京沪港AI学术交流会举行 - 清华大学",
-        "summary": "清华大学人工智能研究院学术年会暨京沪港AI学术交流会举行 <font color=\"",
-        "pubtime": "10-22 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51QnRITWFUWDMzVV9HV1ZZU0dHQTM4MnVGZ0trM29vLXpXQTNEcGxhZkNoU1lVNmdhOVFCclIydDZUaTBpaHBLa0hBWmpwb0JwSXRWN1VoRzk2V1RH?oc=5"
-      },
-      {
-        "id": "n20261217eae3f0e7",
-        "cat": "AI资讯",
-        "date": "2026-12-17",
-        "title": "青年教师学术沙龙第五十六期 “AI for Science：人工智能赋能气候、环境与星球健康”举行 - 北京大学新闻网",
-        "summary": "青年教师学术沙龙第五十六期 “AI for Science：人工智能赋能气候、环境与星球健康”举行 <font color=\"",
-        "pubtime": "12-17 11:40",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJMFdoTHNyWExyMG9LdlpjbHoxamVuSmxxNzJnOUZaYjA3Y0k0YXYta3NseEY5OW1zWEtqRzNXb2JHSGdGV3ZRd09kZEZHSC1qZllLbEdPdW8?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnVwcHNBNWxxUmE2LUtzN2Q2R1FSZzI1NURkVzFSeGlIZFlaMHNENUVndF96UlVnSUJmTF80alFwWWN2bVNjS1dxc01ISEctMXU1YzlCU0lqeE0tVk5KWkRsU2ttQWRoX2dBR1Zza3pkSVR0cDZBUDF0dTJXSWV4QTJNTHU5MURr?oc=5"
       },
       {
         "id": "n2026121927e96d6d",
@@ -522,15 +533,15 @@
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwcXUzZGJnM09sUHYzc2ZIcVAyUDJBMEEtSUZCTmQtOVdtZDFRTE5kTVM1bUdqd2J6Q1ppRFJvYzU0akdxMEpXWXdyX3V5RGFLeTUxdUJBVmh3UVo1b2xmOTNDOW9WNzNMRDJPVXpuQnB2azhUZHVaeg?oc=5"
       },
       {
-        "id": "n20261211a30915ff",
-        "cat": "财税法规",
-        "date": "2026-12-11",
-        "title": "现行电动汽车税收优惠应继续保留——建议在下一届立法期出台新规 - VISION mobility",
-        "summary": "现行电动汽车税收优惠应继续保留——建议在下一届立法期出台新规",
-        "pubtime": "12-04 23:31",
-        "expert": true,
+        "id": "n20261220a3e4c2c8",
+        "cat": "行业动态",
+        "date": "2026-12-20",
+        "title": "2026小家电行业市场发展报告：小家电行业正经历结构性巨变，适老化改造藏着下一个百亿市场 - AgeClub",
+        "summary": "2026小家电行业市场发展报告：小家电行业正经历结构性巨变，适老化改造藏着下一个百亿市场 <font color=\"",
+        "pubtime": "08-04 15:00",
+        "expert": false,
         "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV25la2VKVDk2OXAxM0h3S3hOV254YjV5dXBWWWgwcEZGVHk3YnctM0pfdUxPd0Fpa1BhTnhfMFpmOTZsTXczQzZ6R3NuZG9MOF9IdXlXVWFlajhMM1hjQktxbVpna3NFZnpZOWFxQlRFLUZkQTJEMGJGQUtDcFlHT2JieWpTbmF5RnBHd2plX3pkVTZTbVJlSkZ0eThlV0NfTFhvaU1uTzFIVzU5QlpCRTJRTlZqdFRDa2ZlS1lWMVczZEZvR010enZxQ3Y?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDSEsyYTJaN2lyWHVrRXAyc3ZrNDVnSmI3dC1mcV85UTN2SlJPRV9rWlQ3VEp0bmhLVnJjdTQyWm56NUkyeGlCMWEyeUlyYXJGX1Rvag?oc=5"
       },
       {
         "id": "n202612190c67e5b9",
@@ -786,15 +797,15 @@
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91RThDejlqNWxkQlJ0Y2Y5NG1hTGEycE12eU5FUjhJMXZGRl9UajBIUEpIcDVtLTctUXhPcVI0ZzA2LUxtUG1vLWhtYVQ3V0x0dnE3VlJfdHpxUUhObGM2MmtoQUNSY0hxTjFjb0w1VVJsRTVtbEp5NVJ3T3M?oc=5"
       },
       {
-        "id": "n20261207c702ad97",
-        "cat": "行业动态",
-        "date": "2026-12-07",
-        "title": "《2025中国汽车后市场年度发展报告》正式发布 - 中国汽车工业协会（CAAM）",
-        "summary": "《2025中国汽车后市场年度发展报告》正式发布 <font color=\"",
-        "pubtime": "06-25 15:00",
+        "id": "n2026122050df197b",
+        "cat": "时事热点",
+        "date": "2026-12-20",
+        "title": "人民论坛 - 人民日报",
+        "summary": "人民论坛 <font color=\"",
+        "pubtime": "06-09 08:36",
         "expert": false,
         "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OMGZCZ0NsUkdPMlBIYy1IbDluMkNCY3JVZzBrbEJwVWFjRWtlVTdXWTFUMGVKNkM1VTkzdVg0UFhSWUoycnhlWjFUYVZURUNNOGhjaXBFY3ZfNE9KZGdmTHoxYw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PZUhhNEhaMllRcnhwWU41SkZnQnhWdXRQSVhmeVc0UWd6NGtnbzYzdFlla2h3SjVvS2hiaFRZLThhdDFvRlFFWWwtWnB3LWY1MTYwbl9yQ2JwLU51c1AzTUFuZHdZVWJaWTJzR1doOEVmZWxPb0lF?oc=5"
       },
       {
         "id": "n20261219c508f4bf",
@@ -1048,17 +1059,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMHdiejIyaU4zN2xuWXRNSklpT3NYZmhya1h4VlVRdU45ODFVRExONWJXWTkwMXpMbGNabU9Na1licUFJMEZVVlZkS2FMQXhqRk9aSUJFWDNBQ2V6cXY2Q25GRmVTbnBKaEV3UGk5ZGRGbVByblFPRFctSHFoUVN5XzRXYTNjYUhRVzZqcw?oc=5"
-      },
-      {
-        "id": "n202612166642621a",
-        "cat": "时事热点",
-        "date": "2026-12-16",
-        "title": "2027年全国气象工作会议：积极应对超强厄尔尼诺影响 提升极端天气监测预警能力 - 证券之星",
-        "summary": "2027年全国气象工作会议：积极应对超强厄尔尼诺影响 提升极端天气监测预警能力 <font color=\"",
-        "pubtime": "12-16 14:13",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWTjloWEswSEs4SUZTeG54V2xQS2lXa25TY0hEQjB6eW9iRFhMeEhVaUZVakJIX3k0S2NkWkFOZGdQMjd4ZXY4WHhpMkdGdkFyVV8waW9hVGY2Z29aZFl1dzdn?oc=5"
       },
       {
         "id": "n2026121981a15ee8",
@@ -1327,6 +1327,63 @@
     ],
     "hots": [
       {
+        "id": "h20261220b8832ad8",
+        "platform": "抖音",
+        "tag": "抖音热榜,美食",
+        "date": "2026-12-20",
+        "title": "冬至最想吃的饺子belike",
+        "summary": "【抖音热榜】当前热度值约 7,738,225，抖音站内正在被大量搜索和讨论。",
+        "link": "https://www.douyin.com/hot",
+        "hotvalue": "7738225"
+      },
+      {
+        "id": "h20261220020214ee",
+        "platform": "抖音",
+        "tag": "抖音热榜,美食",
+        "date": "2026-12-20",
+        "title": "一口麻辣面爱上沈阳烟火气",
+        "summary": "【抖音热榜】当前热度值约 7,712,307，抖音站内正在被大量搜索和讨论。",
+        "link": "https://www.douyin.com/hot",
+        "hotvalue": "7712307"
+      },
+      {
+        "id": "h2026122060e66974",
+        "platform": "抖音",
+        "tag": "抖音热榜,美食",
+        "date": "2026-12-20",
+        "title": "抖音画师集体请客吃粮",
+        "summary": "【抖音热榜】当前热度值约 7,700,037，抖音站内正在被大量搜索和讨论。",
+        "link": "https://www.douyin.com/hot",
+        "hotvalue": "7700037"
+      },
+      {
+        "id": "h20261220e1a93c1e",
+        "platform": "抖音",
+        "tag": "节气节日,冬至",
+        "date": "2026-12-20",
+        "title": "点燃神州北极冰雪盛宴冬至文化节让冬季旅游“热雪”涌动- 中国日报网 - China Daily",
+        "summary": "【节气节日:冬至·趋势线索】点燃神州北极冰雪盛宴冬至文化节让冬季旅游“热雪”涌动- 中国日报网",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1TVJaN3U4c0hpbDloZV8wQW1PSkplaHJyNVhrZ0lDWFFJZ25YSlhZY0dWRndOZUEzUXg0Ti1NV3hHTTluWWhRREUxWmd4ejVKWGUycTZPdDJkbmNwVkZKeHhDNXIzYXktU1pHQU02UjhRa3Z4dEMtSVFBeURTUQ?oc=5"
+      },
+      {
+        "id": "h20261220ab6b012f",
+        "platform": "抖音",
+        "tag": "美食,趋势线索",
+        "date": "2026-12-20",
+        "title": "#一分钟精选视频扶持计划# 美食教程｜辣玫瑰虾意面 - 微博",
+        "summary": "【自动采集·趋势线索】美食教程｜辣玫瑰虾意面 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pd3lPVFJEc1puU2dzbmVkWnFMbGs0S0lMTFBBU3RoQVoyOUtKZ09yS2hWTXF3cTBBTzlOblN2SFJWeV82MV9vTzZ6b1JrUUJsMDNkU2tR?oc=5"
+      },
+      {
+        "id": "h202612206ffbdea8",
+        "platform": "抖音",
+        "tag": "美食,趋势线索",
+        "date": "2026-12-20",
+        "title": "微博视频号续航计划推出4款空炸美食教程 - 微博",
+        "summary": "【自动采集·趋势线索】微博视频号续航计划推出4款空炸美食教程 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtRFl5Rlc4MTFTekY3UHFBeHE0YWZJUG95YUxscWItNzk0ZnEyek1CcHlCcDdDc0ZBd214Y1FBUXZER08wN2otWWlvQXBoNmFTZ1pjMS1R?oc=5"
+      },
+      {
         "id": "h20261219186542bd",
         "platform": "抖音",
         "tag": "抖音热榜,美食",
@@ -1493,62 +1550,40 @@
         "hotvalue": "11399761"
       },
       {
-        "id": "h202612165cac180e",
-        "platform": "抖音",
-        "tag": "抖音热榜,美食",
-        "date": "2026-12-16",
-        "title": "被一口肥嘟嘟鱼火锅香晕了",
-        "summary": "【抖音热榜】当前热度值约 10,605,965，抖音站内正在被大量搜索和讨论。",
-        "link": "https://www.douyin.com/hot",
-        "hotvalue": "10605965"
-      },
-      {
-        "id": "h20261216792e1bdf",
-        "platform": "抖音",
-        "tag": "抖音热榜,美食",
-        "date": "2026-12-16",
-        "title": "今年年夜饭我将师从村驴",
-        "summary": "【抖音热榜】当前热度值约 7,765,380，抖音站内正在被大量搜索和讨论。",
-        "link": "https://www.douyin.com/hot",
-        "hotvalue": "7765380"
-      },
-      {
-        "id": "h202612160d0c194f",
-        "platform": "抖音",
+        "id": "h20261220aba5f0e6",
+        "platform": "小红书",
         "tag": "节气节日,冬至",
-        "date": "2026-12-16",
-        "title": "书香故事妈妈粤语开讲，陪宝贝提前迎冬至！ - www.fsonline.com.cn",
-        "summary": "【节气节日:冬至·趋势线索】书香故事妈妈粤语开讲，陪宝贝提前迎冬至！ <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb2M2aHAwS3lxR1RBbEl4T2hjemd0amJXSnA4X2M0YTVDRF9YWVZsMV9ka3lvdGctVHN4X2xISlZTeWpzWkVfN3RyZG1qSFhlZnpqcERTSUgtQ1BNS3hqczhhbEJMWG5kX20ySV81aVFoRTRZTFNrQ1VMMktKd005c3czU3RlV3Jf?oc=5"
+        "date": "2026-12-20",
+        "title": "999感冒灵广告牌被大风吹跑，笑不活了 - 4A广告网",
+        "summary": "【节气节日:冬至·趋势线索】999感冒灵广告牌被大风吹跑，笑不活了 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Pem1IVmZTT1lIRFdaX1ZLVk04UFNaWERGQWloZFJlSHBNS2pEQnl4YkJWN1FfblRwRkZ1U0pORUxoZGExWnhfSlRFQVY5YVRzbWEtMFhWeWRYOXYtd0hJ?oc=5"
       },
       {
-        "id": "h202612169e38c7ff",
-        "platform": "抖音",
-        "tag": "抖音热榜,美食",
-        "date": "2026-12-16",
-        "title": "全国目前唯一以人面为饰的鼎",
-        "summary": "【抖音热榜】当前热度值约 8,458,106，抖音站内正在被大量搜索和讨论。",
-        "link": "https://www.douyin.com/hot",
-        "hotvalue": "8458106"
+        "id": "h2026122040349101",
+        "platform": "小红书",
+        "tag": "节气节日,冬至",
+        "date": "2026-12-20",
+        "title": "冬至你吃湯圓還是餃子？這樣吃不怕熱量高（多圖） - 新唐人電視台",
+        "summary": "【节气节日:冬至·趋势线索】冬至你吃湯圓還是餃子？這樣吃不怕熱量高（多圖） <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3bVdpWl8tb21aWW5VUVo4ZkNjaTUzRTdxb0xFWElFYVlWMlZQN0laZVl3ZTNNQmpGWXZieDdhWUoxbF9ibk9IWUJ2NEN6LWxRb1dqQWh5S21OUTRQaHhpOdIBZkFVX3lxTFBxT2k1VG5NQnhIUkNPQ1ltWnhtQVNQdkphaGVERDhpS3pZbDJyX2ZndmptS3kzUjZSWkNqQzJhblZQRVh1dTBmS28tei1IV1cwZ0l0dXFJSzN5MGpGLWdYVWRNUUdYdw?oc=5"
       },
       {
-        "id": "h2026121661741330",
-        "platform": "抖音",
-        "tag": "抖音热榜,美食",
-        "date": "2026-12-16",
-        "title": "奶茶界正式迎来超长时代",
-        "summary": "【抖音热榜】当前热度值约 7,659,786，抖音站内正在被大量搜索和讨论。",
-        "link": "https://www.douyin.com/hot",
-        "hotvalue": "7659786"
+        "id": "h2026122029e0644c",
+        "platform": "小红书",
+        "tag": "节气节日,冬至",
+        "date": "2026-12-20",
+        "title": "【美食】姐吃的不是汤圆，是创意！告别传统汤圆，超创意汤圆吃法大公开。 - Goody25",
+        "summary": "【节气节日:冬至·趋势线索】【美食】姐吃的不是汤圆，是创意！告别传统汤圆，超创意汤圆吃法大公开。 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HaTV1dlcxSl9YanFURlNtS3A2LS1Zai1NaHdPaXN5ODJCa2FmMjA3cHlJSExqazNyMXU0eGozbzN0OXFFZnd4N1g5TQ?oc=5"
       },
       {
-        "id": "h202612160a2167f0",
-        "platform": "抖音",
-        "tag": "美食,趋势线索",
-        "date": "2026-12-16",
-        "title": "“家乐小助手”上线视频推荐功能，AI技术让老人刷视频更省心 - 中国报业",
-        "summary": "【自动采集·趋势线索】“家乐小助手”上线视频推荐功能，AI技术让老人刷视频更省心 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qcy01TnhxU0VmMHZONkY1TEJvVnh0SHdjemllOGxVdl9HLWtQWG5kc2hsVmZXb2F1QlVIQVllRng5cFZEeDZyYTNhRFBXQQ?oc=5"
+        "id": "h20261220773da46f",
+        "platform": "小红书",
+        "tag": "节气节日,圣诞节",
+        "date": "2026-12-20",
+        "title": "100瓶1分钟售罄！热红酒后，圣诞爆款是这杯“液体布丁”？ - 微博",
+        "summary": "【节气节日:圣诞节·趋势线索】100瓶1分钟售罄！热红酒后，圣诞爆款是这杯“液体布丁”？ <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd1B6ZzZGVElSVGhvQ3dIOV9KNEdQUEk0MVZPamJjTEtQMWl3RWpJZmkwN1ZjYXlMS0NnbG5vM2NLTGZLM2ZpR291ZEVoaVc5Vy1WSElHSF85R2JqY0c1QUxBUkJEM052SWNwcWZJazVJOERPVTdBY2V1b2NYczVkUDEwRWc?oc=5"
       },
       {
         "id": "h20261219220e814b",
@@ -1729,45 +1764,42 @@
         "title": "冬至“饺子”搜索量翻6倍 小红书美食类内容大受欢迎 - Sohu",
         "summary": "【节气节日:冬至·趋势线索】冬至“饺子”搜索量翻6倍 小红书美食类内容大受欢迎 <font color=\"",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UNkVQaFM2ZllFQ05rMzRkNjFKdmNVS0hBRkFlb1IyMmg1T3RqRXQyb19DYnNUU2NDbW0wQ2FJaGJfUi03VWNQS1VheWx6WGhUeXdNVA?oc=5"
-      },
-      {
-        "id": "h202612152d4e35d3",
-        "platform": "小红书",
-        "tag": "节气节日,冬至",
-        "date": "2026-12-15",
-        "title": "冬至︱北京饺子馆轮筹过万枱 网民：北方人的执念 - singtao.ca",
-        "summary": "【节气节日:冬至·趋势线索】冬至︱北京饺子馆轮筹过万枱 网民：北方人的执念 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNVDF3UHBaNlRVR2wxbWlzY0Z5eWpPWlN3bDJyQ3BGT1Q0cXNmb1BRTG1BYUc4WV96cUVza3lsZmtMU0U5Rll1Z1lMamd1N3VIV1ZCQzd3UXJtTUg2ZEY2dzIwdERHU3k5RWFPVU5VaUViMFk2YzgxcTZYcGtFeHJNZjRfeFRaaWtxM3dBRW5lSml4ejZuTllpYUJ5T2xnQzI1R0plYjZoZGxGcFVXZUJ2UVJTdWtQQnFyT3R6amJKMmdsVDFrMTRrbUU1MUsxV2oxSmZwanpXYzlCa29MUEItSk41Rkl4U2FXay1aS0tqYVhMY0VtSW1EWTNEdnZKbHA2Z08yLUtvZE1wbE5DWjJpdFoyMVhCdGs4U29sSnQ0aE5WM09GTTFsbkZfNzhvMlBNV1VHNHhVNWF5cDdYZ3RWSFFVOWhNVUYtVVAtUXJiZzV1ZlVuQjc2NWRIWDJHc0ZEa3pvZkpTSUlfNi1hUWVTTmlkTWpDREdiTVHSAYwBQVVfeXFMUFp1elRZTm42amxuSHlGSDRrSW5RR2JaLWJiVE5GOWpIYUx5dHdlTm43YlR3a0lHYUNJVnFSemFYdmQ5S0pMakhZZEdjOWx3TlZlYTNVd0lyYmFmZWVWSDNUYnd1SjVvNDBudW15UVFYSFRmTFV3MEE2YkdiblJSeDlMLVlIX2N5R3RWVzQ?oc=5"
-      },
-      {
-        "id": "h20261215b428e72b",
-        "platform": "小红书",
-        "tag": "节气节日,冬至",
-        "date": "2026-12-15",
-        "title": "深度解析：湾仔码头的商业模式与新媒体营销密码 - 潮新闻客户端",
-        "summary": "【节气节日:冬至·趋势线索】深度解析：湾仔码头的商业模式与新媒体营销密码 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hUGM0YWkwbVRHZnhoUVJRbU1sbDdsNllFVWtqQWEwbFlOUXdvRTNkc2trbGl1MHlKejdnVkl1a3o2MWNISUd0d01oV0lyelJydjdwUnc4MDRBcE5YdmZ3OE52X0hfQkp3QjFOQlJ3LWlTMVE?oc=5"
-      },
-      {
-        "id": "h2026121558cc44b6",
-        "platform": "小红书",
-        "tag": "节气节日,冬至",
-        "date": "2026-12-15",
-        "title": "冬至︱北京饺子馆轮筹过万枱 网民：北方人的执念 - 星島頭條",
-        "summary": "【节气节日:冬至·趋势线索】冬至︱北京饺子馆轮筹过万枱 网民：北方人的执念 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOT1lqd2pkNnkwTDdqMG5mZnZZTUtPWmdoanFuaEM3QkhXYUdBRmpXZ0tVZ3BfN0VVbXBfSWgxaHYtTWJuNnVjQ2lWYWZ3dVpENUFwYUZnZGdRRU9UcWRRY0dJYTVUaEFNSjRZYXdJQ3pPaVEzVjFXRUg3TGhCNm84elcxbjg0Smd4WTBEVWRDX1NZVnRtZTlrWWFmSDVkbTNfS0sxTGhfYUZPNE1YTjJZd3llVkFpMWNZV3dXRlotVS1MeDZMbGIyd3Y1c3FVZ2lKeEttRm5mZl9mRW1wcTlIVkk0c18tdmthMmpsbU4zR2NnWmxFRzE3cWVnd05Dajc3TTN6LTZtbEdKaWVZLXFfbFFpRWpqQktIbk51cTRXYWtLU1ZrbG82M2owanNZZWFZNTdXYl9CZHdTamgzUnZXZGdpSk5KTEJzaDJsOHhhYTA0Nmw5Z3RkdnJQdw?oc=5"
-      },
-      {
-        "id": "h2026121506b5f61e",
-        "platform": "小红书",
-        "tag": "节气节日,冬至",
-        "date": "2026-12-15",
-        "title": "“高贵”钟薛高，水饺面前跌了跤？ - 36Kr",
-        "summary": "【节气节日:冬至·趋势线索】“高贵”钟薛高，水饺面前跌了跤？ <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wYU0tMEhXd2QwYlhaeWw4cERFdHVKX2Vwek1mTnJILTktOU1ySldzS0h1eXlBc01EZS04M1pFYVEwN0ZSYk9qRVFqYTI0QQ?oc=5"
       }
     ],
     "skills": [
+      {
+        "id": "k20261220d4ae9244",
+        "cat": "拍摄技巧",
+        "date": "2026-12-20",
+        "title": "金湾区“乡村工匠—电子商务”公益培训开班 - 珠海网",
+        "summary": "【自动采集·线索】金湾区“乡村工匠—电子商务”公益培训开班 <font color=\"",
+        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "10-22 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qVnBzN2JhaDRLMDVkVm1HT3JER09ZLVI3NDlDam1PNU0wVU5vb3FmTVAwRVBxRkNoTHlqa3prb1JMX2hZcUJOQ3ptcE5Vdk03dmYzNHBtOEItZXJBZ29MLU4xbXpiOEVKVjFpZ3dIZmxIdDJobTJ3?oc=5"
+      },
+      {
+        "id": "k202612209a96a7bb",
+        "cat": "拍摄技巧",
+        "date": "2026-12-20",
+        "title": "衡山县新桥镇：电商直播培训进乡村 激活创业就业“一池春水” - 新湖南",
+        "summary": "【自动采集·线索】衡山县新桥镇：电商直播培训进乡村 激活创业就业“一池春水” <font color=\"",
+        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "07-08 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50SUlpdjkyM1pveXQ4cjdVVG9SQWQ5TTFBX1d4eld1QTNpT2EyYnR2emlNY3VscGxzMFZoaXg2bk1EdmJHN0tsWXRlQmdOZzdCTWhlLTdlTTMxX2EyZnEw?oc=5"
+      },
+      {
+        "id": "k202612208b1a651d",
+        "cat": "拍摄技巧",
+        "date": "2026-12-20",
+        "title": "湾仔街道开展短视频公益培训，帮辖区餐饮品牌解锁新媒体出圈路径。 - 珠海网",
+        "summary": "【自动采集·线索】湾仔街道开展短视频公益培训，帮辖区餐饮品牌解锁新媒体出圈路径。 <font color=\"",
+        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "05-24 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qZ1ZfTDhqaTVTRml3MFZ3b09yZFJpZ001M3NlWG0tWFh4d0NEeEk0eTFoMEcyd3FGZDdaOXp5eGlhNGhEcG9WQTBHZTJlN3MwTi1hUFU0ZElnRUpEakQwMjRNY19STUVGd2dfenpsakRXYjhXZnlZ?oc=5"
+      },
       {
         "id": "k20261219b1e51975",
         "cat": "拍摄技巧",
@@ -2000,37 +2032,37 @@
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YYmxOa3NJblByU29HS0FES3ZLeU9od29oLWx4SVdfZndfLWg1ZjY0Z1dUOUM2aW5wd2Fua1lGX3I0MmtRbXEyUHNqblRvTGttdWMybWo1elhzay0xenc?oc=5"
       },
       {
-        "id": "k202612185b7610b7",
-        "cat": "拍摄技巧",
-        "date": "2026-12-18",
-        "title": "张群云亮相HUAWEI Pura X Max灵感沙龙，专场分享手机大片拍摄秘诀 - 中华网",
-        "summary": "【自动采集·线索】张群云亮相HUAWEI Pura X Max灵感沙龙，专场分享手机大片拍摄秘诀 <font color=\"",
-        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "05-10 15:00",
+        "id": "k202612201bd7fef9",
+        "cat": "打光技巧",
+        "date": "2026-12-20",
+        "title": "“家用微针”受众多，“徒手医美”或毁脸_商业资讯 - 证券之星",
+        "summary": "【自动采集·线索】“家用微针”受众多，“徒手医美”或毁脸_商业资讯 <font color=\"",
+        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "06-12 15:00",
         "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aSlViRFB6eTJ0ZUlkTnZobzhoUnFhMWVCM3A4ckVWQTIyNjA2aERsSHhvYnVMQkdKQkp5ZTUza0lxQS1XMTN1UnpLaERvbmpQYWRycVR6UjFNakhqTHc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55NE11TWNiNE5qYXkzR2JOS0VvZ2lXaXZjWTZkS1NZQVlJNk5KYTU2M2dLdllMRU5EMmwyc0FqbnBmbHV6bzdPQzRYbFBsV0hQZGRoTGZ0cWh4eFFYR2lRZw?oc=5"
       },
       {
-        "id": "k2026121879a2bec7",
-        "cat": "拍摄技巧",
-        "date": "2026-12-18",
-        "title": "经管学院举办第三期联合培养之摄影技巧 - 中国石油大学（华东）",
-        "summary": "【自动采集·线索】经管学院举办第三期联合培养之摄影技巧 <font color=\"",
-        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "12-11 16:00",
+        "id": "k20261220d6d60127",
+        "cat": "打光技巧",
+        "date": "2026-12-20",
+        "title": "顶级邪修｜万字教程｜教你速通豆包・图像创作模型 Seedream 4.0 - QQ News",
+        "summary": "【自动采集·线索】顶级邪修｜万字教程｜教你速通豆包・图像创作模型 Seedream 4.0",
+        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "09-09 15:00",
         "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45VUZyc1dLT1ZmZGJZaFRhWnZWVExjUmM4V0R4azZFT2FSSVdsNHdncDZZdVZDNGZLNGotdXhqV1NUV2xLNjlRZVF1WFJsUGczNTgwekl4N0ZCQ0haNUE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcWptei1uQ0dEdXlKWV9LbEhCVjNXZXBWbF9pUEI3cU1Hd01IT3l3WTAzWFZKbHVVX2lKSkZ4c2ZfejNVV2RZbTVZbk1pdGVqUmtrSEN3?oc=5"
       },
       {
-        "id": "k20261218a596450e",
-        "cat": "拍摄技巧",
-        "date": "2026-12-18",
-        "title": "10大品牌旗舰手机摄影功能评测 - 虎嗅网",
-        "summary": "【自动采集·线索】10大品牌旗舰手机摄影功能评测 <font color=\"",
-        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "05-11 15:00",
+        "id": "k2026122006992822",
+        "cat": "打光技巧",
+        "date": "2026-12-20",
+        "title": "终于来了，在 Mac 玩 MAME 街机，超细教程！ - 腾讯新闻",
+        "summary": "【自动采集·线索】终于来了，在 Mac 玩 MAME 街机，超细教程！ <font color=\"",
+        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "06-23 15:00",
         "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sRzUtaXdRZFVHSk5GbTFLeW5WZ0hud1Uwd1BvS2l2WXE1MHBILTFLd21Ydk1VUUxmVzctVjRSMUE2T1hJRnplVmZpYVlXMTV0?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjUDZFVEdmbmw3cnRFR0hkc2tEZXJqX0t0Q0ZnSkhpWk5iUkFQRzFjWVVRcTVjS1g5bUQza3A0Qm5HUFVJMWJPaWp2TERwREZIVDRCZk93?oc=5"
       },
       {
         "id": "k2026121952e1b72f",
@@ -2264,37 +2296,37 @@
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Tb3ZPNy1uVEVjNmRwSWRUVzVoN1l2Y3Z2M3c2bFlNRjFmMzVYRzk4ZU9YYzFFUElnak95TWpKUnNZaHJDQ1NOTk1obUtzQ29vcVdQLXBFNGJKdFZzbGJvVnpVbUw?oc=5"
       },
       {
-        "id": "k2026121615871aca",
-        "cat": "打光技巧",
-        "date": "2026-12-16",
-        "title": "#橹穆[超话]# 🫐#橹穆﻿ 真爱永不落幕# 🩵🩷 纵是年岁有先后 橹穆宿命丝线紧紧相扣۶ ⁻ ｪ.₎₍ᐢ..ᐢ₎ ​ - 手机新浪网",
-        "summary": "【自动采集·线索】🫐 真爱永不落幕# 🩵🩷 纵是年岁有先后 橹穆宿命丝线紧紧相扣۶ ⁻ ｪ.₎₍ᐢ..ᐢ₎ ​ <font color=\"",
-        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "12-15 11:00",
+        "id": "k20261220f60db222",
+        "cat": "剪辑技巧",
+        "date": "2026-12-20",
+        "title": "PR教程简单有效的视频剪辑软件Premiere Pro CC基础教程 第二十集 - 网易新闻客户端",
+        "summary": "【自动采集·线索】PR教程简单有效的视频剪辑软件Premiere Pro CC基础教程 第二十集 <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "12-10 20:06",
         "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yTURSQllZbURqMzYxVTFua2JjU19kSUV6TUJnZXc4LUZDN0NDTHZpejVSZ3pJMEVyczhyLW94T2h4RmQ0Vk5QSy1LdnljZ0VUaUlXLWJYelVnUURNbEVxX0ZsQQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40SVY0NHY4MW9DczFJM2JGYm5OMElZWlppYzBGUVhPUjBPUF8xaEVKSEE3UmRmamlnRXNwX0xCdmpOTTVQN0ZjeWl6SGJBczh3bjgyM3QwT2t1ZlpsUHJ1b183bw?oc=5"
       },
       {
-        "id": "k202612162082cbd3",
-        "cat": "打光技巧",
-        "date": "2026-12-16",
-        "title": "拉拉/嘟do/炒菜/菜谱 教程➕实战60个打底4米bl韩漫千_光·遇 | - 全球矿产资源网",
-        "summary": "【自动采集·线索】拉拉/嘟do/炒菜/菜谱 教程➕实战60个打底4米bl韩漫千_光·遇 | <font color=\"",
-        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "12-13 12:42",
+        "id": "k2026122069b9de88",
+        "cat": "剪辑技巧",
+        "date": "2026-12-20",
+        "title": "新手制作采访类视频，几招学会引导被采访者，让你的拍摄更高效 - 凤凰网",
+        "summary": "【自动采集·线索】新手制作采访类视频，几招学会引导被采访者，让你的拍摄更高效 <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "08-08 15:00",
         "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pZjZCX1ZfT2tCb0hhMlJJUzd5ZWdnYnF4eGR1OHpGbGhYSElEUjZjWXFMTHdnU2JiQk96Ul9ldmlEcE5QWklQeFlsQXJOelR3aWhjR05CTUs?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nLTNxeWp1ckNLSjdrckZSemN4UzZhbnJELVpEaGNUYktVcERTS0ZZb2VzbzVNU0NUMWdldjBZRUlMNWszZXNCMA?oc=5"
       },
       {
-        "id": "k20261216e6c91864",
-        "cat": "打光技巧",
-        "date": "2026-12-16",
-        "title": "#最终幻想14[超话]##ff14##ff14装修##光之装潢师# 去年8月装的沙M封层，黑灰调现代风，做了那种一看就很适合韩国人住的房子学习了一下小熊老师的打光教程，感觉自己的打光技术得到了突飞猛进的发展，老板说灯管可以随便用我用得好爽.jpg 现代风我永远的舒 - 手机新浪网",
-        "summary": "【自动采集·线索】去年8月装的沙M封层，黑灰调现代风，做了那种一看就很适合韩国人住的房子学习了一下小熊老师的打光教程，感觉自己的打光技术得到了突飞猛进的发展，老板说灯管可以随便用我用得好爽.jpg 现代风我永远的舒 <font color=\"",
-        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "01-30 16:00",
+        "id": "k20261220cd05838c",
+        "cat": "剪辑技巧",
+        "date": "2026-12-20",
+        "title": "仅需3小时，让你学会短视频剪辑 - 腾讯云",
+        "summary": "【自动采集·线索】仅需3小时，让你学会短视频剪辑 <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "12-07 16:00",
         "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NMUlXbnM1RF85aDFDZzI2NDFobVpsampCM2syNkVaOG84RDJWTU9YWjBQN3h2NUNWQldCRzRfOVNXU0ZKUDdlTThLSGxtdjA5ZDR4Mmh0azZ5OTdudFRaanctZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GTU55ZGdIXzVJakVsUzZpVGNRLUZ5YVh6V2x6SnpQY0R2TGFyLVhSeTNxQ0IzSTByLW1iT0M0QjNVZ3kzOEJfdS1tck84dkVvZXNsV0xSak1kREVK?oc=5"
       },
       {
         "id": "k202612193f53dffe",
@@ -2526,39 +2558,6 @@
         "pubtime": "10-17 15:00",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsZmV0djlOZ1JIU1dYT05wVFF6TG1zQnlKUlN6ZEdEWnZwV3lDU25UNmlRZnJYLVE0LXBPSHZiZGdzclF2Uy1lX3hIRzFWWjZWaFFEWnFNeDlKamcyeDhocg?oc=5"
-      },
-      {
-        "id": "k20261216f625533a",
-        "cat": "剪辑技巧",
-        "date": "2026-12-16",
-        "title": "录完教程不用再写一遍：我把 38 秒视频交给 WorkBuddy，文章和 SOP 都出来了 - 腾讯云",
-        "summary": "【自动采集·线索】录完教程不用再写一遍：我把 38 秒视频交给 WorkBuddy，文章和 SOP 都出来了 <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "08-20 15:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1haWl4UUk5VFpzN19nYzJtVUJlbmMxTmI5S24zdTRDTlhiYkpLa1NVMlVMVFh0YTByUjVWV2NuQ0QtUjZWRlFCWGF6ZGI0LVpXcW1fcWMybWlud25LR0k2Wg?oc=5"
-      },
-      {
-        "id": "k2026121609b178ac",
-        "cat": "剪辑技巧",
-        "date": "2026-12-16",
-        "title": "16款开源免费视频编辑器全解析：从入门到专业覆盖 - CSDN",
-        "summary": "【自动采集·线索】16款开源免费视频编辑器全解析：从入门到专业覆盖 <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "12-16 02:44",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OcnQ1dUtGVzd3eFU1Z1pBanIxR1Y4RWNpaXBLU2xHdDBySXlhR0UzaHpwWnozYm1KR21lM0dmcUYtMlFIUnNYdFA1TVNNYjRTTUdzcXdNM0FySzBfNTBJ?oc=5"
-      },
-      {
-        "id": "k20261216d9bec8e7",
-        "cat": "剪辑技巧",
-        "date": "2026-12-16",
-        "title": "单日狂揽490万，影视飓风卖AI课，打的什么牌？ - CBNData-第一财经商业数据中心",
-        "summary": "【自动采集·线索】单日狂揽490万，影视飓风卖AI课，打的什么牌？ <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "07-22 15:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4OEFtTS1ycmZ3S0o1V19qXzN4VXVSWVItNWJGRGwtd0VsY01DbE8yTmN0RlNJMkgxRzZCa1F2TW1pQlB5UTNqT2hkbGh6X291Z1NYVg?oc=5"
       }
     ],
     "reviews": []
