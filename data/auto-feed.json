@@ -1,6 +1,6 @@
 {
   "app": "拜托了荔枝-自动推送",
-  "updatedAt": "2026-12-23T14:55:34.876751+08:00",
+  "updatedAt": "2026-12-23T16:24:15.544481+08:00",
   "note": "本文件由 GitHub Actions 每日自动采集生成，仅供工作台读取，请勿手动编辑。",
   "data": {
     "news": [
@@ -113,6 +113,17 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95ejJ2Rm1ueVVUUjFIZm1EQWlWdlliYzMyMzlTdnB1SU5JS2syVWRlNjdGTlJreGpJNWxxdmpGQTFvREdfOWJEN3VTX0kzQlV5dFlRX0tYSQ?oc=5"
+      },
+      {
+        "id": "n2026122354945d76",
+        "cat": "AI资讯",
+        "date": "2026-12-23",
+        "title": "清华大学人工智能研究院学术年会暨京沪港AI学术交流会举行 - 清华大学",
+        "summary": "清华大学人工智能研究院学术年会暨京沪港AI学术交流会举行 <font color=\"",
+        "pubtime": "10-22 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51QnRITWFUWDMzVV9HV1ZZU0dHQTM4MnVGZ0trM29vLXpXQTNEcGxhZkNoU1lVNmdhOVFCclIydDZUaTBpaHBLa0hBWmpwb0JwSXRWN1VoRzk2V1RH?oc=5"
       },
       {
         "id": "n20261222a0e15b1e",
@@ -256,17 +267,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Qa2pvSmtMaU55X013TkFXc0hLZng0amRKeUFnc2Z0M1k5NGxsX0pYVTE5LVAxbHduX2ZsRmwyMmtsQzh6NEFzSE5USkJPZG9xUG56OTZaY1VaRmpzdEctY1IxV09UMkNsU1pmZ2RzV1g?oc=5"
-      },
-      {
-        "id": "n20261221cf8372cb",
-        "cat": "AI资讯",
-        "date": "2026-12-21",
-        "title": "在人工智能时代，还能公平地评核学生吗？ - BBC",
-        "summary": "在人工智能时代，还能公平地评核学生吗？ <font color=\"",
-        "pubtime": "12-21 12:51",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jTzhGbU5XWmpDelVOS0QyNFNhNGpBTzUtNDExQ0JFbUpINEdJeVdiSFRUTmRyUE04bThYaEU3bUl2UE1FekJ5UWFTQWFIc2lMQnI2TndlWTdWc2dtNEs2eTBaMEttSnfSAWxBVV95cUxNMldfRjgxTFQydVJaUDFPdFJYZGtmTzJTQ0NOU2lrM05KR1RfNXBrNUhkTF9vVkZIaFZMaGlmY25Fa3FacWtSZFo2aFhfQWxLVHNuYXNHLV9KTGJiUEoyVU9oNkU5enJxRHItbVE?oc=5"
       },
       {
         "id": "n202612231138a194",
@@ -555,6 +555,17 @@
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTVZFaF9GbUw3aG41Y1BTX2FjeXVJUDh3ck05TlZzYUFYU3ZTckgxb29QQ3lneG53Mm1OZXZsSElvSUQ1TFR4eEYzYXdXVklraTVsWnM3OWJiQ1pTLXozX2pfNFdNVGVIMUdqSmwxTzczN21jWEVyMGw5U0xvYTY0bU43Zl9wbFBYcU01NXlsYnVJdm5pSlNCaWd5cw?oc=5"
       },
       {
+        "id": "n20261223d8dd3f40",
+        "cat": "行业动态",
+        "date": "2026-12-23",
+        "title": "出货4.9万台，行业应用增长260%：四足机器人市场继续分化，“消费走量、行业赚钱” - IDC | Trusted Tech Intelligence",
+        "summary": "出货4.9万台，行业应用增长260%：四足机器人市场继续分化，“消费走量、行业赚钱”",
+        "pubtime": "09-21 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNeGRSTGo0QmVNdEtNZkRYdWlGck9LdDd3QndmTlBJWjFvUDhEaU55cVhlQXlNNDJWWXU1a0NoUTRMSjlfQWZ0UGNaQWZCUDJuanBzYjl5RmRzV2hkYnNPRVBidkczQnJMVkhNT3dCbnNaN0JPcWdCNDZhTHliemlZdk9UT0xnQWhuTVFZZThjVUNJeV9fbmswNzhEbTJrZWEyVGEyLXQtVGRoV2VQS0hCTU1KNDF1dmtQT2lSRld0bGllYUk5SFFMRWZFQ24tRnU4SnJoUDBSWEtMdUE3RHJ1Mm1DQ0Q1aGRsT3g2dFZCcm1VU3k4dWYzV2paZi1OanJ3REFoUEZMLXgyc2FiOWNCVmw0ajI1OXBMX3ZZaDd0SHB3RlB1LTVaNUVpb0FaMXpRMnB4d2hTaVIzWnh1Wm1wVjNwcGRka2Z0Z1p4cllZTUV1b0VBSkVNTQ?oc=5"
+      },
+      {
         "id": "n202612229d450c93",
         "cat": "行业动态",
         "date": "2026-12-22",
@@ -784,17 +795,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EVUFqRldWclZfdHU5cFozeU00ek1tR1h4VWlNOE1ZbnlVN1VnSy1NQnE3MTlBNWZRd0NBdXVFc21mZ3FTQmRneGlsNWVXZw?oc=5"
-      },
-      {
-        "id": "n202612171329e17b",
-        "cat": "行业动态",
-        "date": "2026-12-17",
-        "title": "2026年乘用车行业市场数据洞察报告：大盘下行下的汽车市场格局重构 - 电子工程专辑EE Times China",
-        "summary": "2026年乘用车行业市场数据洞察报告：大盘下行下的汽车市场格局重构",
-        "pubtime": "12-12 22:15",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mNzZiaXBiWkFWM2dOMmI0bFNWeGhGODkzTmExSlNMWS1MZ0Y3SkJQdUp1NmVIc3dKcFlQTVR4MGIySVhRdl9fS0w1a0xxYWVNdDNV?oc=5"
       },
       {
         "id": "n202612236703d776",
@@ -1411,6 +1411,42 @@
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwV1h1dVJIbzJjVjB4V2dvVVM0bExwMWF5S2JnOUEzQktyZ0lHMTYyTWVxVm1LLVBSY2FrTVV4d1lzclVSdXNQdVlMNlJwUVoyZHQxMFFB?oc=5"
       },
       {
+        "id": "h202612239fe856af",
+        "platform": "抖音",
+        "tag": "季节时令",
+        "date": "2026-12-23",
+        "title": "中国人抢购的“春菜”，为什么突然火了？｜地球知识局 - 腾讯新闻",
+        "summary": "【季节时令·趋势线索】中国人抢购的“春菜”，为什么突然火了？｜地球知识局 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pWHdkZ0dBdVFkZlA4VExYLXhtU1pKWFhTczAtMGZuMnpOUXFabkxnTFJrYmM3WG5JUmlwNl9hVXhfd2hMNzJoSG1zRmstX2hNQ3Ffdkln?oc=5"
+      },
+      {
+        "id": "h20261223ede60012",
+        "platform": "抖音",
+        "tag": "美食,趋势线索",
+        "date": "2026-12-23",
+        "title": "家庭炒河粉美食教程分享 - 微博",
+        "summary": "【自动采集·趋势线索】家庭炒河粉美食教程分享 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HRGFPZHlqeVllNWlHb0dINEdKLUt3WVliWHhKTVJmc05IdnpjaklVSElIbGw1dVg5WG80U0tmd2Jjdld3Q2JZLXdTVnlPVHg4cEtiNllR?oc=5"
+      },
+      {
+        "id": "h20261223ab6b012f",
+        "platform": "抖音",
+        "tag": "美食,趋势线索",
+        "date": "2026-12-23",
+        "title": "#一分钟精选视频扶持计划# 美食教程｜辣玫瑰虾意面 - 微博",
+        "summary": "【自动采集·趋势线索】美食教程｜辣玫瑰虾意面 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pd3lPVFJEc1puU2dzbmVkWnFMbGs0S0lMTFBBU3RoQVoyOUtKZ09yS2hWTXF3cTBBTzlOblN2SFJWeV82MV9vTzZ6b1JrUUJsMDNkU2tR?oc=5"
+      },
+      {
+        "id": "h202612239175fac7",
+        "platform": "抖音",
+        "tag": "美食,趋势线索",
+        "date": "2026-12-23",
+        "title": "芝士土豆鸡肉塔美食教程来！_视频_苏里南_新闻 - 华人头条",
+        "summary": "【自动采集·趋势线索】芝士土豆鸡肉塔美食教程来！_视频_苏里南_新闻 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IOFQyYkZLT0dJYl9ncG5JRUhEdVBubEgyMEdvZ1NfNXpuTGhpZENsby1NXzhPTzZVY1hyMHV4eERHQ0RJQzVfX1l1UGtlM2N5TThFTmNBUVZoT0NLRkE?oc=5"
+      },
+      {
         "id": "h202612224feb52de",
         "platform": "抖音",
         "tag": "抖音热榜,美食",
@@ -1516,46 +1552,6 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50NFYzMWEyOTJCVi1tQkJVNjVQTXliWU5ZVFFHQ0VFdC0yOExzNEhfNXBXVW5lb2lOeUljWmJHalR1cjh2NGRuRVM3RmYwUm9uRTE0eDFvVTNxUk8tbTcw?oc=5"
       },
       {
-        "id": "h20261221b7a6fe77",
-        "platform": "抖音",
-        "tag": "抖音热榜,美食",
-        "date": "2026-12-21",
-        "title": "送一杯奶茶给2026收个官",
-        "summary": "【抖音热榜】当前热度值约 9,373,646，抖音站内正在被大量搜索和讨论。",
-        "link": "https://www.douyin.com/hot",
-        "hotvalue": "9373646"
-      },
-      {
-        "id": "h2026122175bc742c",
-        "platform": "抖音",
-        "tag": "抖音热榜,美食",
-        "date": "2026-12-21",
-        "title": "谁能拒绝一锅热乎乎的美食",
-        "summary": "【抖音热榜】当前热度值约 9,140,701，抖音站内正在被大量搜索和讨论。",
-        "link": "https://www.douyin.com/hot",
-        "hotvalue": "9140701"
-      },
-      {
-        "id": "h20261220b8832ad8",
-        "platform": "抖音",
-        "tag": "抖音热榜,美食",
-        "date": "2026-12-20",
-        "title": "冬至最想吃的饺子belike",
-        "summary": "【抖音热榜】当前热度值约 7,738,225，抖音站内正在被大量搜索和讨论。",
-        "link": "https://www.douyin.com/hot",
-        "hotvalue": "7738225"
-      },
-      {
-        "id": "h20261220020214ee",
-        "platform": "抖音",
-        "tag": "抖音热榜,美食",
-        "date": "2026-12-20",
-        "title": "一口麻辣面爱上沈阳烟火气",
-        "summary": "【抖音热榜】当前热度值约 7,712,307，抖音站内正在被大量搜索和讨论。",
-        "link": "https://www.douyin.com/hot",
-        "hotvalue": "7712307"
-      },
-      {
         "id": "h20261223839f07c5",
         "platform": "小红书",
         "tag": "节气节日,圣诞节",
@@ -1646,6 +1642,42 @@
         "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CSGVTNjBiMTRST2dHcUw5dWlscExYekdPbU9ZMFE4RC0yVS03WVhheHhtRF9mSU9xYmhkd3FvTFlZVmc5MktudzE1cXRzZw?oc=5"
       },
       {
+        "id": "h20261223220e814b",
+        "platform": "小红书",
+        "tag": "节气节日,圣诞节",
+        "date": "2026-12-23",
+        "title": "寒风中排队俩小时就为买个裹糖的苹果，「最无聊水果」怎么成了今冬最火中产漂亮饭？ - 投资界",
+        "summary": "【节气节日:圣诞节·趋势线索】寒风中排队俩小时就为买个裹糖的苹果，「最无聊水果」怎么成了今冬最火中产漂亮饭？ <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84aERSU1RDOE01bmdMU0o3UmVhZy1xMHgtODIxZnpQdHBQTjdMNk91a1I5bFdIQURNQVNIM3FWN3IzbUQ3alN1UnJDX29aNUgxM2djS293?oc=5"
+      },
+      {
+        "id": "h20261223773da46f",
+        "platform": "小红书",
+        "tag": "节气节日,圣诞节",
+        "date": "2026-12-23",
+        "title": "100瓶1分钟售罄！热红酒后，圣诞爆款是这杯“液体布丁”？ - 微博",
+        "summary": "【节气节日:圣诞节·趋势线索】100瓶1分钟售罄！热红酒后，圣诞爆款是这杯“液体布丁”？ <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd1B6ZzZGVElSVGhvQ3dIOV9KNEdQUEk0MVZPamJjTEtQMWl3RWpJZmkwN1ZjYXlMS0NnbG5vM2NLTGZLM2ZpR291ZEVoaVc5Vy1WSElHSF85R2JqY0c1QUxBUkJEM052SWNwcWZJazVJOERPVTdBY2V1b2NYczVkUDEwRWc?oc=5"
+      },
+      {
+        "id": "h2026122304b48038",
+        "platform": "小红书",
+        "tag": "节气节日,圣诞节",
+        "date": "2026-12-23",
+        "title": "香港视后进驻小红书引尴尬 唐诗咏名字被叫错逾20年 - 娱乐 - 国外娱乐 - 中港台 - Sin Chew",
+        "summary": "【节气节日:圣诞节·趋势线索】香港视后进驻小红书引尴尬 唐诗咏名字被叫错逾20年 - 娱乐 - 国外娱乐 - 中港台",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85MjRrR3ZRamFuUnBxOEpmRU10RWxkNmh6eVgwb0ZzYlgxWTdBN1FSQUpKeU40blBETjZ6Qi1TSUlDSVZsa0dFRlhKbHRNeTU1Z0xJWllyNVcxcVBkVUdOYjVfci1rQm81WEhxU21sNA?oc=5"
+      },
+      {
+        "id": "h202612233d3c07dd",
+        "platform": "小红书",
+        "tag": "季节时令",
+        "date": "2026-12-23",
+        "title": "新疆美食暴击！听着“离谱”，吃着封神 - 风闻",
+        "summary": "【季节时令·趋势线索】新疆美食暴击！听着“离谱”，吃着封神 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lZ08tMTlMLU9PMkRvUFhmNDVzZ2dJWkNyeURCN2VnSWJnSWJBbDFGSVhTWnJrUmxEUnhaTjRjYjFkMF9vSUtnaG44ckR3OG5sSkdvTVc2UWR4bGVxS1JtXzdnaFNjcTJ3WGc?oc=5"
+      },
+      {
         "id": "h20261222de4479b5",
         "platform": "小红书",
         "tag": "节气节日,冬至",
@@ -1734,42 +1766,6 @@
         "title": "熬夜后打羽球 男子一度心跳飙到200 进ICU - China Press",
         "summary": "【节气节日:冬至·趋势线索】熬夜后打羽球 男子一度心跳飙到200 进ICU",
         "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMFkzZXB1MUdDTHVCZVRKb3dzN3BnS3BKbUtkMkhnZkd5M3A0aXZjMk5OMl9BT09WUElPckJrWGtxMVhtWHhWeU9IbEY4U2lfeVZvTHV6c1hXOU5vNWxvdGxTVFAtVDdUZE85SFlTWXl3QTVBb3Z6NnBIZFQ1YmRNZzhHWll1NUZ1N2ItNEhJRlRvR09CSFMwY0lFS0J5SFBBV3AtV2E3VjVCVXN0eXpkblowYTc4UkhueThOSktzakxDQ1VRNGhiQlZOQTd0UXFXcWhmaWpYRHpkMlhDREhlZ19UdWVXRk4xUjdPMUhjWkZUeHU0RWhSNVdn?oc=5"
-      },
-      {
-        "id": "h20261221df6d1554",
-        "platform": "小红书",
-        "tag": "节气节日,圣诞节",
-        "date": "2026-12-21",
-        "title": "网红美食突然冲上热搜，“一分钟卖出300份” - 海报新闻",
-        "summary": "【节气节日:圣诞节·趋势线索】网红美食突然冲上热搜，“一分钟卖出300份” <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YSmhRNHo4RDQzOGZaUVIwNm5pVHRrVGxINTZVTzFHN2JEanV5SVA3TFRPcHQxaEpiRzBoUWpHRk8tV2JZd2MtRU5SVWtmQ00?oc=5"
-      },
-      {
-        "id": "h20261220aba5f0e6",
-        "platform": "小红书",
-        "tag": "节气节日,冬至",
-        "date": "2026-12-20",
-        "title": "999感冒灵广告牌被大风吹跑，笑不活了 - 4A广告网",
-        "summary": "【节气节日:冬至·趋势线索】999感冒灵广告牌被大风吹跑，笑不活了 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Pem1IVmZTT1lIRFdaX1ZLVk04UFNaWERGQWloZFJlSHBNS2pEQnl4YkJWN1FfblRwRkZ1U0pORUxoZGExWnhfSlRFQVY5YVRzbWEtMFhWeWRYOXYtd0hJ?oc=5"
-      },
-      {
-        "id": "h2026122040349101",
-        "platform": "小红书",
-        "tag": "节气节日,冬至",
-        "date": "2026-12-20",
-        "title": "冬至你吃湯圓還是餃子？這樣吃不怕熱量高（多圖） - 新唐人電視台",
-        "summary": "【节气节日:冬至·趋势线索】冬至你吃湯圓還是餃子？這樣吃不怕熱量高（多圖） <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3bVdpWl8tb21aWW5VUVo4ZkNjaTUzRTdxb0xFWElFYVlWMlZQN0laZVl3ZTNNQmpGWXZieDdhWUoxbF9ibk9IWUJ2NEN6LWxRb1dqQWh5S21OUTRQaHhpOdIBZkFVX3lxTFBxT2k1VG5NQnhIUkNPQ1ltWnhtQVNQdkphaGVERDhpS3pZbDJyX2ZndmptS3kzUjZSWkNqQzJhblZQRVh1dTBmS28tei1IV1cwZ0l0dXFJSzN5MGpGLWdYVWRNUUdYdw?oc=5"
-      },
-      {
-        "id": "h2026122029e0644c",
-        "platform": "小红书",
-        "tag": "节气节日,冬至",
-        "date": "2026-12-20",
-        "title": "【美食】姐吃的不是汤圆，是创意！告别传统汤圆，超创意汤圆吃法大公开。 - Goody25",
-        "summary": "【节气节日:冬至·趋势线索】【美食】姐吃的不是汤圆，是创意！告别传统汤圆，超创意汤圆吃法大公开。 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HaTV1dlcxSl9YanFURlNtS3A2LS1Zai1NaHdPaXN5ODJCa2FmMjA3cHlJSExqazNyMXU0eGozbzN0OXFFZnd4N1g5TQ?oc=5"
       }
     ],
     "skills": [
@@ -2324,6 +2320,28 @@
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4V0N1STlYUkpwbVhMdzdTbjB5Q043Vk1ORFZDYkFtNWpzZzRXNEt6cHRObnV5VHRkQWFmajZFTU5iREVYMjZyVGxVYkpyRUlwYUxzVUUybVNrV0xCUnFMZlN2S0ZBeHN6dmVNcGtUQjZXQQ?oc=5"
       },
       {
+        "id": "k202612233f55abc2",
+        "cat": "剪辑技巧",
+        "date": "2026-12-23",
+        "title": "N分钟看完一部电影 “电影解说”短视频涉嫌侵权 - 中国之声",
+        "summary": "【自动采集·线索】N分钟看完一部电影 “电影解说”短视频涉嫌侵权 <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "07-19 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42WlB5cTFRQkJySUZMdnMyblJvVGFPMWVKRWkweW9UdkVHZ3ZMUDBIdEs2dmVWUTlKcndGMHptRFEzSDlua1ZNeURCTEhobmtLenBJNzJURW9pN0xwX1BWV3Q0YXNzbmVIVVZF?oc=5"
+      },
+      {
+        "id": "k20261223caa84e49",
+        "cat": "剪辑技巧",
+        "date": "2026-12-23",
+        "title": "创作者们看过来！browser-use 开源 video-use，AI 视频剪辑的另一种思路 - 腾讯云",
+        "summary": "【自动采集·线索】创作者们看过来！browser-use 开源 video-use，AI 视频剪辑的另一种思路 <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "07-06 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95eEtVX1dqd3BsVWFvcVNlY2pDYnU0ZTZuZDY4WXFuX0JkWF9vRlZKbkxJWnBrVG5UYmpONUFTRlVNUWgza0U0SHJWM3ppLW9WTVNETG1CbWlnckVBTmE3cw?oc=5"
+      },
+      {
         "id": "k20261222c39a27bc",
         "cat": "剪辑技巧",
         "date": "2026-12-22",
@@ -2542,28 +2560,6 @@
         "pubtime": "02-06 16:00",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTEFzdEowLXg3MGhNa29RbXphWWxsTS1rUUQwOGhpRmp1T2NieXhBX2JvVm55NGp4bzFNbXdmSl9ObFdMSFpWbGZSbmFzU0R0cV83eGxIR3BxWWtjUmJvT0IwMXI1ZFBlbHprX1liUnBmcVh4WENjbXdFb09BNjdSUUprSDVTZTRoOWlGSUpn?oc=5"
-      },
-      {
-        "id": "k20261217fe65d87f",
-        "cat": "剪辑技巧",
-        "date": "2026-12-17",
-        "title": "用 HyperFrames 和 Rust 搭建一套“视频全自动生产线” - 腾讯云",
-        "summary": "【自动采集·线索】用 HyperFrames 和 Rust 搭建一套“视频全自动生产线” <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "05-07 15:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JZk5ySEdIQzRyV245ZVRLTDRkN3hyY0Z4TFJXdGlCNHRJUjI5ZkdsWWEyNk5lRmFWMmFhTklxODdUTDRfTXFBUkdGZGFHc0llTFFWdTZsSUxQRGJOdG5VYw?oc=5"
-      },
-      {
-        "id": "k20261216dc9c8643",
-        "cat": "剪辑技巧",
-        "date": "2026-12-16",
-        "title": "2025年底最新排名，推荐11款视频剪辑软件 - 腾讯云",
-        "summary": "【自动采集·线索】2025年底最新排名，推荐11款视频剪辑软件 <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "03-26 15:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek5CUUYxbGhDazdRTnVrb25GUU9udmhkalpNTDk2RkhsOXdqU1FQZW9GN2E1SmtsdGFnYk54eDFzX0Z5di11WmgwMXJqLURNQmEyWHBlb3R5UFZISk03LQ?oc=5"
       }
     ],
     "reviews": []
