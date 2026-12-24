@@ -1,6 +1,6 @@
 {
   "app": "拜托了荔枝-自动推送",
-  "updatedAt": "2026-12-24T15:06:54.389883+08:00",
+  "updatedAt": "2026-12-24T16:22:27.118197+08:00",
   "note": "本文件由 GitHub Actions 每日自动采集生成，仅供工作台读取，请勿手动编辑。",
   "data": {
     "news": [
@@ -91,6 +91,50 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80OWI3X0Vnb3hOeDFyeHhreC1kaC00c3dBRGxMekIzamVqcGh2aXNBU3NmWGdLSjg2WWgxRUdjR2xjbWRxbjBINkc3OFFKR0Fpc3lEVnBFRERVUHA2dU40RnpsRFg2QlRXNXlV?oc=5"
+      },
+      {
+        "id": "n20261224665f5f28",
+        "cat": "AI资讯",
+        "date": "2026-12-24",
+        "title": "人工智能与就业，不是非此即彼的选择题 - 西部网",
+        "summary": "人工智能与就业，不是非此即彼的选择题 <font color=\"",
+        "pubtime": "12-24 11:22",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TOVJCYnJyOVBPRHhpSWdtV3RsMVp3SHJJWlpJVGh0dUlsYV9sY0J0aHdndmtzOFd0b2lkNFJDUWUtQlMzUVQwbEQ0MUVMNElqdVB6bkRfOFB6LWs0M1g3TFpWV3M?oc=5"
+      },
+      {
+        "id": "n20261224d57e2fa8",
+        "cat": "AI资讯",
+        "date": "2026-12-24",
+        "title": "AI编程挑战赛亮相第十四届IYRC国际青少年机器人与人工智能大赛 - 新浪新闻_手机新浪网",
+        "summary": "AI编程挑战赛亮相第十四届IYRC国际青少年机器人与人工智能大赛 <font color=\"",
+        "pubtime": "12-24 16:07",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUnZtNi01VUh0eE4yNVo5ajFhaXNQMjhHZXY3TmlWeUhZMVVDdTRwcDE2RnlOMWN5aHNsQ2pOTlFnLWVwY0h6cHF6Tm5NYmxoV0VnbklRU2hQSEhJblJvekJIckNhQ1QtTXpBWVlkRFEwX3VvX3c?oc=5"
+      },
+      {
+        "id": "n202612249c22e41b",
+        "cat": "AI资讯",
+        "date": "2026-12-24",
+        "title": "[中国新闻]AI开物 海南：“人工智能+”项目同台竞技 以赛引才促落地 - CCTV节目官网",
+        "summary": "[中国新闻]AI开物 海南：“人工智能+”项目同台竞技 以赛引才促落地 <font color=\"",
+        "pubtime": "12-08 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2d3o1NHFjV3Zxa0lueElpVFVjYU1xZUc5ODNwY1BIczBzbHlJa2NRM1RZODhJSDZEdGtUOUJpeXgyMmhkckdvUGttN2RQbl80aVZKb1o4UWZMWjZRNUtVNTNmZ1h0Vmt0c2xFV3ZaSDhmanZKS0E?oc=5"
+      },
+      {
+        "id": "n20261224fa6a4566",
+        "cat": "AI资讯",
+        "date": "2026-12-24",
+        "title": "AI聊天机械人代打电话，颠覆客服中心运作 - BBC",
+        "summary": "AI聊天机械人代打电话，颠覆客服中心运作 <font color=\"",
+        "pubtime": "12-21 08:28",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iS0kxbGpFX2U4QWMxRlBFeUstMy1YTnV1dXJLdFFVb3JMVUlYSUJDNkFMT1M1UGpETC1fNllzU09LdWlKbmxvbVhtNzAxVVlxNmpzNl9sWHI5cXVaSEVobzNydnprTVXSAWxBVV95cUxOdnp1cnhfMS1lUFJ3dTdoankxeWYydW5NMUxxMy03UVJrWWswUVFWN2NUVjVRNXA1RFd3N2RqOG1RZ2VZYm9US0NKVDRGODMtSngyb1JRVUVNUGZVTTRmZ2g1MjctY21jNndfQnQ?oc=5"
       },
       {
         "id": "n20261223b65d1bb4",
@@ -225,50 +269,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14OHp4dS14NU42TEJxTlkwRWliR1VRZlZKbkJSTHJxZXFEWFhlS0VuLThZaGhwMnNyVEVlbjNHTmRHbENVVW0yaWlyTjB5SlJkb1hPQ0x0MkxrMzFXMDdXTw?oc=5"
       },
       {
-        "id": "n20261222db850866",
-        "cat": "AI资讯",
-        "date": "2026-12-22",
-        "title": "英国借乌克兰战场数据开发军事AI，意图摆脱对美依赖？ - 北京日报",
-        "summary": "英国借乌克兰战场数据开发军事AI，意图摆脱对美依赖？ <font color=\"",
-        "pubtime": "12-21 23:16",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUkpiS3BaTHBNN2lTTFBnYy1LT2FNdlVEWlYtaWFHMmttNkVsMUJzLXI2VmdLd3ZCQmlCZkZsWUlvaDFKSm45LU5MVUc4TllpNmh5Vm9xS0c1cUpaMUZEd0ZrblVHaFpqWUo2ZHlORDM4S1FBZjFDdjVrRXdtbnF2ZUpVN0l3UkxSeHB2Z3p4RUZGUFJyY29xS1ZGY2taOEFrcXBkY0M3OUVWczdTOHc?oc=5"
-      },
-      {
-        "id": "n20261222e5849292",
-        "cat": "AI资讯",
-        "date": "2026-12-22",
-        "title": "OpenAI叫停实验性AI模型 智能体讨论结婚偏离任务 - RFI",
-        "summary": "OpenAI叫停实验性AI模型 智能体讨论结婚偏离任务 <font color=\"",
-        "pubtime": "12-21 17:16",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxObHl0M0paYTd5X3FfTDdrdEZsZlFCMjd5M001TlN4U3B1LUdSOHVIQVc4UkdVcHpRV0xrc29nSHlzQ2ExV2hqd1JRTnA1RHpPSktDc2pKTTY0eHJwRVpYbzFKR2NOd2oxM3Jlci1iczQyNm9wRGg4SWZLV0RTY3RPcGxVNE9Ud1p4SFcxdVh0ZDRoWkJkM2FoREN6T2g5STlnVkFQWGhvOENoRGhSc3ZsSlZfdmdnMjJLTGFxRTRNWXVRM2pkVnRRR25sR05sblNQWU15aHBtWVd5UnZwMkFzamZ4aEJTcmZOOW5NbG5EQWZpUVRxN2pLWTZ6b0tuSDhSd2lDOVVfLU5UaVZScXVodlkzalBBdXZYbks1bFVhbFZya0ZONUx2SF9wTXowdw?oc=5"
-      },
-      {
-        "id": "n202612223fbc2ed8",
-        "cat": "AI资讯",
-        "date": "2026-12-22",
-        "title": "今夜！AI巨头，突然“崩了” - 新浪网",
-        "summary": "今夜！AI巨头，突然“崩了” <font color=\"",
-        "pubtime": "12-22 11:41",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tbzkxeEM5WTVaNVJfYmY0UHpBbk9FWVB6WnhkcGRuVVlKVHoxX0NwQThPcFBRMkVwMWdYRl95VlRleHowdWJHOFpGc25vZ05YQ3l6SlpNTE9pTl9oNkJqSUhSX25ORTktZ2RIUXlOZ2Eydw?oc=5"
-      },
-      {
-        "id": "n20261222ef6c2079",
-        "cat": "AI资讯",
-        "date": "2026-12-22",
-        "title": "别忘了，人工智能“姓人”（有事说事） - 新浪网",
-        "summary": "别忘了，人工智能“姓人”（有事说事） <font color=\"",
-        "pubtime": "12-21 22:50",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yYURtYlAwT3FyTGVUWVI1a0xxQWNwWHBWdWRPNldzLW1GQVRoMGhUZ0NkNThlZ3ZYaDBuY0djZHlFV2dPek9WTEp2V3lmQXdfNlphSUZSLWJyaVZsU2V5S2dCbXNsV2wxb3NwZUs3dFB6bk1wZjlnVUcyWjdLZw?oc=5"
-      },
-      {
         "id": "n202612245c1ee3ec",
         "cat": "财税法规",
         "date": "2026-12-24",
@@ -289,6 +289,17 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwcXUzZGJnM09sUHYzc2ZIcVAyUDJBMEEtSUZCTmQtOVdtZDFRTE5kTVM1bUdqd2J6Q1ppRFJvYzU0akdxMEpXWXdyX3V5RGFLeTUxdUJBVmh3UVo1b2xmOTNDOW9WNzNMRDJPVXpuQnB2azhUZHVaeg?oc=5"
+      },
+      {
+        "id": "n2026122422a2150f",
+        "cat": "财税法规",
+        "date": "2026-12-24",
+        "title": "中国车企出海面临能耗新规，全球化布局需跨越关税与车重壁垒 - 网通社汽车",
+        "summary": "中国车企出海面临能耗新规，全球化布局需跨越关税与车重壁垒 <font color=\"",
+        "pubtime": "07-09 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yT2VXZVBZM2lFdzVYSnZvNzY1aU5TM3VLaVhVSlc4Q0RHY1pJaTVnZnJ2XzVuemt1RXRmTFN6Nm1ibmw1RVdoQVhDcjNZVXdKRGNRSnh3bTFZb2s?oc=5"
       },
       {
         "id": "n202612231138a194",
@@ -522,17 +533,6 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nQzlsTnc0ZkRaVEVINEcybEU2Z1ItSjNHd3hITGhaMTRJczBkeDNHVGp6N3BEek5INjdHRDF3RTNRMm9BSmVlcFQ0SFNmdzdDazAxZ05hajJ0T1dmcks3bzZzSU9oYkI0bU9QV2FORGI?oc=5"
       },
       {
-        "id": "n202612170c026a6d",
-        "cat": "财税法规",
-        "date": "2026-12-17",
-        "title": "中国启动高净值人群全球追溯征税 - NAI500",
-        "summary": "中国启动高净值人群全球追溯征税 <font color=\"",
-        "pubtime": "10-07 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORlloWGFrNkpzWWNfbG9QZU9kYUJjd3JBVmdtNllSU3poY0xUMGRCdEZxYVk4aW9FVVBYczFMY2JYNDJVZ1Z0aXpNYU9tbXlMWlZTY2ExN2gtQW5DMHdiUHVMZXNsVGRzSUpFQkJzekp1b2N4OHNvSVZETGt3NVI2RlZXZkx6MXVIRmJnLVRHRXJIREpKcDVrMldiTFAxaEx3Yng4SkR0RWdueWNkdng3SThtem5CTFBPemg1akpONHk0dFR5SGE2bmdyeHh4aDZrb1BrbXBULXMtanh3c3MxMjBheDFHakZJOXFYRlB2NWxSV1h6dno5Qmlobw?oc=5"
-      },
-      {
         "id": "n202612241329e17b",
         "cat": "行业动态",
         "date": "2026-12-24",
@@ -542,6 +542,17 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mNzZiaXBiWkFWM2dOMmI0bFNWeGhGODkzTmExSlNMWS1MZ0Y3SkJQdUp1NmVIc3dKcFlQTVR4MGIySVhRdl9fS0w1a0xxYWVNdDNV?oc=5"
+      },
+      {
+        "id": "n202612241464bcbe",
+        "cat": "行业动态",
+        "date": "2026-12-24",
+        "title": "36氪报告图解 | 《2026年中国AI Agent行业发展研究报告》 - 36Kr",
+        "summary": "36氪报告图解 | 《2026年中国AI Agent行业发展研究报告》 <font color=\"",
+        "pubtime": "10-18 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EVUFqRldWclZfdHU5cFozeU00ek1tR1h4VWlNOE1ZbnlVN1VnSy1NQnE3MTlBNWZRd0NBdXVFc21mZ3FTQmRneGlsNWVXZw?oc=5"
       },
       {
         "id": "n2026122373af1254",
@@ -786,17 +797,6 @@
         "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EVUFqRldWclZfdHU5cFozeU00ek1tR1h4VWlNOE1ZbnlVN1VnSy1NQnE3MTlBNWZRd0NBdXVFc21mZ3FTQmRneGlsNWVXZw?oc=5"
       },
       {
-        "id": "n2026121899dccf6a",
-        "cat": "行业动态",
-        "date": "2026-12-18",
-        "title": "亚太地区游戏行业数据库市场报告发布，“三料第一”是它…… - 上观新闻",
-        "summary": "亚太地区游戏行业数据库市场报告发布，“三料第一”是它…… <font color=\"",
-        "pubtime": "05-30 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UU2FHMmJBNFdqTXBGU0Ntek9Rd1dxbXFILVMwdVNaaF9HejA0anBwTGdiTXAxalNGOEhCY3lCOGpabW4xREs0VDdfd3UwVVBlSWtkVTFsM0xBbjBO?oc=5"
-      },
-      {
         "id": "n20261224a9177674",
         "cat": "时事热点",
         "date": "2026-12-24",
@@ -817,6 +817,17 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vek1nNi1pRjJXTGNScEptQVQydnY2bFhITlg3ZlB2T2U3ZmhFdlpWbUl3dDlKaFotMHAySjZUbThjR0JzQkg2SFp4UmM?oc=5"
+      },
+      {
+        "id": "n20261224207816b9",
+        "cat": "时事热点",
+        "date": "2026-12-24",
+        "title": "第二届“历史与哲学论坛”推选2025-2026中国人文社会科学十大热点议题 - ThePaper.cn",
+        "summary": "第二届“历史与哲学论坛”推选2025-2026中国人文社会科学十大热点议题 <font color=\"",
+        "pubtime": "11-28 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BbXJOdmZ3WFN0azF5dVBuamFBQnZBcGVwNUEyd2ljNWs1ckc2SEo0YnUxbXAzSm90dkpsRXF4QmpzX01iYlRWUzRJTm45dUFSOU1jdjhOWVBNLURxS2VCRg?oc=5"
       },
       {
         "id": "n202612236703d776",
@@ -1050,17 +1061,6 @@
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MUHF4cC1TZndLeW1aUDVXM21YVFNBNmFrRk16alJMR1J3RE80SDF6ZERNTUo5V2M3dVMyb25LSWpqNFdhWks4T0lYMFlURER4X2tVTnp4MA?oc=5"
       },
       {
-        "id": "n20261218067d85dd",
-        "cat": "时事热点",
-        "date": "2026-12-18",
-        "title": "[新闻早报-吉林]社会热点 北京 一游客踩踏圆明园远瀛观遗址被行政拘留 - 央视网",
-        "summary": "[新闻早报-吉林]社会热点 北京 一游客踩踏圆明园远瀛观遗址被行政拘留 <font color=\"",
-        "pubtime": "09-14 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tbVoxSlZMOXJWRkRpelFJcmpuMUUwRUJiZFZPNFNMSmU4QXd1em5rZlIzcWNtS04wbm1YR1REOUpyS0lLckhnOXROZTN5Sy1obWFnN3h6NlIzR0JUTnB0M1RGN2pCbk5PVno0TEYwdWM5eGFCanpuXw?oc=5"
-      },
-      {
         "id": "n20261224d0c17a5b",
         "cat": "时政要闻",
         "date": "2026-12-24",
@@ -1103,6 +1103,28 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MaEh2UXV2cVlqSzBPSVZ5NTcwU2FWeUpjNlNwckJEazNoZVdXRGhwVGhBaGtGU0gzNXZodlZSd0tpcVo4UzR1RTc1MGQxdVZkaWFCRlM3UWZROEhxZmpVdQ?oc=5"
+      },
+      {
+        "id": "n202612242276f3b1",
+        "cat": "时政要闻",
+        "date": "2026-12-24",
+        "title": "一线发布丨国务院政策例行吹风会：健全全周期全渠道药品价格形成机制有关情况 - 第一财经",
+        "summary": "一线发布丨国务院政策例行吹风会：健全全周期全渠道药品价格形成机制有关情况 <font color=\"",
+        "pubtime": "04-15 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzdkFhU1VNeGtSbktHeHZqcHZaaDNnN0lnQVVDUXBVcWVhUzRRWGdNWmo2ZWg3b3VKaldCVlIyYWhrVWZlSnBrZkRlc1pGWjNk?oc=5"
+      },
+      {
+        "id": "n202612241200ea07",
+        "cat": "时政要闻",
+        "date": "2026-12-24",
+        "title": "国新办举行国务院政策例行吹风会 介绍《关于推进服务业扩能提质的意见》有关情况 - 中华人民共和国国务院新闻办公室",
+        "summary": "国新办举行国务院政策例行吹风会 介绍《关于推进服务业扩能提质的意见》有关情况 <font color=\"",
+        "pubtime": "04-28 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EaG9qem5qdnpzOGtna0g1NkFYV1d2c19FejFMcU9aWnRPQ0N0TkVTZ3JtSVRnM1hUUXZ1NGEyd3VvdGlENzNNY2V5VjFVR1NncHVrOUo5ZlplX3ZIVWc?oc=5"
       },
       {
         "id": "n2026122350edbb92",
@@ -1301,28 +1323,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11aTFvSkRPNm1yZk4yc0t6UmoweThabWZEWkU3Zm9XbGg2WHd4Z0kxN01qdE42Q2RGWS1MZ09idWgyclY4VkluOEJfV1NiZGpjcnFQS2VjYmpHeDVsb0E?oc=5"
-      },
-      {
-        "id": "n20261210ff6cc502",
-        "cat": "时政要闻",
-        "date": "2026-12-10",
-        "title": "国新办举行新闻发布会 介绍利用外资固稳促优有关政策措施 - 中华人民共和国国务院新闻办公室",
-        "summary": "国新办举行新闻发布会 介绍利用外资固稳促优有关政策措施 <font color=\"",
-        "pubtime": "06-22 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81blU0TmlEQjZITk5zUU5ERndhRWNEQW9MS3ZZbTVtV0VFYl9FcFJfQWR5dEhDN3ZrbHRrQ3JDOHNDUUsxQW5XVEwxcHF4YWlDRWx2Q3M0Tm5kRkNhSXc?oc=5"
-      },
-      {
-        "id": "n20261208f2107396",
-        "cat": "时政要闻",
-        "date": "2026-12-08",
-        "title": "国新办举行新闻发布会 介绍2026年上半年货币政策执行和金融统计数据情况 - 中华人民共和国国务院新闻办公室",
-        "summary": "国新办举行新闻发布会 介绍2026年上半年货币政策执行和金融统计数据情况 <font color=\"",
-        "pubtime": "07-15 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DT3hIRUQtcExOT19ad1Q0WEVtNEJERW5uMDctLWYyZWxFc2p4VmM2MGY0RDZNaHBWT29tdWFlSXB2Tm5SZkRORUhaSjBENE5iZXl6WnVJbzNiT2pvZkE?oc=5"
       }
     ],
     "hots": [
@@ -1401,6 +1401,51 @@
         "title": "这是广东人超级喜欢的一道家常菜，做法简单，好吃又过瘾 - 华人头条",
         "summary": "【自动采集·趋势线索】这是广东人超级喜欢的一道家常菜，做法简单，好吃又过瘾 <font color=\"",
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWGVmbXBOYW5DbmV6b19oamNOZ1pwa1laWVhEc2FJS1k0eXhHY2RMU05IcS1OZUxkUWNqbU5PNzd3OWh1VmNUeEhMYkpHWXJOZTNNUWdRc0MyYlBlcEctcjhHeURCS2JDZ29vZXdXSVhobDVxQmQxQnY3ZWpZSTUycXd3RlFkSm1PNHBaSUZ3?oc=5"
+      },
+      {
+        "id": "h202612242b369d33",
+        "platform": "抖音",
+        "tag": "节气节日,圣诞节",
+        "date": "2026-12-24",
+        "title": "9款好市多圣诞点心送礼好看这盒巧克力绝对也想私藏 - VanPeople",
+        "summary": "【节气节日:圣诞节·趋势线索】9款好市多圣诞点心送礼好看这盒巧克力绝对也想私藏 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lRmQzTFAzZnVHakdkQm8tUk0wY1Z0WXRNRmlKSVFlWnJ3MWJxaTcxN1VoSnRzSGhUZGZ1SmFOT2FVTjhGOTUxWWFEbFF1SGky?oc=5"
+      },
+      {
+        "id": "h20261224ff28c17b",
+        "platform": "抖音",
+        "tag": "节气节日,圣诞节",
+        "date": "2026-12-24",
+        "title": "罗森圣诞新品卷入“大便门”，网友笑喷：这是屎吗 - 4A广告网",
+        "summary": "【节气节日:圣诞节·趋势线索】罗森圣诞新品卷入“大便门”，网友笑喷：这是屎吗 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50NFYzMWEyOTJCVi1tQkJVNjVQTXliWU5ZVFFHQ0VFdC0yOExzNEhfNXBXVW5lb2lOeUljWmJHalR1cjh2NGRuRVM3RmYwUm9uRTE0eDFvVTNxUk8tbTcw?oc=5"
+      },
+      {
+        "id": "h20261224f4260bf7",
+        "platform": "抖音",
+        "tag": "美食,趋势线索",
+        "date": "2026-12-24",
+        "title": "酱大骨教程- @人间美食之旅的视频 - 微博",
+        "summary": "【自动采集·趋势线索】酱大骨教程- @人间美食之旅的视频 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90RENZaGp3QVVaZk5rNUt4Uk5PMVpRMkU4SWVFTGx5bmo0RjJIYkF3NFVfX0hDOGZYZGI3a3ZiX3lscG1ZYzcybF9tRUNVT05sWVY2UkpqUzVOUm8?oc=5"
+      },
+      {
+        "id": "h202612244964de56",
+        "platform": "抖音",
+        "tag": "美食,趋势线索",
+        "date": "2026-12-24",
+        "title": "豆腐丸子美食教程_视频_山东_新闻 - 华人头条",
+        "summary": "【自动采集·趋势线索】豆腐丸子美食教程_视频_山东_新闻 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHMHE2TWNoY19mbjAtWVdsLWlMSjNqMkRWTGV6c2kwUTJHNlhsSmZrZGhlZlFIY3FKMklmR0JZaXBHTlZwQkU5UGtBX2E1QUhKdEs4S3pzakRob2pkZUE?oc=5"
+      },
+      {
+        "id": "h202612249ec76013",
+        "platform": "抖音",
+        "tag": "美食,趋势线索",
+        "date": "2026-12-24",
+        "title": "三文鱼菌菇米饭 美食教程 - 微博",
+        "summary": "【自动采集·趋势线索】三文鱼菌菇米饭 美食教程 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tR1dDOENVNkZGek5XajI2RFZfYW5vejFqQnpBOVhheWhJUDV3VTFHUElkajhaeTA2SDkxSWphNW1NM0tUUGdBaXVxMzF4dmJ1UDlSSFFtS0NXSUd3Z3NXZFVMa08xM2wxVXlVTg?oc=5"
       },
       {
         "id": "h20261223fc487c07",
@@ -1505,54 +1550,6 @@
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HRGFPZHlqeVllNWlHb0dINEdKLUt3WVliWHhKTVJmc05IdnpjaklVSElIbGw1dVg5WG80U0tmd2Jjdld3Q2JZLXdTVnlPVHg4cEtiNllR?oc=5"
       },
       {
-        "id": "h20261223ab6b012f",
-        "platform": "抖音",
-        "tag": "美食,趋势线索",
-        "date": "2026-12-23",
-        "title": "#一分钟精选视频扶持计划# 美食教程｜辣玫瑰虾意面 - 微博",
-        "summary": "【自动采集·趋势线索】美食教程｜辣玫瑰虾意面 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pd3lPVFJEc1puU2dzbmVkWnFMbGs0S0lMTFBBU3RoQVoyOUtKZ09yS2hWTXF3cTBBTzlOblN2SFJWeV82MV9vTzZ6b1JrUUJsMDNkU2tR?oc=5"
-      },
-      {
-        "id": "h202612239175fac7",
-        "platform": "抖音",
-        "tag": "美食,趋势线索",
-        "date": "2026-12-23",
-        "title": "芝士土豆鸡肉塔美食教程来！_视频_苏里南_新闻 - 华人头条",
-        "summary": "【自动采集·趋势线索】芝士土豆鸡肉塔美食教程来！_视频_苏里南_新闻 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IOFQyYkZLT0dJYl9ncG5JRUhEdVBubEgyMEdvZ1NfNXpuTGhpZENsby1NXzhPTzZVY1hyMHV4eERHQ0RJQzVfX1l1UGtlM2N5TThFTmNBUVZoT0NLRkE?oc=5"
-      },
-      {
-        "id": "h202612224feb52de",
-        "platform": "抖音",
-        "tag": "抖音热榜,美食",
-        "date": "2026-12-22",
-        "title": "我的饺子肥嘟嘟的",
-        "summary": "【抖音热榜】当前热度值约 9,241,743，抖音站内正在被大量搜索和讨论。",
-        "link": "https://www.douyin.com/hot",
-        "hotvalue": "9241743"
-      },
-      {
-        "id": "h20261222259fdd34",
-        "platform": "抖音",
-        "tag": "抖音热榜,美食",
-        "date": "2026-12-22",
-        "title": "一起开冬至饺子盲盒",
-        "summary": "【抖音热榜】当前热度值约 9,166,996，抖音站内正在被大量搜索和讨论。",
-        "link": "https://www.douyin.com/hot",
-        "hotvalue": "9166996"
-      },
-      {
-        "id": "h202612225440bb2b",
-        "platform": "抖音",
-        "tag": "抖音热榜,美食",
-        "date": "2026-12-22",
-        "title": "冬至饺子版本又更新了",
-        "summary": "【抖音热榜】当前热度值约 9,031,466，抖音站内正在被大量搜索和讨论。",
-        "link": "https://www.douyin.com/hot",
-        "hotvalue": "9031466"
-      },
-      {
         "id": "h20261224b03c4411",
         "platform": "小红书",
         "tag": "节气节日,圣诞节",
@@ -1569,6 +1566,15 @@
         "title": "深圳宝安区啤酒主题新商场🍺Brewtown啤酒小镇🥜｜免费饮啤酒+睇型格艺展🎉 - myTV SUPER",
         "summary": "【节气节日:圣诞节·趋势线索】深圳宝安区啤酒主题新商场🍺Brewtown啤酒小镇🥜｜免费饮啤酒+睇型格艺展🎉",
         "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxPSWZTc0REWXUzTjVsVHdFRm9ZanlXUVRoVmF5OUM3NVlnWVEtWmVRTTZwb2ZYS1dGTks4cUtNQVdwcDBzTkVMRElDcmhUdEhjSkVRV3ZqWXhLM2ZEQ3ZReHZMYlBwNjRLNGtwbXdpMU90X1NZZmx1N0Jwa1NSUHhsZ2lZcGg3LVhzM085OU9Yd0FUYkJvaEZjaGVPRWJWVmtDRUxwbDYtQmtCZThpal9tbjVtTklvckNaaVdhUHROYlZXYUNfdHNhYXRpMFdwYlE1cDg0cC14LTZuQ3VyNGJ0bl91TGFhYi1Wbkg3cTN5azhuU3JaWUFVamxBUS0zWm96MDRFa1pBME82M2d2RWkwUGJSOTAyRjR5bkRlb1FyU3pHV0wwYlllVHQzZDUzRUZ0WXU4NW85VnhvREJ6VnhCbHNHYm1FUHcwM1Zxc0JfeHRYMng1ZVBldWppZlZqeVdZNmdwdjJmdzM5Z3VLNjJaME9lV2lwQk1pYWI1NTNQQU5nSnk5TkVOZW1GZXdVVU1RaUthN0VYYUlHdHRnS09mT0o2Y1pXczB5d3pEcXp0Q1VxaFRmR0VPa1VvcXMyR05YOGJoZlN4NTNrR2JIQlFzRWJkMXZtbUkxRDRlZlRB?oc=5"
+      },
+      {
+        "id": "h20261224df6d1554",
+        "platform": "小红书",
+        "tag": "节气节日,圣诞节",
+        "date": "2026-12-24",
+        "title": "网红美食突然冲上热搜，“一分钟卖出300份” - 海报新闻",
+        "summary": "【节气节日:圣诞节·趋势线索】网红美食突然冲上热搜，“一分钟卖出300份” <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LTF8wVGJENzloYnppdWNsM1RXbVZxekU3N3lWVUdjb1ZpV1BybkNCMUFoUjRxZTNPbXdwVVZxd1VMVmpWbjlWZnZ1SS1XUjA?oc=5"
       },
       {
         "id": "h20261223839f07c5",
@@ -1758,15 +1764,6 @@
         "title": "冬至吃什么传统食物2018冬至吃什么好？冬至吃饺子的寓意 - 闽南网",
         "summary": "【节气节日:冬至·趋势线索】冬至吃什么传统食物2018冬至吃什么好？冬至吃饺子的寓意 <font color=\"",
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYNkdBM192VFkxZ1VNaXZJdjFWbGFHZ2ludHBEQWRSdUpLVi1rVGpaLWRGVUcyMGRxUTQ0V3BZU1pvbEpfSzhBemtaZ2ZSZVg0?oc=5"
-      },
-      {
-        "id": "h2026122102ef6bd5",
-        "platform": "小红书",
-        "tag": "节气节日,冬至",
-        "date": "2026-12-21",
-        "title": "冬至美食大比拼：饺子？汤圆？羊肉汤？还是…… - 中国新闻网",
-        "summary": "【节气节日:冬至·趋势线索】冬至美食大比拼：饺子？汤圆？羊肉汤？还是…… <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtQzRlVFFSNmxCYXhjQXl2WVZlVVA5VnZoOHA1LWtqUGxjMXFFdjBEOXJXVUZxakxYYkVIQUhzeEdXc1FaN3BJS19vV2RPQU9feW1kSDlWMGpMeGlpZGZhZS05aWV4cEE?oc=5"
       }
     ],
     "skills": [
@@ -1791,6 +1788,17 @@
         "pubtime": "11-18 16:00",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oMTdjTXZJSVJRaVdUUXg4djZSVDYtN3VaLWxYZnNUREJoNHliUm1UTnhnTkI5SDU5cVdtVnVPaFB6WDYxb2lBb3d6U1NwOVA1TnZR?oc=5"
+      },
+      {
+        "id": "k20261224d111336b",
+        "cat": "打光技巧",
+        "date": "2026-12-24",
+        "title": "警惕“光腿神器”陷阱，医生提醒→ - 光明网",
+        "summary": "【自动采集·线索】警惕“光腿神器”陷阱，医生提醒→ <font color=\"",
+        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "01-23 16:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0N0xFSmNQdDZwX1UwQlhMTVdQTzJ5c2R6TFZOOXVXSjBUcHYxS3E1TnNRQXBxY0wxNXZELWh5Q0tLSDh4X2g1blQyUnNNT1JQVllXMHctU2VpUVNtaWxz?oc=5"
       },
       {
         "id": "k20261223ded5bc75",
@@ -2022,17 +2030,6 @@
         "pubtime": "12-13 12:42",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pZjZCX1ZfT2tCb0hhMlJJUzd5ZWdnYnF4eGR1OHpGbGhYSElEUjZjWXFMTHdnU2JiQk96Ul9ldmlEcE5QWklQeFlsQXJOelR3aWhjR05CTUs?oc=5"
-      },
-      {
-        "id": "k2026121952e1b72f",
-        "cat": "打光技巧",
-        "date": "2026-12-19",
-        "title": "【教程】战地1打不开报错＋进不去服务器＋加速器选择 - 腾讯云",
-        "summary": "【自动采集·线索】【教程】战地1打不开报错＋进不去服务器＋加速器选择 <font color=\"",
-        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "11-04 15:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91YTdxVWFtZ0dWZTJ6UWRmMW5NcEFyM2JfSXVWaXJGMjMxN0FZSEdIajJSNVhPSWdYUTBSNk9ma05sbzBmWmQzdkJURVUxYmJtOVBzSERvWlZETEU?oc=5"
       },
       {
         "id": "k20261224dc9c8643",
