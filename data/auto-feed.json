@@ -1,6 +1,6 @@
 {
   "app": "拜托了荔枝-自动推送",
-  "updatedAt": "2026-12-25T15:28:15.372742+08:00",
+  "updatedAt": "2026-12-25T16:39:28.130352+08:00",
   "note": "本文件由 GitHub Actions 每日自动采集生成，仅供工作台读取，请勿手动编辑。",
   "data": {
     "news": [
@@ -58,6 +58,39 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wZ2VjRTJ0NW9Hang1dHcyWWtNSDlUZlFwbWJTdFNxRDVpT2FLb0xqNlllcDR5dHRyQnFJVVRiaW1CTmNDR3RhY0k3MmtLdkFBbTgtbm5tYzIzWlNxdXA5R2ZmeE9LZlVjbU1qazhGS0t5UVo4RVpfOFdMeDcydw?oc=5"
+      },
+      {
+        "id": "n202612252de15284",
+        "cat": "AI资讯",
+        "date": "2026-12-25",
+        "title": "日本内阁批准五年期人工智能与芯片投资计划 - Unite.AI",
+        "summary": "日本内阁批准五年期人工智能与芯片投资计划 <font color=\"",
+        "pubtime": "12-25 16:02",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX1BGNmhNYVZOZmxqZE1tM0pxY0dWbFhPRG11UnBnNXFGUkNlak5ETlJkQjNKZExMb0c1bkhTdHVxWWN5Y0dRTTBlMWJveERRSXdEMXZiQ2p3ejR2RzU1ZTBUU2ZObnlxYlJ2WEJIUGctTFdlV2RpR2pLbXVOUHJ4MnJlMEdMSGdGREwyWWRyX2JlclE?oc=5"
+      },
+      {
+        "id": "n2026122571dccf6c",
+        "cat": "AI资讯",
+        "date": "2026-12-25",
+        "title": "积极推动AI治理从共识走向行动 - 新浪网",
+        "summary": "积极推动AI治理从共识走向行动 <font color=\"",
+        "pubtime": "12-25 16:26",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HTk96amhtYTZJSDRVWWltTXVSWk9nOHl4eE9ULUU4djdhVm16UlpOOU9mVVRMLU9KcnlUV3NSVkhNb1UxNm1kRWNzbTUySGhIaE9UWHNjcGh6Xy1URnl3QjRVaWduRWJhSTNxZ0JMMV9udw?oc=5"
+      },
+      {
+        "id": "n20261225e625edcb",
+        "cat": "AI资讯",
+        "date": "2026-12-25",
+        "title": "本月您需要了解的人工智能五件事 - World Economic Forum",
+        "summary": "本月您需要了解的人工智能五件事",
+        "pubtime": "12-16 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUGNuYlRELV9kZjhLM25DSmhHN3pLZzUzUlNRYVkxYTRMZTAwWWptSGo1R3FXS0Nramt2NEdudjg2LUEwbHFXd09WNWliRy1fdUdsNGlTNVo3ZjktSXhmMDNydDQxUmVDN0NyR1doWjNkaXRGNlYzdl9FN3JmcmFZRG9tX05wU1E?oc=5"
       },
       {
         "id": "n202612248243ca52",
@@ -234,39 +267,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aMHkybUVMREpjSGJaOWJ4T1Rrd3paSDNWc2EtVVBBeWNNUXhweU56ZHVsR19QWUFYWERYTF84dFdIVDZ4eW9KRG9yRVItUXI1bFduSUtaX1BSSFBrLXY3bmhrOUtoTXFSU3Ew?oc=5"
-      },
-      {
-        "id": "n20261223d35d0380",
-        "cat": "AI资讯",
-        "date": "2026-12-23",
-        "title": "上海市人民政府新闻办公室 - 上海市人民政府新闻办公室",
-        "summary": "上海市人民政府新闻办公室 <font color=\"",
-        "pubtime": "12-21 09:41",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSjFJRk1McnVGS0thRUZHMXNiRkh5T2lmamFIZGU1RmpScGlIcHA0VHV6bGhXWGxRYTRCeVljT19DbmdXbll1VlJfamRaRWlfV1B6T3pFaktIRlZVTU5OcVVpRUxxMmZCUmN6VW44SzhvekNDNF81bDY3czZRQVlSeXhvdFFfdXpyZ20zazIyMDlZUEVJRjNrQ2pB?oc=5"
-      },
-      {
-        "id": "n20261223eae3f0e7",
-        "cat": "AI资讯",
-        "date": "2026-12-23",
-        "title": "青年教师学术沙龙第五十六期 “AI for Science：人工智能赋能气候、环境与星球健康”举行 - 北京大学新闻网",
-        "summary": "青年教师学术沙龙第五十六期 “AI for Science：人工智能赋能气候、环境与星球健康”举行 <font color=\"",
-        "pubtime": "12-17 11:40",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJMFdoTHNyWExyMG9LdlpjbHoxamVuSmxxNzJnOUZaYjA3Y0k0YXYta3NseEY5OW1zWEtqRzNXb2JHSGdGV3ZRd09kZEZHSC1qZllLbEdPdW8?oc=5"
-      },
-      {
-        "id": "n20261223cb0ef95c",
-        "cat": "AI资讯",
-        "date": "2026-12-23",
-        "title": "施一公现身安徽聊AI - 新浪网",
-        "summary": "施一公现身安徽聊AI <font color=\"",
-        "pubtime": "12-23 11:21",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwSG9xTHBXS1Q2VHJsYWVKakR3LS0tUUFuVW5xa3hoeW15ZmRwbTlBZXFEUFh2Ql8yNkpXaV9lUGducDJ0Uzk5ZDNnNnpYZmlVcnd0ZEJfSTltS01lZnJ1X1dJc0NvSlo1ZjVLdVkwZy0?oc=5"
       },
       {
         "id": "n2026122599dccf6a",
@@ -566,6 +566,28 @@
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdWtmSzZ0NzZlQkZUNDFrQS10V0J3Qng2VjJFbmFpb0xVd25kU2x3ajBfTUdVX1plRnZ4bFY2YnczMGsySUU5Y3h3eDRPRFN4Q19HREVDOVRxNXBJWkhKbko4c0drSXMtZzcwbjNlazh6MU90VGdQSDVBa3BTdFpuc09SYnVzQnFGMmRia3JVVzJ3bUtpVG0xUkVUWlpuUWhveHFiYzM4OFhQbFRNdFVWTC1BQm9TcFdnWWh3MGgxc2s0UW9xOGMtYlRXUHN5ZjUtSFE?oc=5"
       },
       {
+        "id": "n202612254f9c40d1",
+        "cat": "时事热点",
+        "date": "2026-12-25",
+        "title": "记者观察丨机场遇袭影响沙特首都利雅得社会生活 - 新华网",
+        "summary": "记者观察丨机场遇袭影响沙特首都利雅得社会生活 <font color=\"",
+        "pubtime": "10-13 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rSWNLZmhid01GQU5zVF9FUUc2d0xtMmZjNUtVd1EtdTRkZmNMM2stTHBzT3hIa090Q3g5VmlqNGxocjNDZ2JZMmVpbXJ4TWkteGViTjZDMV83RnpEay1MamkwR24zcHRIUExYNHFKX1IyY3FmclhGUXFpODFZaVE?oc=5"
+      },
+      {
+        "id": "n2026122549cbd9b4",
+        "cat": "时事热点",
+        "date": "2026-12-25",
+        "title": "“东京玩具展2026”开幕 融入投资等社会热点元素 - 共同网",
+        "summary": "“东京玩具展2026”开幕 融入投资等社会热点元素 <font color=\"",
+        "pubtime": "08-28 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MUHF4cC1TZndLeW1aUDVXM21YVFNBNmFrRk16alJMR1J3RE80SDF6ZERNTUo5V2M3dVMyb25LSWpqNFdhWks4T0lYMFlURER4X2tVTnp4MA?oc=5"
+      },
+      {
         "id": "n20261224a9177674",
         "cat": "时事热点",
         "date": "2026-12-24",
@@ -773,28 +795,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE92T0d4VmVSREp3NFJJR3B3SEdpVmpPd0ctOHNmWmp1V3pHYXplY3ZVdGMwNXZ6QQ?oc=5"
-      },
-      {
-        "id": "n202612191e4ff326",
-        "cat": "时事热点",
-        "date": "2026-12-19",
-        "title": "提升新闻传播理论创新意识，推动中国自主知识体系建设——第十三届中国周边传播论坛在北京大学举行 - 北京大学新闻网",
-        "summary": "提升新闻传播理论创新意识，推动中国自主知识体系建设——第十三届中国周边传播论坛在北京大学举行 <font color=\"",
-        "pubtime": "06-02 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9maWRGSDV0bWREVXBIT2l2NmxXQllzR29nN0lWQURxYVZ2YlgyY1BrelNiRjF0TWctQTVwWnJFUE1FX0dIYzNTd0J2ajQ3OHc5bGg0dE92aWE?oc=5"
-      },
-      {
-        "id": "n20261219998a6732",
-        "cat": "时事热点",
-        "date": "2026-12-19",
-        "title": "言短意长｜一杯热咖啡，照见高校“做人”教育的缺失 - ThePaper.cn",
-        "summary": "言短意长｜一杯热咖啡，照见高校“做人”教育的缺失 <font color=\"",
-        "pubtime": "12-18 19:24",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PUFNqTU5RdHFOSFJSNVFsb0ZqYzdpbktHR1J2QlBfQ3o1MEw4VVB2SzJibWpJbGJnY2t4ZndvWEFIOVR3WC1TSFdvdDY2M1VIbDlORl9CTWJtaGZzcUtqNg?oc=5"
       },
       {
         "id": "n202612250330f0a0",
@@ -1403,6 +1403,15 @@
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IQU5vRjIyVGlxVGVCRHhjb285akFxTnNlaERsUG9ld3ZMV004WE40Y0Z4YmZoTG02QktIbHBCX0JuNmNJV09hVWtTbThNUngxal9KQVhOdklxZHlPOXU4QWhLWQ?oc=5"
       },
       {
+        "id": "h202612257877a105",
+        "platform": "抖音",
+        "tag": "节气节日,圣诞节",
+        "date": "2026-12-25",
+        "title": "网红助阵，圣诞月各品牌营销如何 “C 位” 出道？！ - 雨果跨境",
+        "summary": "【节气节日:圣诞节·趋势线索】网红助阵，圣诞月各品牌营销如何 “C 位” 出道？！ <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15MXREekJaZEVGdEhJUWpNdEtiY2NqQXkxWWE1WGN1aDhqMC11dW01WGtsWEhCUVdaSHFWd0tFdlVYM2drTEs0NWZjM0c?oc=5"
+      },
+      {
         "id": "h2026122472c76572",
         "platform": "抖音",
         "tag": "抖音热榜,美食",
@@ -1542,16 +1551,6 @@
         "summary": "【抖音热榜】当前热度值约 7,850,579，抖音站内正在被大量搜索和讨论。",
         "link": "https://www.douyin.com/hot",
         "hotvalue": "7850579"
-      },
-      {
-        "id": "h202612238e6e0432",
-        "platform": "抖音",
-        "tag": "抖音热榜,美食",
-        "date": "2026-12-23",
-        "title": "谁懂这一口冬至汤圆的含金量",
-        "summary": "【抖音热榜】当前热度值约 7,707,503，抖音站内正在被大量搜索和讨论。",
-        "link": "https://www.douyin.com/hot",
-        "hotvalue": "7707503"
       },
       {
         "id": "h202612258d2e5558",
@@ -1805,6 +1804,17 @@
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qQzJ5Sl90VmtXdVkzWldsWXR1YkpSbFdrQjVNSzZ1R1hhNHFBTUM0NGc1ZTZBWERabFRrNUxnUEczSmZLLWhycUlfd192SHk5NlJoUUJabU95ZEtVbjZvOUllYw?oc=5"
       },
       {
+        "id": "k20261225f6aabdac",
+        "cat": "拍摄技巧",
+        "date": "2026-12-25",
+        "title": "市健研中心举办全民终身学习动员大会暨“艺学堂”第一期课程 - 深圳市卫生健康委员会",
+        "summary": "【自动采集·线索】市健研中心举办全民终身学习动员大会暨“艺学堂”第一期课程 <font color=\"",
+        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "11-06 16:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vZXVCMTc5TU96R05lVGR3ZkxSaEI2ZGlMbUxBQ0RjN2NZd2phVDhnN0ZSZjlybUVCWURMZEE5eTlYSEtKMzJUbVlUcExfUmpMem9WWlJZWVhydWNzMElCWC04QU5oTHVvY0VLZUFJVQ?oc=5"
+      },
+      {
         "id": "k20261223b13e9c07",
         "cat": "拍摄技巧",
         "date": "2026-12-23",
@@ -2025,17 +2035,6 @@
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UUnNZSDdVZ2ZUVk1kT3llbTUzTUVKVTdGUGM4Mm5SdnZKWXBYSFRnYjE4QWJ0YkFxZGRBV0kxUWRnSjZYSXRzVVFlSmJFZk1PUGRaN3hURXk?oc=5"
       },
       {
-        "id": "k20261219ee7033b1",
-        "cat": "拍摄技巧",
-        "date": "2026-12-19",
-        "title": "iPhone「贺岁片」超实用拍摄技巧分享，5 招教你打造朋友圈爆款视频 - 爱范儿",
-        "summary": "【自动采集·线索】iPhone「贺岁片」超实用拍摄技巧分享，5 招教你打造朋友圈爆款视频 <font color=\"",
-        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "01-19 16:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqcWRuRHRKLUhUYzduTkNSUDhwYUEwMjVwb1dHWDlWTkt1UnFEcC1OVWVlR2RIQVRSdzc1MGJJcDhTeExYNFFhTg?oc=5"
-      },
-      {
         "id": "k20261225021deb9a",
         "cat": "打光技巧",
         "date": "2026-12-25",
@@ -2045,6 +2044,17 @@
         "pubtime": "05-10 15:00",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiWTNDZU1Mc2JfYVAxd0NLbmxSVHRweDFWY1l5ZjBIZkRxc21tYTZuTTdRajhlUGRJbFBDSW5OSkJNLUdRRXExMV9XZEVHSG55ZHR2QzAtZXVCOGpk?oc=5"
+      },
+      {
+        "id": "k2026122552e1b72f",
+        "cat": "打光技巧",
+        "date": "2026-12-25",
+        "title": "【教程】战地1打不开报错＋进不去服务器＋加速器选择 - 腾讯云",
+        "summary": "【自动采集·线索】【教程】战地1打不开报错＋进不去服务器＋加速器选择 <font color=\"",
+        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "11-04 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91YTdxVWFtZ0dWZTJ6UWRmMW5NcEFyM2JfSXVWaXJGMjMxN0FZSEdIajJSNVhPSWdYUTBSNk9ma05sbzBmWmQzdkJURVUxYmJtOVBzSERvWlZETEU?oc=5"
       },
       {
         "id": "k20261224bb90f6a3",
@@ -2287,17 +2297,6 @@
         "pubtime": "11-04 16:00",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjNktKUy1DZkhxSDg3dVVCMVJKVFNNb2k0X3RjVXFjYXdqZ3llSDFxNnFpeFdyeVBDMHZkc2JPUjM1S3hsUERISHphOGpmSjBkSnhLc2QtRG1TakNxUDZuOE4xcw?oc=5"
-      },
-      {
-        "id": "k20261220e6c91864",
-        "cat": "打光技巧",
-        "date": "2026-12-20",
-        "title": "#最终幻想14[超话]##ff14##ff14装修##光之装潢师# 去年8月装的沙M封层，黑灰调现代风，做了那种一看就很适合韩国人住的房子学习了一下小熊老师的打光教程，感觉自己的打光技术得到了突飞猛进的发展，老板说灯管可以随便用我用得好爽.jpg 现代风我永远的舒 - 手机新浪网",
-        "summary": "【自动采集·线索】去年8月装的沙M封层，黑灰调现代风，做了那种一看就很适合韩国人住的房子学习了一下小熊老师的打光教程，感觉自己的打光技术得到了突飞猛进的发展，老板说灯管可以随便用我用得好爽.jpg 现代风我永远的舒 <font color=\"",
-        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "01-30 16:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NMUlXbnM1RF85aDFDZzI2NDFobVpsampCM2syNkVaOG84RDJWTU9YWjBQN3h2NUNWQldCRzRfOVNXU0ZKUDdlTThLSGxtdjA5ZDR4Mmh0azZ5OTdudFRaanctZw?oc=5"
       },
       {
         "id": "k2026122571e7ac5e",
