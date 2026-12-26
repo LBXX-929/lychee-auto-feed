@@ -1,6 +1,6 @@
 {
   "app": "拜托了荔枝-自动推送",
-  "updatedAt": "2026-12-26T15:00:26.630375+08:00",
+  "updatedAt": "2026-12-26T16:14:17.848182+08:00",
   "note": "本文件由 GitHub Actions 每日自动采集生成，仅供工作台读取，请勿手动编辑。",
   "data": {
     "news": [
@@ -91,6 +91,28 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54SzBZcFdFQlAyVDBsa3pkVE1CQndYcVBGZEoxQkhudWUyVGxpZm1MelIyUDFVSjVLRlhjTGhPSGtYZEo3SzZvRHVhWUtlcGJNbjc0VGlJMjZETGM2Z1RXbVpaa2xfUm9fRk5TQUNselI?oc=5"
+      },
+      {
+        "id": "n202612269c22e41b",
+        "cat": "AI资讯",
+        "date": "2026-12-26",
+        "title": "[中国新闻]AI开物 海南：“人工智能+”项目同台竞技 以赛引才促落地 - CCTV节目官网",
+        "summary": "[中国新闻]AI开物 海南：“人工智能+”项目同台竞技 以赛引才促落地 <font color=\"",
+        "pubtime": "12-08 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2d3o1NHFjV3Zxa0lueElpVFVjYU1xZUc5ODNwY1BIczBzbHlJa2NRM1RZODhJSDZEdGtUOUJpeXgyMmhkckdvUGttN2RQbl80aVZKb1o4UWZMWjZRNUtVNTNmZ1h0Vmt0c2xFV3ZaSDhmanZKS0E?oc=5"
+      },
+      {
+        "id": "n20261226eeafb383",
+        "cat": "AI资讯",
+        "date": "2026-12-26",
+        "title": "AI深度应用呼唤金融机构治理升级 - 新浪网",
+        "summary": "AI深度应用呼唤金融机构治理升级 <font color=\"",
+        "pubtime": "12-26 01:18",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUTd0OHc3dUNKMXFNRno3QjROTEhmak55NlRWOG9WTW42LUlDZGQ2Q2FjaXN3UGlKb0tEckNvaXdna0pVWm40R1FaLXBPOUIteVEyRnZ3d1hNUWtON0FDZ0JUNE1mQUlTOERCb1Vid3Y3YktYZTJ0cHhPWkZrTkVaTGRR?oc=5"
       },
       {
         "id": "n20261225c64c20b3",
@@ -245,28 +267,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jTzhGbU5XWmpDelVOS0QyNFNhNGpBTzUtNDExQ0JFbUpINEdJeVdiSFRUTmRyUE04bThYaEU3bUl2UE1FekJ5UWFTQWFIc2lMQnI2TndlWTdWc2dtNEs2eTBaMEttSnfSAWxBVV95cUxNMldfRjgxTFQydVJaUDFPdFJYZGtmTzJTQ0NOU2lrM05KR1RfNXBrNUhkTF9vVkZIaFZMaGlmY25Fa3FacWtSZFo2aFhfQWxLVHNuYXNHLV9KTGJiUEoyVU9oNkU5enJxRHItbVE?oc=5"
-      },
-      {
-        "id": "n202612242233ec36",
-        "cat": "AI资讯",
-        "date": "2026-12-24",
-        "title": "2027迪拜AI及机器人展WAI：智慧城市到物流落地 - 新浪网",
-        "summary": "2027迪拜AI及机器人展WAI：智慧城市到物流落地 <font color=\"",
-        "pubtime": "12-24 11:09",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMEQ1MmFucVhSWklkS1RFOWkzUEdQZGtFdGtiZEVlQlY2b19sZXFweGdlb1lKd2dOYXBPWDVtbjdDdzAtcG91R0pYM19rUkk3N19zTFpIcmJpYTJoUG5sM3FWLWVXT25Sb2J6RE9IdVptMlN3LWRFRnNlaXY4clNldldMLXN5N1Bvc0ExU0hiWQ?oc=5"
-      },
-      {
-        "id": "n202612249d3844c1",
-        "cat": "AI资讯",
-        "date": "2026-12-24",
-        "title": "如何提升大学生人工智能素养 - 中国教育新闻网",
-        "summary": "如何提升大学生人工智能素养 <font color=\"",
-        "pubtime": "12-01 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80OWI3X0Vnb3hOeDFyeHhreC1kaC00c3dBRGxMekIzamVqcGh2aXNBU3NmWGdLSjg2WWgxRUdjR2xjbWRxbjBINkc3OFFKR0Fpc3lEVnBFRERVUHA2dU40RnpsRFg2QlRXNXlV?oc=5"
       },
       {
         "id": "n202612269c3c9e9c",
@@ -544,6 +544,28 @@
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PdFNkZG9KMlAySVRlc3VITVdlc1I1eXRreEhVel81WGlVZUljQzZmZjF3SVFQczdNRWZDejVQUGdNTVJYSlpVZVNIWW91MEFBUlJzS29TRGp4OTZTbnc?oc=5"
       },
       {
+        "id": "n20261226de3ff7f3",
+        "cat": "行业动态",
+        "date": "2026-12-26",
+        "title": "2026电商行业洞察报告：跨境出海、拉美市场、情绪消费、即时零售 - AgeClub",
+        "summary": "2026电商行业洞察报告：跨境出海、拉美市场、情绪消费、即时零售 <font color=\"",
+        "pubtime": "04-19 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0OFV2SkoybVVXeVJGRU9OSE1oc1ktcVkyZU1jVkg2aGxjVjBHcGdDN0I5a1g1OW5sWGpxeTkwcnFRSGFvU2t0eWdjUzBQV0M3d3ln?oc=5"
+      },
+      {
+        "id": "n20261226b4bca50c",
+        "cat": "行业动态",
+        "date": "2026-12-26",
+        "title": "2026房车行业发展分析报告：全球市场供需及发展趋势研究 - 电子工程专辑EE Times China",
+        "summary": "2026房车行业发展分析报告：全球市场供需及发展趋势研究",
+        "pubtime": "12-13 11:24",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6cVh2LWZFQWNaaXlyZGw2Yk5HRmJSRC1KYkxRUy1MbF9lWnVqZlpieFRTbWtrUWw0YzNPUmRSbk40MlFzay0ydnMzdjdZc1FNb0Nn?oc=5"
+      },
+      {
         "id": "n2026122599dccf6a",
         "cat": "行业动态",
         "date": "2026-12-25",
@@ -773,28 +795,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OMGZCZ0NsUkdPMlBIYy1IbDluMkNCY3JVZzBrbEJwVWFjRWtlVTdXWTFUMGVKNkM1VTkzdVg0UFhSWUoycnhlWjFUYVZURUNNOGhjaXBFY3ZfNE9KZGdmTHoxYw?oc=5"
-      },
-      {
-        "id": "n20261219c62ebad1",
-        "cat": "行业动态",
-        "date": "2026-12-19",
-        "title": "预见2026：中国行业趋势报告| 罗兰贝格管理咨询 - Roland Berger",
-        "summary": "预见2026：中国行业趋势报告| 罗兰贝格管理咨询",
-        "pubtime": "01-07 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON0ZoOHhoWDVTZjFIWlVUOTJOUWU1S2ZxbEI1WHIzQzh6amVMVVJlSE1IZ3VYWEFtYTRfNGltbkFsd2ZHemJHTnhOYzVQMTQ0VjVFOWxuVDQ1VzZrZ2pjZnNuVElHSnNZV05qeVZDMlBFTXJUcXNFREFLeWFuSjZLaDdDZWREVXBLalhXbFpFUm5ST1RjVHZrTGtwM05lVDB2bUdLb3V2SW5mcTN4MmxBb3Ezc3M1NXYzRWFsQTJLRFNkbmV0ZjY0QWttVmJKdk5rNVE?oc=5"
-      },
-      {
-        "id": "n20261219af69f2fd",
-        "cat": "行业动态",
-        "date": "2026-12-19",
-        "title": "规模破175万亿！《中国资产管理市场2025—2026》报告发布 行业共探高质量转型路径 - 中华网",
-        "summary": "规模破175万亿！《中国资产管理市场2025—2026》报告发布 行业共探高质量转型路径 <font color=\"",
-        "pubtime": "06-23 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLTmt0RkxCTnZOOWtIVjZYTlZwVWRydm1vNWtDTzdadDhrOEt4c012ZDk3TFRma1YxRzA2UEx4ck5MZXFXUDZOQk5oc0RCMWtZamVLVlN1dlhYTmc5U3c?oc=5"
       },
       {
         "id": "n20261226db11af7d",
@@ -1072,6 +1072,17 @@
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DT3hIRUQtcExOT19ad1Q0WEVtNEJERW5uMDctLWYyZWxFc2p4VmM2MGY0RDZNaHBWT29tdWFlSXB2Tm5SZkRORUhaSjBENE5iZXl6WnVJbzNiT2pvZkE?oc=5"
       },
       {
+        "id": "n20261226d9ea4d0d",
+        "cat": "时政要闻",
+        "date": "2026-12-26",
+        "title": "国家发展改革委专题新闻发布会 介绍“两新”政策总体进展成效有关情况 - 中华人民共和国国家发展和改革委员会",
+        "summary": "国家发展改革委专题新闻发布会 介绍“两新”政策总体进展成效有关情况 <font color=\"",
+        "pubtime": "09-23 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zNlRmVGsxTTlLOGhCQ2N0Z2JNSTZ5aEdlY3FsLWlCdS1wMFMxeDlaWk9Nek95Unc2aXVkLW1VSkZZV2Nyc2NvdDhyWVVWVzkyUDlR?oc=5"
+      },
+      {
         "id": "n202612250330f0a0",
         "cat": "时政要闻",
         "date": "2026-12-25",
@@ -1312,17 +1323,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmMldYRmJ3ZzdMb2JnUF80UG45cGEwSGhPZWtZeV9SSXFlRF9mRElwWmNKeHpzWVdSSGZFNGc5SjJnNXJIRHVsajJlMy1SNlpEa29wS2ZTT3h3Ni1IQlE?oc=5"
-      },
-      {
-        "id": "n2026121372b6d318",
-        "cat": "时政要闻",
-        "date": "2026-12-13",
-        "title": "一线发布丨国新办举行国务院政策例行吹风会 介绍加强中小企业回款难问题治理有关工作情况 - 第一财经",
-        "summary": "一线发布丨国新办举行国务院政策例行吹风会 介绍加强中小企业回款难问题治理有关工作情况 <font color=\"",
-        "pubtime": "09-14 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Pbm1ueVM2V1RHeVhNdDBNVmxEaUppTm8yOHVVMW1SLUh2T0Y5QWFjY1J6VFF6N0J1THFzeXJ4ZHIxV190blV4VEdPYzBhUUE0?oc=5"
       }
     ],
     "hots": [
@@ -1782,6 +1782,17 @@
         "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqcWRuRHRKLUhUYzduTkNSUDhwYUEwMjVwb1dHWDlWTkt1UnFEcC1OVWVlR2RIQVRSdzc1MGJJcDhTeExYNFFhTg?oc=5"
       },
       {
+        "id": "k20261226972e5cdc",
+        "cat": "拍摄技巧",
+        "date": "2026-12-26",
+        "title": "数字赋能乡村振兴 电商助力富民增收——郑州市老区实用技术（荥阳）直播带货培训班顺利举办 - 正观新闻",
+        "summary": "【自动采集·线索】数字赋能乡村振兴 电商助力富民增收——郑州市老区实用技术（荥阳）直播带货培训班顺利举办 <font color=\"",
+        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "10-30 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UUnNZSDdVZ2ZUVk1kT3llbTUzTUVKVTdGUGM4Mm5SdnZKWXBYSFRnYjE4QWJ0YkFxZGRBV0kxUWRnSjZYSXRzVVFlSmJFZk1PUGRaN3hURXk?oc=5"
+      },
+      {
         "id": "k202612252d3e0e2f",
         "cat": "拍摄技巧",
         "date": "2026-12-25",
@@ -2024,17 +2035,6 @@
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01d3VTYTZYTGpJWmxvcU1Wb2gtT0ZnX19lczR6THYyc3E3UUNtMG5VcGw2UXU1NlgzYTZmYjVpaGNUSlR4VFJjR3VpTENRQndZTjRhX2xvbFowM1VwN1I0MzhZcmFndw?oc=5"
       },
       {
-        "id": "k2026121922059130",
-        "cat": "拍摄技巧",
-        "date": "2026-12-19",
-        "title": "拒绝流水账，青春拍客秀短视频技巧讲座北工商专场揭秘短视频玩法 - 新京报",
-        "summary": "【自动采集·线索】拒绝流水账，青春拍客秀短视频技巧讲座北工商专场揭秘短视频玩法 <font color=\"",
-        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "11-05 16:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlOW5Sd3RDNWFCd2JwbWFMeUdFRmF4ckxpSEFDcGo5RmFGclkzc1JrckMxVGtRdGx0ZlRCRXc1akNLZV9JZkdoX1B2UHdEQlB2M1dZbUltR0xHWVpSU19uLTR0NkM?oc=5"
-      },
-      {
         "id": "k2026122644baf066",
         "cat": "打光技巧",
         "date": "2026-12-26",
@@ -2066,6 +2066,39 @@
         "pubtime": "11-26 16:00",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9leGg5eW1DUlVESHEyU19oaUVSTDN6Tm9EMWFCYy1QNG81WWxZYXFmenVieE5jazRxSUh5Rjh6MUNkNmE1dGJRVA?oc=5"
+      },
+      {
+        "id": "k202612269a66fdbf",
+        "cat": "打光技巧",
+        "date": "2026-12-26",
+        "title": "别遗憾没方向的光，散射光让万物落回本来的样子_新浪新闻 - 手机新浪网",
+        "summary": "【自动采集·线索】别遗憾没方向的光，散射光让万物落回本来的样子_新浪新闻 <font color=\"",
+        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "11-04 16:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjNktKUy1DZkhxSDg3dVVCMVJKVFNNb2k0X3RjVXFjYXdqZ3llSDFxNnFpeFdyeVBDMHZkc2JPUjM1S3hsUERISHphOGpmSjBkSnhLc2QtRG1TakNxUDZuOE4xcw?oc=5"
+      },
+      {
+        "id": "k2026122639c983ea",
+        "cat": "打光技巧",
+        "date": "2026-12-26",
+        "title": "终于找到多模态Kaggle的通关教程了！ - 智源社区",
+        "summary": "【自动采集·线索】终于找到多模态Kaggle的通关教程了！ <font color=\"",
+        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "12-08 16:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0wMURwTmd1MERMU0ZCb3h4eWE0Ym51bDJ4b3pJSlh6aXozNWhOSnlFVF9kVE5KdlhKLXc2LWhGTjZIaVk3OXNZQg?oc=5"
+      },
+      {
+        "id": "k20261226d6d60127",
+        "cat": "打光技巧",
+        "date": "2026-12-26",
+        "title": "顶级邪修｜万字教程｜教你速通豆包・图像创作模型 Seedream 4.0 - QQ News",
+        "summary": "【自动采集·线索】顶级邪修｜万字教程｜教你速通豆包・图像创作模型 Seedream 4.0",
+        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "09-09 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcWptei1uQ0dEdXlKWV9LbEhCVjNXZXBWbF9pUEI3cU1Hd01IT3l3WTAzWFZKbHVVX2lKSkZ4c2ZfejNVV2RZbTVZbk1pdGVqUmtrSEN3?oc=5"
       },
       {
         "id": "k20261225021deb9a",
@@ -2264,39 +2297,6 @@
         "pubtime": "01-13 10:24",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRVkhobm5tS1h5cGU0d2V6SkFvZ21FNUpuNlc3VXk3UmhZMGpZQWx2U3FaOEdmcUoyaGIyTmxFcDdyZnpwSFowRlVUVjEyQXM?oc=5"
-      },
-      {
-        "id": "k20261221ca7f5e70",
-        "cat": "打光技巧",
-        "date": "2026-12-21",
-        "title": "《红色沙漠》女主战场之光套装获取教程 - 17173",
-        "summary": "【自动采集·线索】《红色沙漠》女主战场之光套装获取教程 <font color=\"",
-        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "03-25 15:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uako3a0tUNThGM0NlUU8tNDZ0aWtuQVhuOGRBZU8yLTM5X21BVHY5bVQ3clpOWXBGdjdhWlo0Nl80bnJ3UmFJT2kyUFlmMS1qOUt4Q29qQzVxa2tsem10SFlZNU4?oc=5"
-      },
-      {
-        "id": "k2026122131df6c77",
-        "cat": "打光技巧",
-        "date": "2026-12-21",
-        "title": "《如龙7：光与暗的去向》全支线任务全收集攻略 百科资料白金攻略集 - 3DM",
-        "summary": "【自动采集·线索】《如龙7：光与暗的去向》全支线任务全收集攻略 百科资料白金攻略集 <font color=\"",
-        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "11-11 16:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40N2R3WUxockRSMFhaMTNQNVhjeGJUNFpKdk1EMFBMVUZQQXBZVEE3NENzMjE4Sjc3XzI0cjREZUgyRkdCbWV5dUJza0RlUmR2?oc=5"
-      },
-      {
-        "id": "k202612201bd7fef9",
-        "cat": "打光技巧",
-        "date": "2026-12-20",
-        "title": "“家用微针”受众多，“徒手医美”或毁脸_商业资讯 - 证券之星",
-        "summary": "【自动采集·线索】“家用微针”受众多，“徒手医美”或毁脸_商业资讯 <font color=\"",
-        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "06-12 15:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55NE11TWNiNE5qYXkzR2JOS0VvZ2lXaXZjWTZkS1NZQVlJNk5KYTU2M2dLdllMRU5EMmwyc0FqbnBmbHV6bzdPQzRYbFBsV0hQZGRoTGZ0cWh4eFFYR2lRZw?oc=5"
       },
       {
         "id": "k20261226c5625fda",
