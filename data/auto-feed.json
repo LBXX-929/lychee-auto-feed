@@ -1,6 +1,6 @@
 {
   "app": "拜托了荔枝-自动推送",
-  "updatedAt": "2026-12-29T15:55:08.458526+08:00",
+  "updatedAt": "2026-12-29T17:10:06.920005+08:00",
   "note": "本文件由 GitHub Actions 每日自动采集生成，仅供工作台读取，请勿手动编辑。",
   "data": {
     "news": [
@@ -313,6 +313,17 @@
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRlhPRENDUERDR3VCR3NVRmJHU3ZId2VqRDJwZFlvUGRnbWY4SHJwQjJaZWg3WG05RjBTNUxndVphd2dIaG1mbTlRRTk2bUd6RTFsY3Q3eUhxcTB4QmdLQ1VjbnVMYVMwZU5laWZhamREM2JuQ2ltSUFidmN1WEd5MWROd0NEZW9jQVow?oc=5"
       },
       {
+        "id": "n20261229371c2728",
+        "cat": "财税法规",
+        "date": "2026-12-29",
+        "title": "中国取消实行多年的外籍个人取得股息免税政策：对西班牙投资者的主要影响 - Garrigues",
+        "summary": "中国取消实行多年的外籍个人取得股息免税政策：对西班牙投资者的主要影响 <font color=\"",
+        "pubtime": "09-29 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnVwcHNBNWxxUmE2LUtzN2Q2R1FSZzI1NURkVzFSeGlIZFlaMHNENUVndF96UlVnSUJmTF80alFwWWN2bVNjS1dxc01ISEctMXU1YzlCU0lqeE0tVk5KWkRsU2ttQWRoX2dBR1Zza3pkSVR0cDZBUDF0dTJXSWV4QTJNTHU5MURr?oc=5"
+      },
+      {
         "id": "n20261228aa69d77a",
         "cat": "财税法规",
         "date": "2026-12-28",
@@ -522,17 +533,6 @@
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBocW0xTm9DUFI5a3BTeUV3U0JibWxoM3FpSmpMTE91elBYUXFtT2FQNUEtLXAyYTFVLVF3M05aNEpadW0tMmxCYjNTdDdCSFVPcjhPeDFWMHU?oc=5"
       },
       {
-        "id": "n20261221788ac7e6",
-        "cat": "财税法规",
-        "date": "2026-12-21",
-        "title": "11月起新规实施 这七类服务费用由付款企业代扣代缴增值税 - 新浪财经_金融信息服务商",
-        "summary": "11月起新规实施 这七类服务费用由付款企业代扣代缴增值税 <font color=\"",
-        "pubtime": "09-10 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwcXUzZGJnM09sUHYzc2ZIcVAyUDJBMEEtSUZCTmQtOVdtZDFRTE5kTVM1bUdqd2J6Q1ppRFJvYzU0akdxMEpXWXdyX3V5RGFLeTUxdUJBVmh3UVo1b2xmOTNDOW9WNzNMRDJPVXpuQnB2azhUZHVaeg?oc=5"
-      },
-      {
         "id": "n20261229aa2644cc",
         "cat": "行业动态",
         "date": "2026-12-29",
@@ -575,6 +575,17 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50ckhzTG9sLU1DWEMyRU5rbEV0aTU4WDZVUmtYQ3VYdjZNX0lpSTlhY1E0dkwwV3pOcXBwY296cDI1Mmk2VXBDUW1IN0RtQVlDdEVDcTRYUldiVk9UZUhsMy1neV9xSUs0bGE2NjdR?oc=5"
+      },
+      {
+        "id": "n20261229a3e4c2c8",
+        "cat": "行业动态",
+        "date": "2026-12-29",
+        "title": "2026小家电行业市场发展报告：小家电行业正经历结构性巨变，适老化改造藏着下一个百亿市场 - AgeClub",
+        "summary": "2026小家电行业市场发展报告：小家电行业正经历结构性巨变，适老化改造藏着下一个百亿市场 <font color=\"",
+        "pubtime": "08-04 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDSEsyYTJaN2lyWHVrRXAyc3ZrNDVnSmI3dC1mcV85UTN2SlJPRV9rWlQ3VEp0bmhLVnJjdTQyWm56NUkyeGlCMWEyeUlyYXJGX1Rvag?oc=5"
       },
       {
         "id": "n20261227af69f2fd",
@@ -786,17 +797,6 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NallEU0F6RXZQT0tfd0dSbXRlLXhlTm9tWE45YXdVdkVBRzl2VkVmZjZWMFZYOXNaMWdPakJ4aTBhMmZjczRMSHhRYlZRZlVpVThr?oc=5"
       },
       {
-        "id": "n202612210fd7c0da",
-        "cat": "行业动态",
-        "date": "2026-12-21",
-        "title": "组织再生市场规模、份额|行业报告[2034] - Fortune Business Insights",
-        "summary": "组织再生市场规模、份额|行业报告[2034]",
-        "pubtime": "11-30 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWERINVktWHN3Q3ZBdUxHQ3B6WXA5Y0ZaejMyNTgwV3JZVlc4YjBmTzRTUmN6d0t3dnkzZHExaWYyZEdNeEUtdVdUZndScFhOVzdZZ1dtUWZURnBFRktvMXpUVXBUbHB1Tll6bHhVYzdBZlg1ek1xNl9GVEo0Sjk1amdB?oc=5"
-      },
-      {
         "id": "n20261229f27849a1",
         "cat": "时事热点",
         "date": "2026-12-29",
@@ -850,6 +850,28 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04YkRfN2FiclJhelcycTZqSW1ySzJCa1RyWTMwcFI2OURTR0RVanl1RmoxZHpteDk1cHUtVGxQQ3RYd015ZmllTGVxcTNLeE5xOWM5R0hYeDB0STBzQmkxRg?oc=5"
+      },
+      {
+        "id": "n202612297ee447b7",
+        "cat": "时事热点",
+        "date": "2026-12-29",
+        "title": "新华“晋” 行时丨聚焦社会热点记录百姓关切 - 新华网山西",
+        "summary": "新华“晋” 行时丨聚焦社会热点记录百姓关切 <font color=\"",
+        "pubtime": "12-06 07:10",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rcWVUQUZIYzVYcHAwZ19NMGxNM0xxZ1JQQVNiQW9DZEp5WUt4UjZDXzNoamhHQmNSWktfeno4THhqQThBUXBJX2hWRjFMZlVib0VhLW5aWE9xc2dCNHpfSnVMZG53QTMteFdqT3dIdWpLNTJ6?oc=5"
+      },
+      {
+        "id": "n20261229f139f68a",
+        "cat": "时事热点",
+        "date": "2026-12-29",
+        "title": "商务部原部长陈德铭：人类不会被人工智能替代，未来世界将是人的智能加上人工智能的社会 - 京报网",
+        "summary": "商务部原部长陈德铭：人类不会被人工智能替代，未来世界将是人的智能加上人工智能的社会 <font color=\"",
+        "pubtime": "10-18 13:23",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UTGF3QTc4R1p3WW5YYXY1WEpsczBEdmFpSGhWWTdxNXVUM1JFZVcwOXNTc1dXcVBURzNGeXZuTWVlX2VDLWE3bnJTc01IajB4RGVzY3ZrbGRKcXFkaWNKWU9vSjhiVjNFSEhHb0JkdnFIdw?oc=5"
       },
       {
         "id": "n202612289d43fa6c",
@@ -1037,28 +1059,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORGN1UUhncjBtbTJ1ZzUxSDRkUXBKUFpDNFl5cU5CVVYxeHI5MnZhREJQUGxMRVROMGEtcU1GWURFRGZ2eDhDZi1KRzFnRDdrbEplNDVITk9Ra28zclpyYnFmNFRBQ3U0Vy1Na3I4T0VSOW10N3FyYm5jSmVYNGpfc3hicXhRNEI3ZVFLS3VBX3RWVTA?oc=5"
-      },
-      {
-        "id": "n202612237db48064",
-        "cat": "时事热点",
-        "date": "2026-12-23",
-        "title": "国新办举行“开局起步‘十五五’”系列主题新闻发布会介绍“十五五”时期推动经济社会高质量发展有关情况 - 中华人民共和国国务院新闻办公室",
-        "summary": "国新办举行“开局起步‘十五五’”系列主题新闻发布会介绍“十五五”时期推动经济社会高质量发展有关情况 <font color=\"",
-        "pubtime": "04-17 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tWDFueWNldlMtRGd2d1hZajFrNVhBcEZwdFlzQXJ0UzN3SmJDQW5UenNBZG92MlBxSWFRSzhCaXZpeFJCajhJY2FsRG9GWmh5TTY1cmsxbGxGZGhVX3c?oc=5"
-      },
-      {
-        "id": "n202612226221fe43",
-        "cat": "时事热点",
-        "date": "2026-12-22",
-        "title": "中国新闻奖点评丨拿下深度报道一等奖的财经作品，好在哪？ - 21财经",
-        "summary": "中国新闻奖点评丨拿下深度报道一等奖的财经作品，好在哪？ <font color=\"",
-        "pubtime": "12-21 18:23",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRFZmc296dDN6b0YzdVZvSFlhV3BmaG9Mbk5rN2pYVFBGUkxrT2xfVnd1Zmkwei1UUU5URk5GZFcweHJ1ZWZESjRGUWc3R1BrSk1aa0FxS0wzZmJnQXdwbzRrdHBpLXNIbTh0c1hramZkUk1CcXlLbXhmWHNLN1AzS1djQ0pDZ3ZwOHQ2RA?oc=5"
       },
       {
         "id": "n202612290657a269",
@@ -1372,6 +1372,33 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45eGlBZFc5djRobGJJSlo1V19rM184SVE5Z0pGSnFBbkdaS0owejdBRjhhMzdjZFFWNFAySmhyT2tSR2hiQWR2VFdWSGRrUUV5YUV3?oc=5"
       },
       {
+        "id": "h2026122920b81c3e",
+        "platform": "抖音",
+        "tag": "节气节日,元旦",
+        "date": "2026-12-29",
+        "title": "横跨元旦春节元宵，迎新消费季推出二百余场重点活动“在上海定制你的新年” - 新湖南",
+        "summary": "【节气节日:元旦·趋势线索】横跨元旦春节元宵，迎新消费季推出二百余场重点活动“在上海定制你的新年” <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5feUswTmYxUWRXd1RNNklFX1ZkOXhhWjV5RExSektZaG1qbWlpam9GbXliMnVMUTNoUDc5NGpIMk9iZzZRRDRtVWhPTmItQ0otNEhqYnhCaWRXbEhLczlF?oc=5"
+      },
+      {
+        "id": "h202612296cfebec5",
+        "platform": "抖音",
+        "tag": "节气节日,元旦",
+        "date": "2026-12-29",
+        "title": "新年\"食\"刻 嗨购不停，「抖音生活新年季」邀你开启跨年美味狂欢 - TOM消费",
+        "summary": "【节气节日:元旦·趋势线索】新年\"食\"刻 嗨购不停，「抖音生活新年季」邀你开启跨年美味狂欢 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzelBEQjNyR1gwWkh6bEZLTG9WREJoUlUxN3JRWkF5bm4xUDVnbjd2cXdaOTVManJWRDVVb1RISE9IUl9oSk5VN1ZXOXJ6YmRzZzQ3TThkaFI1QQ?oc=5"
+      },
+      {
+        "id": "h20261229f0e9a9f6",
+        "platform": "抖音",
+        "tag": "节气节日,元旦",
+        "date": "2026-12-29",
+        "title": "全闽乐购·跨年迎新丨十地市跨年攻略④泉州：逛世遗商圈、备国潮年货_ 工作动态 - 福建省商务厅",
+        "summary": "【节气节日:元旦·趋势线索】全闽乐购·跨年迎新丨十地市跨年攻略④泉州：逛世遗商圈、备国潮年货_ 工作动态 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOek02emNYdDVPVWFLeTRVbEpETFFxX1htaW9FaU5YbDlQaXJKV1A3SVlVazhLa0hOQ2g4ejlsSFptN1hfLUtHb2l3YUZsZy1ERjdYNkxjUlRUSjZxMzJ0c0FDVDNtazlLZEhnNlBKcVNOUTVKSGg0Q0R3bmJBWEhiSm13ZkxaeW5mU2tWZWlDYw?oc=5"
+      },
+      {
         "id": "h202612282f013217",
         "platform": "抖音",
         "tag": "抖音热榜,美食",
@@ -1519,35 +1546,6 @@
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43d1NRQlo0OWVOaEZKWU10Z1dzc2tnejBPRXAyTnBKT2NGT1k3RklfNVh2MXhYUUcxRDJYT3U5aDFoLUhhdVgwX01pSFRxVkw3VHFJamhTTXhHOTBTVUVWVjQ3NENfMGs4?oc=5"
       },
       {
-        "id": "h20261226177325f3",
-        "platform": "抖音",
-        "tag": "抖音热榜,美食",
-        "date": "2026-12-26",
-        "title": "奶呼呼零食大赏",
-        "summary": "【抖音热榜】当前热度值约 8,788,010，抖音站内正在被大量搜索和讨论。",
-        "link": "https://www.douyin.com/hot",
-        "hotvalue": "8788010"
-      },
-      {
-        "id": "h202612260d38ae52",
-        "platform": "抖音",
-        "tag": "抖音热榜,美食",
-        "date": "2026-12-26",
-        "title": "年度零食红黑榜测评",
-        "summary": "【抖音热榜】当前热度值约 7,690,309，抖音站内正在被大量搜索和讨论。",
-        "link": "https://www.douyin.com/hot",
-        "hotvalue": "7690309"
-      },
-      {
-        "id": "h202612260cdb2910",
-        "platform": "抖音",
-        "tag": "节气节日,元旦",
-        "date": "2026-12-26",
-        "title": "爽爽贵阳迎新年秀美花溪启新程 - 搜狐网",
-        "summary": "【节气节日:元旦·趋势线索】爽爽贵阳迎新年秀美花溪启新程 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMUhYQi1sS1NfaDc1RnBucEdiYi1XQm9qUkw2dGNCblVlZzV4QmFjZ0JYcFY1YmZ3UkJsYTViWXNMbTc1RHEyNkxUOE0xX25GaklPU2pUdWZhLXZQNTY4U0sydEM4WW1pMllmNG1FMVd6TW1MdUthenhCZ1pOeFlDVkJOQ1k1WmJrNEdWbQ?oc=5"
-      },
-      {
         "id": "h202612295e127254",
         "platform": "小红书",
         "tag": "节气节日,元旦",
@@ -1555,6 +1553,15 @@
         "title": "佛山跨年攻略｜2026 “好运一家人” 跨年玩唱会，最全玩乐指南来了！-佛山新闻传媒中心 - www.foshanplus.cn",
         "summary": "【节气节日:元旦·趋势线索】佛山跨年攻略｜2026 “好运一家人” 跨年玩唱会，最全玩乐指南来了！-佛山新闻传媒中心 <font color=\"",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNcXVvejc5QTUxMXVvdmlaUG5RTVJnNHcxazdfSUlwZ2VUR2JFU2VXQjF6WEZmdHVPeTZlZlNCN3dJczVBQW5adE5QR05lMU52akhyLXNn?oc=5"
+      },
+      {
+        "id": "h20261229fb3d09cf",
+        "platform": "小红书",
+        "tag": "节气节日,元旦",
+        "date": "2026-12-29",
+        "title": "喜剧上新 甄学川式演绎丨熊猫路书·文旅一周报第41期 - 四川新闻",
+        "summary": "【节气节日:元旦·趋势线索】喜剧上新 甄学川式演绎丨熊猫路书·文旅一周报第41期 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UTEJ3UnpJcHprcm03UGJXRVppd3BXa0tMOWprNzByMTZhUWltT2NrbFl0Nm5LOXMwd2NqdlBxRlFTQUdiOU9WY1pJTmhBWGxNbS1KWTY5ME9rTm1aeFU3RW9HSQ?oc=5"
       },
       {
         "id": "h20261228431056b1",
@@ -1753,15 +1760,6 @@
         "title": "网红美食突然冲上热搜，“一分钟卖出300份” - 海报新闻",
         "summary": "【节气节日:圣诞节·趋势线索】网红美食突然冲上热搜，“一分钟卖出300份” <font color=\"",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LTF8wVGJENzloYnppdWNsM1RXbVZxekU3N3lWVUdjb1ZpV1BybkNCMUFoUjRxZTNPbXdwVVZxd1VMVmpWbjlWZnZ1SS1XUjA?oc=5"
-      },
-      {
-        "id": "h20261223839f07c5",
-        "platform": "小红书",
-        "tag": "节气节日,圣诞节",
-        "date": "2026-12-23",
-        "title": "深圳圣诞好去处6大推介｜华强路站直达12万呎乐园＋LULU猪打卡 - 香港01",
-        "summary": "【节气节日:圣诞节·趋势线索】深圳圣诞好去处6大推介｜华强路站直达12万呎乐园＋LULU猪打卡 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPSG93bWlMdjFaS3R4NEROQjEyanpWTk1nemtXd0JTMmZpbXB6QTdid1BKU29JUHo2ekZpVXE1c3MtWndteEV3eV9kREUyUThzcWctRzNGUlVYcVEwSjhiakY3V21MeUhNMDZxQnBvbHdIVm1kbGkwMjRuZEhxT1BHOUFpdHFVMzVWbXZfdXhLOFJTaHhoemJzMmd1MENsc29ENTJMcnJmUlhYdmVSeWpsTVhQMU1oVTM4NU02THdIR3lZQXAzZG9pTnoxcll2Q1dxUmp5TXZIR3hrV0l3ckpLeU55SlJLT204N3RVaHRkbWNPSVRsV1czTEItQzZpVERBXzBhYWtpdnp3ZURGVTdRckx1aWs5YTBtd3A4dUdwalRNSmVXT0FlQTVuNjY2VDgxMkJUSGhGaWl1cUdvRklsRW5hOEktSG13TlhTa3ZCaGZtWW9QcnpDME9BXzRlODFuNkpQSVNGU05nczhfUVNqbFF0NEYzN3dIa25pZ2VoRzN4Zw?oc=5"
       }
     ],
     "skills": [
@@ -2327,6 +2325,17 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MNGdlMExKbDd5Sld3STZTeVFZWXZvaVlTbEtmaVFvMUZKd2xKWDFqQzFVQXMySjJ1aFpzSzlsSXE5WGxzZW5jNUZjaHd1alFQcUdUcm9xNFZBMXdnMHhUQQ?oc=5"
       },
       {
+        "id": "k20261229151dc50b",
+        "cat": "剪辑技巧",
+        "date": "2026-12-29",
+        "title": "用 Codex 做视频这件事，我实践完了，也很简单（附教程） - QQ News",
+        "summary": "【自动采集·线索】用 Codex 做视频这件事，我实践完了，也很简单（附教程）",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "05-03 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43N2I4dWZMS3JfRE9LaWllS1JPZC1oNkJXN21ZUGVIRGdXMUU5ZWI4VGVYRUczdHNDTnY0RjIycGFfTDhFTkJvRWRLdzNkbEFzSVNLOVpn?oc=5"
+      },
+      {
         "id": "k2026122816ea83e4",
         "cat": "剪辑技巧",
         "date": "2026-12-28",
@@ -2545,17 +2554,6 @@
         "pubtime": "12-10 20:06",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40SVY0NHY4MW9DczFJM2JGYm5OMElZWlppYzBGUVhPUjBPUF8xaEVKSEE3UmRmamlnRXNwX0xCdmpOTTVQN0ZjeWl6SGJBczh3bjgyM3QwT2t1ZlpsUHJ1b183bw?oc=5"
-      },
-      {
-        "id": "k2026122069b9de88",
-        "cat": "剪辑技巧",
-        "date": "2026-12-20",
-        "title": "新手制作采访类视频，几招学会引导被采访者，让你的拍摄更高效 - 凤凰网",
-        "summary": "【自动采集·线索】新手制作采访类视频，几招学会引导被采访者，让你的拍摄更高效 <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "08-08 15:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nLTNxeWp1ckNLSjdrckZSemN4UzZhbnJELVpEaGNUYktVcERTS0ZZb2VzbzVNU0NUMWdldjBZRUlMNWszZXNCMA?oc=5"
       }
     ],
     "reviews": []
