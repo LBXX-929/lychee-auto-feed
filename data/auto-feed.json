@@ -1,6 +1,6 @@
 {
   "app": "拜托了荔枝-自动推送",
-  "updatedAt": "2026-12-30T15:40:45.937175+08:00",
+  "updatedAt": "2026-12-30T17:00:33.309323+08:00",
   "note": "本文件由 GitHub Actions 每日自动采集生成，仅供工作台读取，请勿手动编辑。",
   "data": {
     "news": [
@@ -91,6 +91,50 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pU0F6TmlsNzFkbTQ4WVdlYTNnenBValFvWjBaN2EtTTVyLWh6X0poMER1NUpFcmZsZV9SMFlSMHVKUUdEdU9lYW5lMHRJaFZUczhnaDlEMWtDZDdTb3ZaU3Y5MnVTdzBiUFFnc211Njg?oc=5"
+      },
+      {
+        "id": "n20261230e625edcb",
+        "cat": "AI资讯",
+        "date": "2026-12-30",
+        "title": "本月您需要了解的人工智能五件事 - World Economic Forum",
+        "summary": "本月您需要了解的人工智能五件事",
+        "pubtime": "12-16 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUGNuYlRELV9kZjhLM25DSmhHN3pLZzUzUlNRYVkxYTRMZTAwWWptSGo1R3FXS0Nramt2NEdudjg2LUEwbHFXd09WNWliRy1fdUdsNGlTNVo3ZjktSXhmMDNydDQxUmVDN0NyR1doWjNkaXRGNlYzdl9FN3JmcmFZRG9tX05wU1E?oc=5"
+      },
+      {
+        "id": "n202612300e73edb2",
+        "cat": "AI资讯",
+        "date": "2026-12-30",
+        "title": "[新闻1+1]2026年度字词，为何指向“人工智能”？ - CCTV节目官网",
+        "summary": "[新闻1+1]2026年度字词，为何指向“人工智能”？ <font color=\"",
+        "pubtime": "12-29 22:13",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83OTVxajJwaE4zdk52dm1yYS0xRGMyRXRnYU82eUhkc0ZXOFJIQkJNUDRDc2ZoM3RGY1lFMFNsaEUwSElTcU1KNHFEZWVtSFRiY1U3cXM0Z1pYdGFhREpaWmJtYlYyN1hjUExmeG5jRko0bWVLOWc?oc=5"
+      },
+      {
+        "id": "n20261230c17c8d97",
+        "cat": "AI资讯",
+        "date": "2026-12-30",
+        "title": "联合国独立科学小组：AI失控风险加剧| | 1联合国新闻 - UN News",
+        "summary": "联合国独立科学小组：AI失控风险加剧| | 1联合国新闻",
+        "pubtime": "09-21 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95ejJ2Rm1ueVVUUjFIZm1EQWlWdlliYzMyMzlTdnB1SU5JS2syVWRlNjdGTlJreGpJNWxxdmpGQTFvREdfOWJEN3VTX0kzQlV5dFlRX0tYSQ?oc=5"
+      },
+      {
+        "id": "n2026123076385daf",
+        "cat": "AI资讯",
+        "date": "2026-12-30",
+        "title": "裕华区新媒体联盟采风怀梦AI科技生态城 - 新浪网",
+        "summary": "裕华区新媒体联盟采风怀梦AI科技生态城 <font color=\"",
+        "pubtime": "12-30 16:21",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RUktvMjduREN0SzlsUGNMaDhvdm1XNjRZQUM0ZGV4ZU5xN192NlJTcDZ2M0EtZllnNnBQX2MyeThyNVBZaUQ3eERsV1hEREFCTmI3XzZOUzVKblNIWDh2TzZsTnpBb19ZQnM4dE9QQjFYQUpXRUF1YnB4U3RMQQ?oc=5"
       },
       {
         "id": "n20261229df42e4cb",
@@ -223,50 +267,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4ZEtHXzFhdnEwWVp5UUxvVFU5aU9aOWpwdlJmT2dKQnFZRFQ3dXN3OFRmWUQ0ZEw1T3BhT21fS3JUVUM3VkZsLWp2bGw5VFNlWTdkQlBCVWU4YXJ1TlNPZU0yWFJtY040eHpIdUZmZ3ZyMW5QQUphYnJ3?oc=5"
-      },
-      {
-        "id": "n2026122849687e1b",
-        "cat": "AI资讯",
-        "date": "2026-12-28",
-        "title": "香港资料外泄事故激增，AI如何改变网络攻击？ - BBC",
-        "summary": "香港资料外泄事故激增，AI如何改变网络攻击？ <font color=\"",
-        "pubtime": "12-28 08:30",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tZUVnUVhXbVRzZlBXazZvcmxPNzJfc0FvS0JSU0gyTlpvdExYNlUwWEZYMWNOTUdGQXBfcU1WRTFMSTYtckNCa2c5VjlYRlJzQU5LWnNpSlpKSzFZUV9IUlBOcFBFekXSAWxBVV95cUxOMkpORVU4Ulg3N3hCYnR6dTZBaWZ3WlZqaF9ic1hTNUlmM240cXNHTDh2dzhyYW1VcFdqNThGUEdFak1PRkJlWF84MU10ZExvWkFtRnV5Vk1aUERpQk5taGRSWFdoZERCX3JsTmw?oc=5"
-      },
-      {
-        "id": "n20261227860f0cf4",
-        "cat": "AI资讯",
-        "date": "2026-12-27",
-        "title": "易鑫入选“人工智能安全治理典型案例”，AI合规应用实践获权威认可 - 新浪网",
-        "summary": "易鑫入选“人工智能安全治理典型案例”，AI合规应用实践获权威认可 <font color=\"",
-        "pubtime": "12-27 09:36",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOTFLSEk0dEpFUGNmTkVDejhOeHk3ZW1LWWdlbWZBYzNTQ1A4OWF2OHRfc2dLSjdzRU82dTdkZmpsY0NnUGgwcDkxWGdVNFpjdXkwV0ctSENHZ2dKd2FCc0VLZzNQVy1BTTNlNngtRmpCbUhFeUpWTzBxQXRYcGkwQjRMUVNOVWFZSFRDcjRB?oc=5"
-      },
-      {
-        "id": "n20261227f7aa1cf2",
-        "cat": "AI资讯",
-        "date": "2026-12-27",
-        "title": "广东启动“人工智能训练师紧缺人才培训计划”通知，最高补贴3120元，门槛放宽至16岁，符合条件均可报考 - 新浪网",
-        "summary": "广东启动“人工智能训练师紧缺人才培训计划”通知，最高补贴3120元，门槛放宽至16岁，符合条件均可报考 <font color=\"",
-        "pubtime": "12-27 14:17",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IZ25yS0FteUpCWVAzLW1BWDRHNUVzcjlEdXZib255MTBfemY0dloyMzFUbTM0YnVVaV9SUm9ub2ZGeUNoQXdqZ1ptM04yb2M5RFRNNGdqNDljNUlRM0hiMFFXa2QzanRkWXlKYl9iZ2tTUQ?oc=5"
-      },
-      {
-        "id": "n202612279d3844c1",
-        "cat": "AI资讯",
-        "date": "2026-12-27",
-        "title": "如何提升大学生人工智能素养 - 中国教育新闻网",
-        "summary": "如何提升大学生人工智能素养 <font color=\"",
-        "pubtime": "12-01 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80OWI3X0Vnb3hOeDFyeHhreC1kaC00c3dBRGxMekIzamVqcGh2aXNBU3NmWGdLSjg2WWgxRUdjR2xjbWRxbjBINkc3OFFKR0Fpc3lEVnBFRERVUHA2dU40RnpsRFg2QlRXNXlV?oc=5"
       },
       {
         "id": "n20261230e8dae79b",
@@ -544,6 +544,17 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mNzZiaXBiWkFWM2dOMmI0bFNWeGhGODkzTmExSlNMWS1MZ0Y3SkJQdUp1NmVIc3dKcFlQTVR4MGIySVhRdl9fS0w1a0xxYWVNdDNV?oc=5"
       },
       {
+        "id": "n202612300f9d89d1",
+        "cat": "行业动态",
+        "date": "2026-12-30",
+        "title": "中国金融行业大模型及智能体市场份额报告发布，神州信息成唯一入选金融科技企业 - 雪球",
+        "summary": "中国金融行业大模型及智能体市场份额报告发布，神州信息成唯一入选金融科技企业 <font color=\"",
+        "pubtime": "07-20 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxWmxIOHViSjROM1hCRldzelJ4MjNSRTRXZjF0ektSYVBwTFp0M0pYNmxpcFkweGNZY1hTVW9RLXF0WWdvYWc1ZUo3T3pJZG15V2pWM1hR?oc=5"
+      },
+      {
         "id": "n20261229aa2644cc",
         "cat": "行业动态",
         "date": "2026-12-29",
@@ -784,17 +795,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZTJTak1uTHdSUUhScHVXb3ZRTjlpcHhUU21kbFhiR3pwZHgzSVlIRExEanJKNE5NSHdiUzZjSFdNNDlsdHloUlRRZmVlTmFrVTRzbDRPa0hHbnFOWTU0TU4xZTZKZU1jVGRyLUZTME00NkNGQXNObVlkYU5KekMtQ3BQcnc5eGJOd0E?oc=5"
-      },
-      {
-        "id": "n20261221ca2db259",
-        "cat": "行业动态",
-        "date": "2026-12-21",
-        "title": "无人机市场规模、份额|行业报告[2026-2034] - Fortune Business Insights",
-        "summary": "无人机市场规模、份额|行业报告[2026-2034]",
-        "pubtime": "11-30 16:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TV3dTQWhONG04NVRYYV9sanFkenhLWTY4T2pPQzNZLUxFdHpWaVhWZmg3T0RXYk12UmkwYzRqaVdrOHRaekRTdVQyUmJLMHZ4c0Ywb3BoSnIzU29BaXRfOXRoUS04c3pveG1QN3hvTQ?oc=5"
       },
       {
         "id": "n20261230cb4b54b9",
@@ -1376,6 +1376,25 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mOFNlaFQ3WnE4ZGlybkJCS0RKd2g2S1MzampTTm81UXZ6MWlOU0ZJTkJmbEVHcnZ3NFFkd0M3U0gtczB2c2N5aUI4ZnpxT2Mya3EtOXhoUTdNcHc1dW9XclVpNmllV0lnRG5wYmo1elY?oc=5"
       },
       {
+        "id": "h202612308b4cee66",
+        "platform": "抖音",
+        "tag": "抖音热榜,美食",
+        "date": "2026-12-30",
+        "title": "虞书欣在今天好好吃好开心",
+        "summary": "【抖音热榜】当前热度值约 7,678,705，抖音站内正在被大量搜索和讨论。",
+        "link": "https://www.douyin.com/hot",
+        "hotvalue": "7678705"
+      },
+      {
+        "id": "h202612304688fde4",
+        "platform": "抖音",
+        "tag": "节气节日,元旦",
+        "date": "2026-12-30",
+        "title": "2027和南京一起来斯！“来斯南京·跨年欢乐季”正式启幕 - 新华网江苏频道",
+        "summary": "【节气节日:元旦·趋势线索】2027和南京一起来斯！“来斯南京·跨年欢乐季”正式启幕 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBa2Z4UDhuV3V3bGtZNjhPbGdhOW02aHVqcWh5SU9SanBadVEtbkZMVWs0QVhacXhMNWJHRWViVVJnTl93VWpqOF9lUEg2alFScURtSjhjOEt0dDcxeFAwVE8weWNna2xua20ycHRJTG9qNnVW?oc=5"
+      },
+      {
         "id": "h202612297bc3f81a",
         "platform": "抖音",
         "tag": "节气节日,元旦",
@@ -1528,25 +1547,6 @@
         "title": "父母来沪、全家来沪、境外游客、留沪过年……上海跨年迎新消费季启动 - 国际金融报",
         "summary": "【节气节日:元旦·趋势线索】父母来沪、全家来沪、境外游客、留沪过年……上海跨年迎新消费季启动 <font color=\"",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IQU5vRjIyVGlxVGVCRHhjb285akFxTnNlaERsUG9ld3ZMV004WE40Y0Z4YmZoTG02QktIbHBCX0JuNmNJV09hVWtTbThNUngxal9KQVhOdklxZHlPOXU4QWhLWQ?oc=5"
-      },
-      {
-        "id": "h2026122855199510",
-        "platform": "抖音",
-        "tag": "节气节日,元旦",
-        "date": "2026-12-28",
-        "title": "透过线下展馆跨境直播 抖音大马馆推广本土美食 - 国内 - 全国综合 - Sin Chew",
-        "summary": "【节气节日:元旦·趋势线索】透过线下展馆跨境直播 抖音大马馆推广本土美食 - 国内 - 全国综合",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rN2M1RUpxUXZpM0VCUFRrQWN3U1lpaHBOUEFVcHlXaWF0TzNQaDF2SXJEZm1yRjNaN0dxOE1TQXd1eVNUNklsUkViaVBzLXFMWDRmbUhlLUlkUUJvRHpBM0s2NlBUQQ?oc=5"
-      },
-      {
-        "id": "h20261227d0144380",
-        "platform": "抖音",
-        "tag": "抖音热榜,美食",
-        "date": "2026-12-27",
-        "title": "鲁西南谢厨礼有多讲究",
-        "summary": "【抖音热榜】当前热度值约 9,011,280，抖音站内正在被大量搜索和讨论。",
-        "link": "https://www.douyin.com/hot",
-        "hotvalue": "9011280"
       },
       {
         "id": "h2026123057f929be",
@@ -2053,6 +2053,39 @@
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xOHdjemNnc0wyOGJoRlVMNWl5SHJUcHE4MnFxSkI1N2FDSzlyN3RsUWFHMDN2RzFmZG9oQkNOdEhBZ1J4ZUVIVnpyTmZrRzNwbzBKMEZoc2ZBbWxINk9DNnNOdTdmek9CQ0JIQ0U2M1JLSVU?oc=5"
       },
       {
+        "id": "k20261230f60db222",
+        "cat": "剪辑技巧",
+        "date": "2026-12-30",
+        "title": "PR教程简单有效的视频剪辑软件Premiere Pro CC基础教程 第二十集 - 网易新闻客户端",
+        "summary": "【自动采集·线索】PR教程简单有效的视频剪辑软件Premiere Pro CC基础教程 第二十集 <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "12-10 20:06",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40SVY0NHY4MW9DczFJM2JGYm5OMElZWlppYzBGUVhPUjBPUF8xaEVKSEE3UmRmamlnRXNwX0xCdmpOTTVQN0ZjeWl6SGJBczh3bjgyM3QwT2t1ZlpsUHJ1b183bw?oc=5"
+      },
+      {
+        "id": "k2026123077f7de57",
+        "cat": "剪辑技巧",
+        "date": "2026-12-30",
+        "title": "AI龙虾必备：4个做短视频的Agent Skills - 腾讯云",
+        "summary": "【自动采集·线索】AI龙虾必备：4个做短视频的Agent Skills <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "04-09 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wb0p5N0d4UDJJbDIydTZSYkZtbW5adTRYclpZVjh5QTY5NjFOVkc4ZGN4ejd2ckhETERZLVRVcUM5ZnFMbndmcGZ2RGdPcG1wZ2dIa1BKNEtJMjc1aGs3MA?oc=5"
+      },
+      {
+        "id": "k2026123054e17156",
+        "cat": "剪辑技巧",
+        "date": "2026-12-30",
+        "title": "一天进账490万，千万粉丝博主影视飓风卖AI课，打的什么牌？ - 36Kr",
+        "summary": "【自动采集·线索】一天进账490万，千万粉丝博主影视飓风卖AI课，打的什么牌？ <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "07-21 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwZTByLS1ldzNTLUtLalRJZ3pZUDVlRFVwbUo2N05hT25hTTJQNzA1QVdXbEdrY0hGMGs3WmhXdFJzcFVHajIzWGkzWXVMQQ?oc=5"
+      },
+      {
         "id": "k202612295b0b0347",
         "cat": "剪辑技巧",
         "date": "2026-12-29",
@@ -2260,39 +2293,6 @@
         "pubtime": "07-06 15:00",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95eEtVX1dqd3BsVWFvcVNlY2pDYnU0ZTZuZDY4WXFuX0JkWF9vRlZKbkxJWnBrVG5UYmpONUFTRlVNUWgza0U0SHJWM3ppLW9WTVNETG1CbWlnckVBTmE3cw?oc=5"
-      },
-      {
-        "id": "k20261222c39a27bc",
-        "cat": "剪辑技巧",
-        "date": "2026-12-22",
-        "title": "开源免费视频编辑器挑选指南：16款工具按场景实测对比 - CSDN",
-        "summary": "【自动采集·线索】开源免费视频编辑器挑选指南：16款工具按场景实测对比 <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "12-16 10:35",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hb045c0dUTHBTNlQ5TV9RZzdDM3l2LUtKZnFwSU11VWlnM0xSazE2emFoN1FESTVoVi0zc0VzX0pHU25BdnpoR0lWSUU3WXhfdlJ0c2s0XzZEdFdLRGNteg?oc=5"
-      },
-      {
-        "id": "k20261221b834a5ff",
-        "cat": "剪辑技巧",
-        "date": "2026-12-21",
-        "title": "WorkBuddy 视频剪辑指南：一套可编排的多 Agent 视频剪辑流水线 - 腾讯云",
-        "summary": "【自动采集·线索】WorkBuddy 视频剪辑指南：一套可编排的多 Agent 视频剪辑流水线 <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "10-17 15:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsZmV0djlOZ1JIU1dYT05wVFF6TG1zQnlKUlN6ZEdEWnZwV3lDU25UNmlRZnJYLVE0LXBPSHZiZGdzclF2Uy1lX3hIRzFWWjZWaFFEWnFNeDlKamcyeDhocg?oc=5"
-      },
-      {
-        "id": "k20261221f936be99",
-        "cat": "剪辑技巧",
-        "date": "2026-12-21",
-        "title": "Premiere Pro 2024软件下载及安装教程-腾讯云开发者社区 - 腾讯云",
-        "summary": "【自动采集·线索】Premiere Pro 2024软件下载及安装教程-腾讯云开发者社区 <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "10-17 15:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VTDY1WlFlOFhpODVCYzhuQ1JMcm05R1lfMk1TLWFlQklYR2xWeHNaNWVNLVNZbXFmMlNCTkdtc2JrZkRBNlY0LXhQUldjWjBrRUw1QS1vX3JlbDk3bUZCaA?oc=5"
       },
       {
         "id": "k202612297f1000c1",
