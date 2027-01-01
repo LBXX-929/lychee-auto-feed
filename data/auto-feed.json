@@ -1,6 +1,6 @@
 {
   "app": "拜托了荔枝-自动推送",
-  "updatedAt": "2027-01-01T15:54:59.786683+08:00",
+  "updatedAt": "2027-01-01T17:23:01.644802+08:00",
   "note": "本文件由 GitHub Actions 每日自动采集生成，仅供工作台读取，请勿手动编辑。",
   "data": {
     "news": [
@@ -80,6 +80,28 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HR1NCR1A2eWdpUUFsRDNPLXNleXdVQXdPb0pWLXpwMUNmbHNUOHBDX2hhdk56VEZBa0R6YmhPNEY4WUhZMEgtWDZueHFzdEdBc000bWtWWHI?oc=5"
+      },
+      {
+        "id": "n20270101e625edcb",
+        "cat": "AI资讯",
+        "date": "2027-01-01",
+        "title": "本月您需要了解的人工智能五件事 - World Economic Forum",
+        "summary": "本月您需要了解的人工智能五件事",
+        "pubtime": "12-16 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUGNuYlRELV9kZjhLM25DSmhHN3pLZzUzUlNRYVkxYTRMZTAwWWptSGo1R3FXS0Nramt2NEdudjg2LUEwbHFXd09WNWliRy1fdUdsNGlTNVo3ZjktSXhmMDNydDQxUmVDN0NyR1doWjNkaXRGNlYzdl9FN3JmcmFZRG9tX05wU1E?oc=5"
+      },
+      {
+        "id": "n202701014831a1ff",
+        "cat": "AI资讯",
+        "date": "2027-01-01",
+        "title": "AI告诉BBC如何制造并引爆炸弹 - BBC",
+        "summary": "AI告诉BBC如何制造并引爆炸弹 <font color=\"",
+        "pubtime": "12-09 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rZEFBdzNxdk15YUdHUE1qS0h5T1VDTWEwN2phUVVfZVlFT2NtQXpMS3F0Sm5NMGpua01rYmg2dWdHcWQ1cFc2a1hoOUdranV6Z3BfVXJUVi1XWEJVNFpROEtqV1ZHVzjSAWxBVV95cUxOQVY0WWppOGp6X1dpc0x4U0g1QWZ6SkQ3bnpnYVdCcFRyaUgxMVR1ZHRQR3ViT0hYUWZPNlpSX0NwSTY3ZXNhSk5rRGVtVmt0MVZxeXV2VXBJRkx2NWdsdDFUZXhKSEpzcFJBN20?oc=5"
       },
       {
         "id": "n20261231b26fdb16",
@@ -247,28 +269,6 @@
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNem9HSVlxdXBIVDhVMnZMRk9tZ1pYU0JGSVNkT2drMUJQT0lnYm11cVlWT2cxTDdmN3luOTNfUk04V3lHWTU3Yk9Xb1d0QWdURzliT2kyS3N4UUZKLVZFZm1sMHZlSVBWUnA3MXZXVVQweE1icmMwSWVidUJfS3FqVThR?oc=5"
       },
       {
-        "id": "n202612303e50bf39",
-        "cat": "AI资讯",
-        "date": "2026-12-30",
-        "title": "重庆人工智能学院首场新年晚会 探索“AI+人文”育人新路 - 重庆新闻",
-        "summary": "重庆人工智能学院首场新年晚会 探索“AI+人文”育人新路 <font color=\"",
-        "pubtime": "12-29 17:16",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Yc3B6blBTbU5vMnpsTkVULThrTDluazR6RXhEZHNLMmd4R2FkN0xGY2FXZ29NSlJhSy1rVFpsQ2l0elBuVHFiQU1maF9Mb3BEMGtuVVdxUFJsMGxJNWJjTkRkNUd2RkFoZlo0?oc=5"
-      },
-      {
-        "id": "n20261230f347d19d",
-        "cat": "AI资讯",
-        "date": "2026-12-30",
-        "title": "美国民主党拟加强AI监管 马斯克等五大科技巨头掌门人将出席国会听证会 - RFI",
-        "summary": "美国民主党拟加强AI监管 马斯克等五大科技巨头掌门人将出席国会听证会 <font color=\"",
-        "pubtime": "12-30 05:36",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNS2VNdFlXc01LY1p1cW5RTmowR2hpTmcyTVNjazBsZk00SEJ2c0FiMlRVUlo1TEZiZnlTYktFMGl3Ukx0RXNfa1JrWWJraUxJbzAySm1iSEhQdmpEdVM0MkVjdzBOR3NHQ0NobV9UQTgtSXo3QkFsTWdNOE9fcEZEZzdTRnFUNVhSOWlQNy1SRWdDTTZqUERRSjMzaXpEcXBTaV8xZU1CZmRKTXJMam5WQmNpOE1FeXE3dlFLN0h2OHEyNDFhYnZ0R25BY1VQMlZkbzJQUUduaWV6Y0FRUk5YVVJKRVNYYjk4T3c4WW13TlhsWEdxSW80YnVBSWsyTzlwZWNHVG5kcW9ONngxU2pXbEZYdHZxMTZ1dkNtSXRwRUV2Vkt6VV9xaEN5V3JBUTRUR3NXRVpWZldWNjRPUFpWLWFMdGRQSGs2MXVtYjFEcWlqTzJtUEFkSjluUmduTkdsRXVuMFdZLTlYdHoxU0tkeWZ5N3NzeGtvdFJRUWlzXzBDa09TN2pmaE5JR2YzLU1TSWw5QjdyX0ZMMGhVWGtrSGpoelRFTTR2V0hLTzFtc2FsalFIWWdnanFRR0dtWWJHM0kwMElSbkRid1R3MDF4Y0FKbnh3WEk?oc=5"
-      },
-      {
         "id": "n20270101c257f7ee",
         "cat": "财税法规",
         "date": "2027-01-01",
@@ -289,6 +289,17 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DbHVjZXRPb0tLQU0tTHdTRlF3M0hMUXpBQW5lSkQ3X05MdlBqY1R5YktFNlZDcFp3UDBjNFFIRnRIZzRSVG1YekNyXzBld294eWk3U3ZRamlobjBp?oc=5"
+      },
+      {
+        "id": "n20270101a211d657",
+        "cat": "财税法规",
+        "date": "2027-01-01",
+        "title": "啤酒消费税计征新规4月1日起施行，买啤酒会涨价吗？ - 四川新闻",
+        "summary": "啤酒消费税计征新规4月1日起施行，买啤酒会涨价吗？ <font color=\"",
+        "pubtime": "04-02 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TTGx5Z1RQV1FjNlphNWVGeldXSjNPc1VlQWUxaldBN3hxWHJoaFd5ckFNZjI1WFdJcVQ3TjIyS1VvcXlVOEJPTTYzTHJEWF9EZENrWVN2VVg1LXd5SEhOYzQybw?oc=5"
       },
       {
         "id": "n20261231f1b4897b",
@@ -522,17 +533,6 @@
         "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPd010Ylg5dlRFaTdGTVJhMjluUVBGV3dnZlJxcUFjRld6bzczcHdOakNyMm11bkx2UFJYX1dfS1V1dmpwQVh2bHgySDdWbFBEbS1xMmI2eG5faVJOY2tBTEZUY2JpUFNHR2d3OVgwSnR4dXZQaGtQU0NDX2ZkaTZxSVdMaUVzQ2JqeUF1aF9TTEdCd3Qwb0U2MTRCYl82ZmhuUU5DNW5ZTDNaZ2dYbHpxam1fWEdVa0tISVRidDdxNDNTLXNPQ1JBaVJZZGtBUl95QVlVY1ZRQ3lhRzFpbVU1ejJpblRpVHVFRWM1NkJmZkxLX2FwVW1DUTBZOTNfYk9KLU1VUnMtMU1DN0IwU3ZHOVFEMlRxdXU0TDJDLVFiRS1NWVdueUVuOQ?oc=5"
       },
       {
-        "id": "n202612227cc3d177",
-        "cat": "财税法规",
-        "date": "2026-12-22",
-        "title": "德勤｜转让上市公司限售股个税新规！ - 搜狐网",
-        "summary": "德勤｜转让上市公司限售股个税新规！ <font color=\"",
-        "pubtime": "09-06 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11MFFSdnp3azJMOGJTcHJlM2hfMmliQjRPOFBDT1R2SVdJSFFMcGlrMnNSSy0tVkhnTHdLUjM4ZFlyZ3pSR0twS2lTZWRUU20zY2pN?oc=5"
-      },
-      {
         "id": "n20270101cdddf0f7",
         "cat": "行业动态",
         "date": "2027-01-01",
@@ -665,6 +665,94 @@
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xaHVSWVZ1bzJzUDdwY2tVYklvUUQ1LVk1eS1UTk1rd0hpTjI0N1NqRmJ2UkdUMDNZTWY2QkttSmNfUzVuWVI4U1J0RGtvYzVUV2xWNDg2b00wbHJXejhLYW5tTE4tU0FZdUt2aDd4dDV4MnNkSllOY0txZkg5Zw?oc=5"
       },
       {
+        "id": "n20270101b4bca50c",
+        "cat": "行业动态",
+        "date": "2027-01-01",
+        "title": "2026房车行业发展分析报告：全球市场供需及发展趋势研究 - 电子工程专辑EE Times China",
+        "summary": "2026房车行业发展分析报告：全球市场供需及发展趋势研究",
+        "pubtime": "12-13 11:24",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6cVh2LWZFQWNaaXlyZGw2Yk5HRmJSRC1KYkxRUy1MbF9lWnVqZlpieFRTbWtrUWw0YzNPUmRSbk40MlFzay0ydnMzdjdZc1FNb0Nn?oc=5"
+      },
+      {
+        "id": "n2027010145dda235",
+        "cat": "行业动态",
+        "date": "2027-01-01",
+        "title": "智穿未来，交互新纪元——中国智能穿戴市场洞察报告 - kpmg.com",
+        "summary": "智穿未来，交互新纪元——中国智能穿戴市场洞察报告 <font color=\"",
+        "pubtime": "09-16 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTVZFaF9GbUw3aG41Y1BTX2FjeXVJUDh3ck05TlZzYUFYU3ZTckgxb29QQ3lneG53Mm1OZXZsSElvSUQ1TFR4eEYzYXdXVklraTVsWnM3OWJiQ1pTLXozX2pfNFdNVGVIMUdqSmwxTzczN21jWEVyMGw5U0xvYTY0bU43Zl9wbFBYcU01NXlsYnVJdm5pSlNCaWd5cw?oc=5"
+      },
+      {
+        "id": "n20270101d9dfedbe",
+        "cat": "行业动态",
+        "date": "2027-01-01",
+        "title": "奢侈品行业迎来新纪元：深度解码中国市场– McKinsey Greater China - 麦肯锡中国",
+        "summary": "奢侈品行业迎来新纪元：深度解码中国市场– McKinsey Greater China <font color=\"",
+        "pubtime": "08-13 18:45",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQNDE2eU9CaTRCUlh4cElQU1JwdGx4dUhwSVVJMF9WOFZuSHJ5cjZZYy1hSW85QzY3cm9qcXhxRzFtTnhKS1FDYk92ZFlxT2J2ZmxyUWxkdTBSREdkaHRYWkF4M3M4YXJ4S0JDQlFuSkdLRm9ZWGxDeDItNTd2bExuWGlVWGstUFR0WDBLaDJ1dXhDNU1JZVBsLUwzSXlUNk4wbXNnNW53N2cyby1CWC04RGxhSzZSRVBHY2NoMUNFeW1fNUJOZnE5d0xmZzJwUlpPdkNOOFQ4N1Z3ZzlOTVpPZjN5VzdFWGh3S0YxcTR0X2VvaUVYODItVG9rV2wyalVveGU5UXVEWDlGUlFMemtSZ2lqbDE0VXdzRUE5MVc1YXViVnlUMnNr?oc=5"
+      },
+      {
+        "id": "n202701011853bb4a",
+        "cat": "行业动态",
+        "date": "2027-01-01",
+        "title": "智能制造市场规模、份额|行业报告[2034] - Fortune Business Insights",
+        "summary": "智能制造市场规模、份额|行业报告[2034]",
+        "pubtime": "12-14 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0RYWmFySVJzcTBvZHFhQzdrdGJmYi16dHJCLXdxQkxtb0lRSmV3MFhYVU1nenp5WTgwbm12OURnaV8zWUNsS3Bfc19XZFRfWmlnRFFNR2xXS0p3SXRrRkd3dkxacVAzby1WbDFQbG94NDNiSDVmUlBYYjd6S2RGUGRB?oc=5"
+      },
+      {
+        "id": "n20270101f726508f",
+        "cat": "行业动态",
+        "date": "2027-01-01",
+        "title": "36氪研究院 | 2026年中国自动驾驶行业发展研究报告 - 36Kr",
+        "summary": "36氪研究院 | 2026年中国自动驾驶行业发展研究报告 <font color=\"",
+        "pubtime": "10-30 00:38",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00MllBTHJDYWtKSDVkVTFOVk9ReWR6c1ZLYW56eVB4OUtnOWwtZUlJOVFObmhrVDl6VVYwXzloWWh2a2JPSE1qb2JEVkZKQQ?oc=5"
+      },
+      {
+        "id": "n20270101dab1e880",
+        "cat": "行业动态",
+        "date": "2027-01-01",
+        "title": "视频监控市场规模、份额及行业分析报告 [2034] - Fortune Business Insights",
+        "summary": "视频监控市场规模、份额及行业分析报告 [2034]",
+        "pubtime": "12-14 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaWxOWTZaU01uNVRoY1prOEdnMUE1VDcwelc4dS0wMVZoYzJlU2gzWHlIUFBQd0huMVZ2TkNadFJ0VmFyaDlQckN1SzZQMEwxREZSSEg3Q1JQWTUtOGJiamZmNFltWlhoR1lyc2VDb0liaDk4c1BCWDhpemdWb2Y1aQ?oc=5"
+      },
+      {
+        "id": "n202701011464bcbe",
+        "cat": "行业动态",
+        "date": "2027-01-01",
+        "title": "36氪报告图解 | 《2026年中国AI Agent行业发展研究报告》 - 36Kr",
+        "summary": "36氪报告图解 | 《2026年中国AI Agent行业发展研究报告》 <font color=\"",
+        "pubtime": "10-18 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EVUFqRldWclZfdHU5cFozeU00ek1tR1h4VWlNOE1ZbnlVN1VnSy1NQnE3MTlBNWZRd0NBdXVFc21mZ3FTQmRneGlsNWVXZw?oc=5"
+      },
+      {
+        "id": "n202701017abdd104",
+        "cat": "行业动态",
+        "date": "2027-01-01",
+        "title": "巧克力口味市场规模、分享|行业报告[2034] - Fortune Business Insights",
+        "summary": "巧克力口味市场规模、分享|行业报告[2034]",
+        "pubtime": "12-07 16:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xdF9Uak14VmNpemg2WEU4cGtNMi1VdlVHZjlhOTlGc1hlUTZ0d3AtOE8zS1pDaVpDWjJFYUxqWW52RkdtNzNBQjdPT0VyeU9ReEhhUjdZQlloWlZrRmhwZ2Z6c2JsMzVLTUowU2ZLTzNJUWMtOXNtTG9BTjJHeW8?oc=5"
+      },
+      {
         "id": "n2026123184a08b78",
         "cat": "行业动态",
         "date": "2026-12-31",
@@ -709,94 +797,6 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mNzZiaXBiWkFWM2dOMmI0bFNWeGhGODkzTmExSlNMWS1MZ0Y3SkJQdUp1NmVIc3dKcFlQTVR4MGIySVhRdl9fS0w1a0xxYWVNdDNV?oc=5"
       },
       {
-        "id": "n202612300f9d89d1",
-        "cat": "行业动态",
-        "date": "2026-12-30",
-        "title": "中国金融行业大模型及智能体市场份额报告发布，神州信息成唯一入选金融科技企业 - 雪球",
-        "summary": "中国金融行业大模型及智能体市场份额报告发布，神州信息成唯一入选金融科技企业 <font color=\"",
-        "pubtime": "07-20 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxWmxIOHViSjROM1hCRldzelJ4MjNSRTRXZjF0ektSYVBwTFp0M0pYNmxpcFkweGNZY1hTVW9RLXF0WWdvYWc1ZUo3T3pJZG15V2pWM1hR?oc=5"
-      },
-      {
-        "id": "n20261229aa2644cc",
-        "cat": "行业动态",
-        "date": "2026-12-29",
-        "title": "护眼刷行业分析报告-2026年市场行情与增长趋势 - 格隆汇",
-        "summary": "护眼刷行业分析报告-2026年市场行情与增长趋势 <font color=\"",
-        "pubtime": "12-29 08:22",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yN2hyTzZjcEVZM3k2a21HaUg4YXkydkhfRUR1U0lkUzM1RDRSM1lGOXkwR1hOLXBKUGh3Z3F2ZEpsVE1iTENlaA?oc=5"
-      },
-      {
-        "id": "n20261229bd11551d",
-        "cat": "行业动态",
-        "date": "2026-12-29",
-        "title": "2026中期快消品行业报告出炉：市场总量稳增 行业盈利承压 - 上观",
-        "summary": "2026中期快消品行业报告出炉：市场总量稳增 行业盈利承压 <font color=\"",
-        "pubtime": "09-24 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LQlJQeWFrN3lFa0NLZzNLZXRRbXBYOFk0bW9Mb3NHaUR2UDk2bk5Rek5XWUk4cG5ZZzl3UmVrUFlVc245MVFodmlEX3BRWWxQUEVEMS00OW9BNS1P?oc=5"
-      },
-      {
-        "id": "n202612296a7936ba",
-        "cat": "行业动态",
-        "date": "2026-12-29",
-        "title": "亚太地区游戏行业数据库市场报告发布，“三料第一”是它…… - 上观",
-        "summary": "亚太地区游戏行业数据库市场报告发布，“三料第一”是它…… <font color=\"",
-        "pubtime": "05-30 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ReklvNlJabjdCM1BISEZYVFQ3TXdDLXY1TGdoQ0FtV1g5M1JaT3piUmItRWNkZDBKemF1R3FtMmc0WF9MRXFnNjF3dVMzTVBxZk9CX196bw?oc=5"
-      },
-      {
-        "id": "n20261229ffc732a2",
-        "cat": "行业动态",
-        "date": "2026-12-29",
-        "title": "《生物天然气行业市场前景预测与投资战略规划深度报告》最新发布 - 新浪财经",
-        "summary": "《生物天然气行业市场前景预测与投资战略规划深度报告》最新发布 <font color=\"",
-        "pubtime": "12-24 18:38",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50ckhzTG9sLU1DWEMyRU5rbEV0aTU4WDZVUmtYQ3VYdjZNX0lpSTlhY1E0dkwwV3pOcXBwY296cDI1Mmk2VXBDUW1IN0RtQVlDdEVDcTRYUldiVk9UZUhsMy1neV9xSUs0bGE2NjdR?oc=5"
-      },
-      {
-        "id": "n20261229a3e4c2c8",
-        "cat": "行业动态",
-        "date": "2026-12-29",
-        "title": "2026小家电行业市场发展报告：小家电行业正经历结构性巨变，适老化改造藏着下一个百亿市场 - AgeClub",
-        "summary": "2026小家电行业市场发展报告：小家电行业正经历结构性巨变，适老化改造藏着下一个百亿市场 <font color=\"",
-        "pubtime": "08-04 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDSEsyYTJaN2lyWHVrRXAyc3ZrNDVnSmI3dC1mcV85UTN2SlJPRV9rWlQ3VEp0bmhLVnJjdTQyWm56NUkyeGlCMWEyeUlyYXJGX1Rvag?oc=5"
-      },
-      {
-        "id": "n20261227af69f2fd",
-        "cat": "行业动态",
-        "date": "2026-12-27",
-        "title": "规模破175万亿！《中国资产管理市场2025—2026》报告发布 行业共探高质量转型路径 - 中华网",
-        "summary": "规模破175万亿！《中国资产管理市场2025—2026》报告发布 行业共探高质量转型路径 <font color=\"",
-        "pubtime": "06-23 15:00",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLTmt0RkxCTnZOOWtIVjZYTlZwVWRydm1vNWtDTzdadDhrOEt4c012ZDk3TFRma1YxRzA2UEx4ck5MZXFXUDZOQk5oc0RCMWtZamVLVlN1dlhYTmc5U3c?oc=5"
-      },
-      {
-        "id": "n2026122651eb4408",
-        "cat": "行业动态",
-        "date": "2026-12-26",
-        "title": "2025-2026 中国越野皮卡行业研究报告 市场格局与产品竞争力分析 - 汽车之家",
-        "summary": "2025-2026 中国越野皮卡行业研究报告 市场格局与产品竞争力分析 <font color=\"",
-        "pubtime": "12-07 17:17",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PdFNkZG9KMlAySVRlc3VITVdlc1I1eXRreEhVel81WGlVZUljQzZmZjF3SVFQczdNRWZDejVQUGdNTVJYSlpVZVNIWW91MEFBUlJzS29TRGp4OTZTbnc?oc=5"
-      },
-      {
         "id": "n202701015d318d47",
         "cat": "时事热点",
         "date": "2027-01-01",
@@ -839,6 +839,17 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdWtmSzZ0NzZlQkZUNDFrQS10V0J3Qng2VjJFbmFpb0xVd25kU2x3ajBfTUdVX1plRnZ4bFY2YnczMGsySUU5Y3h3eDRPRFN4Q19HREVDOVRxNXBJWkhKbko4c0drSXMtZzcwbjNlazh6MU90VGdQSDVBa3BTdFpuc09SYnVzQnFGMmRia3JVVzJ3bUtpVG0xUkVUWlpuUWhveHFiYzM4OFhQbFRNdFVWTC1BQm9TcFdnWWh3MGgxc2s0UW9xOGMtYlRXUHN5ZjUtSFE?oc=5"
+      },
+      {
+        "id": "n202701014f9c40d1",
+        "cat": "时事热点",
+        "date": "2027-01-01",
+        "title": "记者观察丨机场遇袭影响沙特首都利雅得社会生活 - 新华网",
+        "summary": "记者观察丨机场遇袭影响沙特首都利雅得社会生活 <font color=\"",
+        "pubtime": "10-13 15:00",
+        "expert": false,
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rSWNLZmhid01GQU5zVF9FUUc2d0xtMmZjNUtVd1EtdTRkZmNMM2stTHBzT3hIa090Q3g5VmlqNGxocjNDZ2JZMmVpbXJ4TWkteGViTjZDMV83RnpEay1MamkwR24zcHRIUExYNHFKX1IyY3FmclhGUXFpODFZaVE?oc=5"
       },
       {
         "id": "n202612311c568bb2",
@@ -1048,17 +1059,6 @@
         "expert": false,
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45bWdiLWJpV01IN0VzbzRxSWJrcXRxZXVKeGcyMm9VSWJsVWs3eDFjSkZVZVJ5ZEc3eGxEWndnNFluUzFRRVJNNUVKbmVjRFhTUmF3QVV0TDV2VTI1MG1YXw?oc=5"
-      },
-      {
-        "id": "n20261226db11af7d",
-        "cat": "时事热点",
-        "date": "2026-12-26",
-        "title": "高三作文题再上热搜：考题当然要直面社会，对教育也要少一些“凝视” - 上观",
-        "summary": "高三作文题再上热搜：考题当然要直面社会，对教育也要少一些“凝视” <font color=\"",
-        "pubtime": "12-25 19:54",
-        "expert": false,
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tWWYzNWZxaTFiZ2JVZ19wc09VRGlkTWFIcm1NOFA0a3VEcFI2bUtuR01HZGhmWV9Hem55MVhWNDBhSzBxMXdVbzdFUEpFQ2RPbS1IRlNEdmlBdHlzSnc?oc=5"
       },
       {
         "id": "n20261230a4cd8db4",
@@ -1363,6 +1363,33 @@
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rN2M1RUpxUXZpM0VCUFRrQWN3U1lpaHBOUEFVcHlXaWF0TzNQaDF2SXJEZm1yRjNaN0dxOE1TQXd1eVNUNklsUkViaVBzLXFMWDRmbUhlLUlkUUJvRHpBM0s2NlBUQQ?oc=5"
       },
       {
+        "id": "h202701017a14006a",
+        "platform": "抖音",
+        "tag": "节气节日,元旦",
+        "date": "2027-01-01",
+        "title": "转给来南京跨年的朋友 - 凤凰网",
+        "summary": "【节气节日:元旦·趋势线索】转给来南京跨年的朋友 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5od3NycjU2ekFSRG9qUkI1OEdjdEYzN1Y2cm9veDdsMGY3aUs2em1zZUdtX0RHaHNRWG5jajFscVdNQ2R3TEN2LVZiZW0?oc=5"
+      },
+      {
+        "id": "h202701013e67fc57",
+        "platform": "抖音",
+        "tag": "节气节日,元旦",
+        "date": "2027-01-01",
+        "title": "杨明成功转型「饮食大亨」 早前横扫世界美食三奖 做侍应执台带位亲力亲为 - 搜狐网",
+        "summary": "【节气节日:元旦·趋势线索】杨明成功转型「饮食大亨」 早前横扫世界美食三奖 做侍应执台带位亲力亲为 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45eGlBZFc5djRobGJJSlo1V19rM184SVE5Z0pGSnFBbkdaS0owejdBRjhhMzdjZFFWNFAySmhyT2tSR2hiQWR2VFdWSGRrUUV5YUV3?oc=5"
+      },
+      {
+        "id": "h20270101f0e9a9f6",
+        "platform": "抖音",
+        "tag": "节气节日,元旦",
+        "date": "2027-01-01",
+        "title": "全闽乐购·跨年迎新丨十地市跨年攻略④泉州：逛世遗商圈、备国潮年货_ 工作动态 - 福建省商务厅",
+        "summary": "【节气节日:元旦·趋势线索】全闽乐购·跨年迎新丨十地市跨年攻略④泉州：逛世遗商圈、备国潮年货_ 工作动态 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOek02emNYdDVPVWFLeTRVbEpETFFxX1htaW9FaU5YbDlQaXJKV1A3SVlVazhLa0hOQ2g4ejlsSFptN1hfLUtHb2l3YUZsZy1ERjdYNkxjUlRUSjZxMzJ0c0FDVDNtazlLZEhnNlBKcVNOUTVKSGg0Q0R3bmJBWEhiSm13ZkxaeW5mU2tWZWlDYw?oc=5"
+      },
+      {
         "id": "h20261231fe4d1bc9",
         "platform": "抖音",
         "tag": "抖音热榜,美食",
@@ -1523,33 +1550,6 @@
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBa2Z4UDhuV3V3bGtZNjhPbGdhOW02aHVqcWh5SU9SanBadVEtbkZMVWs0QVhacXhMNWJHRWViVVJnTl93VWpqOF9lUEg2alFScURtSjhjOEt0dDcxeFAwVE8weWNna2xua20ycHRJTG9qNnVW?oc=5"
       },
       {
-        "id": "h202612297bc3f81a",
-        "platform": "抖音",
-        "tag": "节气节日,元旦",
-        "date": "2026-12-29",
-        "title": "烟火暖金陵，抖音生活服务“岁起金陵”助力南京跨年文旅消费 - 搜狐网",
-        "summary": "【节气节日:元旦·趋势线索】烟火暖金陵，抖音生活服务“岁起金陵”助力南京跨年文旅消费 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRmpUT3I3cUVrSnhOUHRPNmkxQjBEX1VpVmRZQkRaRHkwOWJTdVlUeWo1YjZUbjhWcW1DUFhVTVFyR0RHVWpvTXZLVE9kN3JKN3lkUkJhSm1FQlN3d0pqNzVaeGlvQkpyazU3NmZJSXZyWmJjcE1fQVFpNU5DLUFJN3Bxclltek5y?oc=5"
-      },
-      {
-        "id": "h20261229a3c9e927",
-        "platform": "抖音",
-        "tag": "节气节日,元旦",
-        "date": "2026-12-29",
-        "title": "“抖inCity·岁起金陵”在南京举行，银杏湖与多处商圈街区联动迎新跨年消费季 - 紫牛新闻",
-        "summary": "【节气节日:元旦·趋势线索】“抖inCity·岁起金陵”在南京举行，银杏湖与多处商圈街区联动迎新跨年消费季 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pSDhoQUN6bE1aQ0dGek95REVMNmp0bmF4U1ZaOG56cW9TMVZ5dnJvYkxmeTFyZ0drbWpKTnJIR0RUVnRFS3p0QUE4WFZ0bENySXVETTNTYlFnaGZLbmtyczJNaFprQnIz?oc=5"
-      },
-      {
-        "id": "h2026122978e60fb5",
-        "platform": "抖音",
-        "tag": "节气节日,元旦",
-        "date": "2026-12-29",
-        "title": "夫子庙心动街区，正式开街 - 凤凰网",
-        "summary": "【节气节日:元旦·趋势线索】夫子庙心动街区，正式开街 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kQ2szckJOTldTNmFKMXB2SnlYaUtkaWxCV2drdzJ0MmFPd0tIZkgxNmJyT0tpVkFXUTU3RE5keTdEV1pmMWNkVnptRUc?oc=5"
-      },
-      {
         "id": "h2027010134e32759",
         "platform": "小红书",
         "tag": "节气节日,元旦",
@@ -1593,6 +1593,24 @@
         "title": "川菜馆遍地开花，为什么难出全国连锁？ - 搜狐网",
         "summary": "【节气节日:元旦·趋势线索】川菜馆遍地开花，为什么难出全国连锁？ <font color=\"",
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WWUZRWngtYnZWLTB4bkJDb01vV2x4U0VRdC0wWjBsMVliNWVrVVRzdVIyLWdRdzRvaHp5Y2JKVDN6a3RvRlZjRWgyQjRoLVFsV1E4?oc=5"
+      },
+      {
+        "id": "h202701014d1b82e7",
+        "platform": "小红书",
+        "tag": "节气节日,元旦",
+        "date": "2027-01-01",
+        "title": "“种草经济”种出了什么？ - 新华网",
+        "summary": "【节气节日:元旦·趋势线索】“种草经济”种出了什么？ <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fQUJTRjRvUmE3bVktSTVSckFuZC1vZkFQUDRiMHVaMXBIeFVwdTh3RW0wa0t1STR3VVVjS2ZaRzZJc2hSYXBJcUk4bGlTOFlnRTU1Zkc0TEhiMzFmMV9SeDNOYVRZSUt6Ymc5UURFUkJXQ3h3VEE?oc=5"
+      },
+      {
+        "id": "h20270101b8b02ecf",
+        "platform": "小红书",
+        "tag": "节气节日,元旦",
+        "date": "2027-01-01",
+        "title": "南京小红书官宣 - 紫牛新闻",
+        "summary": "【节气节日:元旦·趋势线索】南京小红书官宣 <font color=\"",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VTGQtNnZjX0lFYVNfYlZPS1JxaTRoTnlBekNJQ3BoLU1ZcWs0THpEby1idkRDejlhalhKdW9FRXdzZUMxVFZaWDU4Q1puV29kWU9qMFFiVkxCS1pXWjVKUkJlZDJwdmQ0eERlVTBXX0czdFZURTBEYmR3?oc=5"
       },
       {
         "id": "h2026123119fb5423",
@@ -1746,24 +1764,6 @@
         "title": "多个点位赴约，零点烟花迎新——那香海邀您共启2027 - TOM",
         "summary": "【节气节日:元旦·趋势线索】多个点位赴约，零点烟花迎新——那香海邀您共启2027 <font color=\"",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ic2hMb1p4TjhkSFJ3RFF2Z243aGFOQlNpUWhscC1TTzhWWlpoa3ZueHBnSktKOERXV2tTWWRiYjVLd2VDSDF3T3dkd3BDV1gzNXF6M0ln?oc=5"
-      },
-      {
-        "id": "h202612263a712851",
-        "platform": "小红书",
-        "tag": "节气节日,元旦",
-        "date": "2026-12-26",
-        "title": "相约金界，共享缤纷节庆时光 - 柬中時報",
-        "summary": "【节气节日:元旦·趋势线索】相约金界，共享缤纷节庆时光 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1NU0pVejNMVnR2N25LZWZFOW9IQjFwR2VEendGc1JOVU4wY2FHaXR0Vk93WHFlU3hHTVBvMlhYRVhCenpISnlj?oc=5"
-      },
-      {
-        "id": "h20261226d025ead3",
-        "platform": "小红书",
-        "tag": "节气节日,元旦",
-        "date": "2026-12-26",
-        "title": "小红书把你过去的一年写成一首诗 - SocialBeta",
-        "summary": "【节气节日:元旦·趋势线索】小红书把你过去的一年写成一首诗 <font color=\"",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JbnZxRy1mY3JUWjVFMjB3ZGpkTnYtaGV6RnMwWFV1S2cwb0JGMlVRX2dFVWpUR01OdmkxZDQ4dDdDYWtoWjFIdEIyeU5Ldw?oc=5"
       }
     ],
     "skills": [
@@ -1788,6 +1788,17 @@
         "pubtime": "12-21 15:00",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsYUpZaGNIY2NlN21JS1hEZjRrWVFyV0JqSWhQTUxQRnNMS3d6aTZLb3JxN0J3eGtyeVhqLS04WmJ6SE5TMnlRbzN2ek16V05rY3MtMExVT3p2dzlXMnhIaFRiZkZZQTJMYURJ?oc=5"
+      },
+      {
+        "id": "k20270101f55b1805",
+        "cat": "拍摄技巧",
+        "date": "2027-01-01",
+        "title": "松下 LX5 相机怎么样？松下 LX5 参数评测与说明书下载 - 中华网",
+        "summary": "【自动采集·线索】松下 LX5 相机怎么样？松下 LX5 参数评测与说明书下载 <font color=\"",
+        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "11-20 16:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zZUlxbkVtaFQ0Rm51dnlRVHY2RDV3OVdjdF9DNFd6Qk1oTTFXOUpwZWQwSmNteWxYeE9GamcyZVRzWWRzMlNPNktIUms5VS1iUzF6RUw1U1NhbDZEcXhmc3QzdGI?oc=5"
       },
       {
         "id": "k20261231a40676c1",
@@ -2021,17 +2032,6 @@
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IN2MyUU9fclBXQ0NmOVg4bThlcmExc2tiaXpGN2ZEbmZJUk1GTXl3SWpTMi05OHU1Zk9KLWNXYm5adE9iUDRDT2pzZkh3R0pFRUZPVGdn?oc=5"
       },
       {
-        "id": "k20261219b1e51975",
-        "cat": "拍摄技巧",
-        "date": "2026-12-19",
-        "title": "实训营园地｜打开新媒体的 “金钥匙” - 湖北日报传媒集团",
-        "summary": "【自动采集·线索】实训营园地｜打开新媒体的 “金钥匙” <font color=\"",
-        "reason": "可作为「拍摄技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "10-24 15:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1SGQ5dlgtdV9xX094Y2RtWmx1RFg3MFFMamphR00tQzBVWWNPOVc2Tk1JSTAwejBfSERGa3RvN05pZlRQbzV2d0ZnaXNTM2N1SGM2cXFEOWI?oc=5"
-      },
-      {
         "id": "k20270101d9f97905",
         "cat": "打光技巧",
         "date": "2027-01-01",
@@ -2041,6 +2041,17 @@
         "pubtime": "07-15 15:00",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTWZDQ1FiVmgzTldRY0FlNUhzUzZZME1oQ1dhNWRhLVRpM1RtWG1OdVJ0UGd6b2tCdnhjbkZkMHdFU19RR2MxQkhFOHhKYXFNaTNjRS1xNjJDS3hsaTBWbEpGcVRvanNTOFctSHdDeWRSbUd5ZDhtUWFLVmFOT21BbUxROWVoOWQ3UjV5eWd3?oc=5"
+      },
+      {
+        "id": "k20270101e9e19a29",
+        "cat": "打光技巧",
+        "date": "2027-01-01",
+        "title": "你知道“成人网站”中,那些视频是从何而来的?看完涨 - www.iccsz.com",
+        "summary": "【自动采集·线索】你知道“成人网站”中,那些视频是从何而来的?看完涨 <font color=\"",
+        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "12-31 19:11",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ob0pLTXNZYmxZV0s2RGpZM2MxNC01S3pEUk5BdXVuV2RyeS04ZTdzMVI3ZmZmdnFwT0VYMFZSeWMzdG1aWHFoRThZb05uc2pnUlVR?oc=5"
       },
       {
         "id": "k20261231c39759e7",
@@ -2285,17 +2296,6 @@
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiWTNDZU1Mc2JfYVAxd0NLbmxSVHRweDFWY1l5ZjBIZkRxc21tYTZuTTdRajhlUGRJbFBDSW5OSkJNLUdRRXExMV9XZEVHSG55ZHR2QzAtZXVCOGpk?oc=5"
       },
       {
-        "id": "k2026122552e1b72f",
-        "cat": "打光技巧",
-        "date": "2026-12-25",
-        "title": "【教程】战地1打不开报错＋进不去服务器＋加速器选择 - 腾讯云",
-        "summary": "【自动采集·线索】【教程】战地1打不开报错＋进不去服务器＋加速器选择 <font color=\"",
-        "reason": "可作为「打光技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "11-04 15:00",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91YTdxVWFtZ0dWZTJ6UWRmMW5NcEFyM2JfSXVWaXJGMjMxN0FZSEdIajJSNVhPSWdYUTBSNk9ma05sbzBmWmQzdkJURVUxYmJtOVBzSERvWlZETEU?oc=5"
-      },
-      {
         "id": "k2027010192f5bb60",
         "cat": "剪辑技巧",
         "date": "2027-01-01",
@@ -2316,6 +2316,17 @@
         "pubtime": "11-30 16:00",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zYjRVTlJVVVZZOG01ZlNUZWwtYXpqMDYxSFltNzVFM205dXFaTmR1YzhSUm9hMEYtWnBKZERvc21hLWlsRUs2eDVwMlY?oc=5"
+      },
+      {
+        "id": "k20270101dc9c8643",
+        "cat": "剪辑技巧",
+        "date": "2027-01-01",
+        "title": "2025年底最新排名，推荐11款视频剪辑软件 - 腾讯云",
+        "summary": "【自动采集·线索】2025年底最新排名，推荐11款视频剪辑软件 <font color=\"",
+        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
+        "pubtime": "03-26 15:00",
+        "source": "谷歌新闻",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek5CUUYxbGhDazdRTnVrb25GUU9udmhkalpNTDk2RkhsOXdqU1FQZW9GN2E1SmtsdGFnYk54eDFzX0Z5di11WmgwMXJqLURNQmEyWHBlb3R5UFZISk03LQ?oc=5"
       },
       {
         "id": "k202612316fbcdbdc",
@@ -2547,17 +2558,6 @@
         "pubtime": "11-30 16:00",
         "source": "谷歌新闻",
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zYjRVTlJVVVZZOG01ZlNUZWwtYXpqMDYxSFltNzVFM205dXFaTmR1YzhSUm9hMEYtWnBKZERvc21hLWlsRUs2eDVwMlY?oc=5"
-      },
-      {
-        "id": "k2026122571e7ac5e",
-        "cat": "剪辑技巧",
-        "date": "2026-12-25",
-        "title": "Final Cut Pro 中文基础教程 (四八)精确度编辑（上） - 手机网易网",
-        "summary": "【自动采集·线索】Final Cut Pro 中文基础教程 (四八)精确度编辑（上） <font color=\"",
-        "reason": "可作为「剪辑技巧」的学习参考，建议点开原文核实内容质量。",
-        "pubtime": "12-25 00:21",
-        "source": "谷歌新闻",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IMXowY3VNNFpkRGVhZE4zX0FyeXhlU3o3VnFhY3FFaXBJNWE1TFlYLXpZSHhOeHdxanIzcUkweEJTSVBIX2ZNanYzNUdXNEJxX3ptZkQ4dHpaWGlDMUxkMFphY3pDbTlmN2dMU1hJdw?oc=5"
       }
     ],
     "reviews": []
